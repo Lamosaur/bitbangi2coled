@@ -1,0 +1,489 @@
+###############################################################################
+#
+# IAR ELF Linker V8.40.1.212/W32 for ARM                  17/Sep/2025  15:39:02
+# Copyright 2007-2019 IAR Systems AB.
+#
+#    Output file  =
+#        C:\Users\capli\Documents\mks\iarr\uart_test\test\Exe\uart.out
+#    Map file     =
+#        C:\Users\capli\Documents\mks\iarr\uart_test\test\List\uart.map
+#    Command line =
+#        -f C:\Users\capli\AppData\Local\Temp\EW72F4.tmp
+#        (C:\Users\capli\Documents\mks\iarr\uart_test\test\Obj\bitbang.o
+#        C:\Users\capli\Documents\mks\iarr\uart_test\test\Obj\clk.o
+#        C:\Users\capli\Documents\mks\iarr\uart_test\test\Obj\ecodes.o
+#        C:\Users\capli\Documents\mks\iarr\uart_test\test\Obj\gpio.o
+#        C:\Users\capli\Documents\mks\iarr\uart_test\test\Obj\ledcontrol.o
+#        C:\Users\capli\Documents\mks\iarr\uart_test\test\Obj\loop.o
+#        C:\Users\capli\Documents\mks\iarr\uart_test\test\Obj\main.o
+#        C:\Users\capli\Documents\mks\iarr\uart_test\test\Obj\setup.o
+#        C:\Users\capli\Documents\mks\iarr\uart_test\test\Obj\soft_I2C.o
+#        C:\Users\capli\Documents\mks\iarr\uart_test\test\Obj\startup_M480.o
+#        C:\Users\capli\Documents\mks\iarr\uart_test\test\Obj\sys.o
+#        C:\Users\capli\Documents\mks\iarr\uart_test\test\Obj\system_M480.o
+#        C:\Users\capli\Documents\mks\iarr\uart_test\test\Obj\uart.o
+#        C:\Users\capli\Documents\mks\iarr\uart_test\test\Obj\uart_p.o
+#        C:\Users\capli\Documents\mks\iarr\uart_test\test\Obj\uartcontrol.o
+#        --redirect _Printf=_PrintfSmall --redirect _Scanf=_ScanfSmall
+#        --no_out_extension -o
+#        C:\Users\capli\Documents\mks\iarr\uart_test\test\Exe\uart.out --map
+#        C:\Users\capli\Documents\mks\iarr\uart_test\test\List\uart.map
+#        --config "C:\Program Files (x86)\IAR Systems\Embedded Workbench
+#        8.3\arm\CONFIG\generic_cortex.icf" --semihosting --entry
+#        __iar_program_start --vfe --text_out locale)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__Heap_Handler  = Basic
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because no calls to memory allocation
+functions were found in the application outside of system library
+functions, and there are calls to deallocation functions in the
+application.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x0 { ro section .intvec };
+"P1":  place in [from 0x0 to 0x7'ffff] { ro };
+define block CSTACK with size = 1K, alignment = 8 { };
+define block PROC_STACK with size = 0, alignment = 8 { };
+define block HEAP with size = 2K, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2000'ffff] {
+          rw, block CSTACK, block PROC_STACK, block HEAP };
+initialize by copy { rw };
+
+  Section            Kind         Address    Size  Object
+  -------            ----         -------    ----  ------
+"A0":                                       0x1f4
+  .intvec            ro code          0x0   0x1f4  startup_M480.o [1]
+                                  - 0x1f4   0x1f4
+
+"P1":                                      0x1da5
+  .text              ro code        0x1f4   0x4f1  xprintfsmall.o [2]
+  .text              ro code        0x6e6    0x3a  zero_init3.o [4]
+  .text              ro code        0x720    0x68  xlocale_c.o [2]
+  .text              ro code        0x788    0x16  strchr.o [4]
+  .rodata            const          0x79e     0x2  xlocale_c.o [2]
+  .text              ro code        0x7a0    0x40  xfail_s.o [2]
+  .text              ro code        0x7e0    0x36  strlen.o [4]
+  .text              ro code        0x816     0x2  startup_M480.o [1]
+  .text              ro code        0x818    0x58  memchr.o [4]
+  .text              ro code        0x870     0x6  abort.o [2]
+  .text              ro code        0x878    0x14  exit.o [5]
+  .text              ro code        0x88c    0x7c  iarttio.o [5]
+  .text              ro code        0x908    0x3c  XShttio.o [2]
+  .text              ro code        0x944   0x2c8  uart_p.o [1]
+  .text              ro code        0xc0c   0x1b4  clk.o [1]
+  .text              ro code        0xdc0    0x2c  sys.o [1]
+  .text              ro code        0xdec   0x222  uart.o [1]
+  .text              ro code       0x1010    0x80  ecodes.o [1]
+  .text              ro code       0x1090    0x86  ABImemcpy.o [4]
+  .text              ro code       0x1118    0x28  printf.o [2]
+  .text              ro code       0x1140   0x178  ledcontrol.o [1]
+  .text              ro code       0x12b8    0x32  gpio.o [1]
+  .text              ro code       0x12ec   0x138  heap0.o [2]
+  .text              ro code       0x1424    0x2c  xgetmemchunk.o [2]
+  .text              ro code       0x1450    0xdc  system_M480.o [1]
+  .text              ro code       0x152c    0xd8  xfspos.o [2]
+  .text              ro code       0x1604    0xac  fflush.o [2]
+  .text              ro code       0x16b0     0xc  xfgpos.o [2]
+  .text              ro code       0x16bc    0x4a  lseek.o [5]
+  .text              ro code       0x1706    0x10  write.o [5]
+  .text              ro code       0x1718    0xcc  XShHandles.o [2]
+  .text              ro code       0x17e4    0x1e  dwrite.o [5]
+  .text              ro code       0x1802    0x20  iarwstd.o [5]
+  .text              ro code       0x1822    0x22  iarwrite.o [5]
+  .text              ro code       0x1844    0xb4  xfwprep.o [2]
+  .text              ro code       0x18f8    0x24  fseek.o [2]
+  .text              ro code       0x191c    0x9c  xfofind.o [2]
+  .text              ro code       0x19b8     0x4  heaptramp0.o [2]
+  .text              ro code       0x19bc    0x7e  fclose.o [2]
+  .text              ro code       0x1a3a    0x18  close.o [5]
+  .text              ro code       0x1a52    0x14  remove.o [5]
+  .text              ro code       0x1a66    0x78  lz77_init_single.o [4]
+  .text              ro code       0x1ae0    0x76  setup.o [1]
+  .text              ro code       0x1b58    0x70  uartcontrol.o [1]
+  .text              ro code       0x1bc8    0x64  startup_M480.o [1]
+  .text              ro code       0x1c2c    0x54  fputc.o [2]
+  .rodata            const         0x1c80    0x3c  uartcontrol.o [1]
+  .text              ro code       0x1cbc    0x3c  xcloseall.o [2]
+  .text              ro code       0x1cf8    0x28  data_init.o [4]
+  .rodata            const         0x1d20    0x24  ecodes.o [1]
+  .text              ro code       0x1d44    0x22  fpinit_M.o [3]
+  .iar.init_table    const         0x1d68    0x20  - Linker created -
+  .text              ro code       0x1d88    0x1e  cmain.o [4]
+  .text              ro code       0x1da6     0x4  low_level_init.o [2]
+  .text              ro code       0x1daa     0xe  main.o [1]
+  .text              ro code       0x1db8     0x4  exit.o [2]
+  .text              ro code       0x1dbc    0x10  loop.o [1]
+  .text              ro code       0x1dcc     0xe  cexit.o [4]
+  .rodata            const         0x1ddc    0x18  uartcontrol.o [1]
+  .text              ro code       0x1df4    0x16  xprout.o [2]
+  .text              ro code       0x1e0c     0xc  putchar.o [2]
+  .rodata            const         0x1e18    0x14  ecodes.o [1]
+  .rodata            const         0x1e2c    0x14  ecodes.o [1]
+  .rodata            const         0x1e40    0x14  ecodes.o [1]
+  .rodata            const         0x1e54    0x14  uart_p.o [1]
+  .rodata            const         0x1e68    0x14  uart_p.o [1]
+  .rodata            const         0x1e7c    0x14  uart_p.o [1]
+  .rodata            const         0x1e90    0x10  ledcontrol.o [1]
+  .rodata            const         0x1ea0    0x10  uart.o [1]
+  .text              ro code       0x1eb0    0x10  startup_M480.o [1]
+  .rodata            const         0x1ec0     0xc  ledcontrol.o [1]
+  .rodata            const         0x1ecc     0xc  uartcontrol.o [1]
+  .text              ro code       0x1ed8     0xc  cstartup_M.o [4]
+  .text              ro code       0x1ee4     0xc  xencoding_8859_1.o [2]
+  .rodata            const         0x1ef0     0x8  uartcontrol.o [1]
+  .rodata            const         0x1ef8     0x4  clk.o [1]
+  .text              ro code       0x1efc     0x4  startup_M480.o [1]
+  .text              ro code       0x1f00     0x4  startup_M480.o [1]
+  .text              ro code       0x1f04     0x4  startup_M480.o [1]
+  .text              ro code       0x1f08     0x4  startup_M480.o [1]
+  .text              ro code       0x1f0c     0x4  startup_M480.o [1]
+  .text              ro code       0x1f10     0x4  startup_M480.o [1]
+  .text              ro code       0x1f14     0x4  startup_M480.o [1]
+  .text              ro code       0x1f18     0x0  cstart_closeall.o [4]
+  .rodata            const         0x1f18     0x0  zero_init3.o [4]
+  .rodata            const         0x1f18     0x0  lz77_init_single.o [4]
+  Initializer bytes  const         0x1f18    0x81  <for P2-1>
+                                 - 0x1f99  0x1da5
+
+"P2", part 1 of 3:                          0x174
+  P2-1                        0x2000'0000   0x174  <Init block>
+    .data            inited   0x2000'0000     0x4  system_M480.o [1]
+    .data            inited   0x2000'0004     0x4  system_M480.o [1]
+    .data            inited   0x2000'0008     0x4  system_M480.o [1]
+    .data            inited   0x2000'000c    0x20  system_M480.o [1]
+    .data            inited   0x2000'002c    0x48  xlocale_c.o [2]
+    .data            inited   0x2000'0074    0x48  xfiles.o [2]
+    .data            inited   0x2000'00bc    0x48  xfiles.o [2]
+    .data            inited   0x2000'0104    0x48  xfiles.o [2]
+    .data            inited   0x2000'014c    0x20  xfiles.o [2]
+    .data            inited   0x2000'016c     0x8  XShttio.o [2]
+                            - 0x2000'0174   0x174
+
+"P2", part 2 of 3:                          0x154
+  .bss               zero     0x2000'0174    0x80  XShHandles.o [2]
+  .bss               zero     0x2000'01f4    0x50  xfiles.o [2]
+  .bss               zero     0x2000'0244    0x50  xfiles.o [2]
+  .bss               zero     0x2000'0294     0xc  uart_p.o [1]
+  .bss               zero     0x2000'02a0     0x8  heap0.o [2]
+  .bss               zero     0x2000'02a8     0x4  uart_p.o [1]
+  .bss               zero     0x2000'02ac     0x4  uart_p.o [1]
+  .bss               zero     0x2000'02b0     0x4  uart_p.o [1]
+  .bss               zero     0x2000'02b4     0x4  xfail_s.o [2]
+  .bss               zero     0x2000'02b8     0x4  xgetmemchunk.o [2]
+  .bss               zero     0x2000'02bc     0x2  ecodes.o [1]
+  .bss               zero     0x2000'02be     0x1  uart_p.o [1]
+  .bss               zero     0x2000'02bf     0x1  uart_p.o [1]
+  .bss               zero     0x2000'02c0     0x1  uart_p.o [1]
+  .bss               zero     0x2000'02c1     0x1  uart_p.o [1]
+  .bss               zero     0x2000'02c2     0x1  uart_p.o [1]
+  .bss               zero     0x2000'02c3     0x1  uart_p.o [1]
+  .bss               zero     0x2000'02c4     0x1  uart_p.o [1]
+  .bss               zero     0x2000'02c5     0x1  XShttio.o [2]
+                            - 0x2000'02c6   0x152
+
+"P2", part 3 of 3:                          0xc00
+  CSTACK                      0x2000'02c8   0x400  <Block>
+    CSTACK           uninit   0x2000'02c8   0x400  <Block tail>
+  HEAP                        0x2000'06c8   0x800  <Block>
+    HEAP             uninit   0x2000'06c8   0x800  <Block tail>
+                            - 0x2000'0ec8   0xc00
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+       0x1f99     0x7'ffff  0x7'e067
+  0x2000'0ec8  0x2000'ffff    0xf138
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x152:
+          0x2000'0174  0x152
+
+Copy/lz77 (__iar_lz77_init_single3)
+    1 source range, total size 0x81 (34% of destination):
+               0x1f18   0x81
+    1 destination range, total size 0x174:
+          0x2000'0000  0x174
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module              ro code  ro data  rw data
+    ------              -------  -------  -------
+command line/config:
+    ---------------------------------------------
+    Total:
+
+C:\Users\capli\Documents\mks\iarr\uart_test\test\Obj: [1]
+    clk.o                   436        4
+    ecodes.o                128       96        2
+    gpio.o                   50
+    ledcontrol.o            376       28
+    loop.o                   16
+    main.o                   14
+    setup.o                 118
+    startup_M480.o          646
+    sys.o                    44
+    system_M480.o           220       15       44
+    uart.o                  546       16
+    uart_p.o                712       60       31
+    uartcontrol.o           112      104
+    ---------------------------------------------
+    Total:                3'418      323       77
+
+dl7M_tlf.a: [2]
+    XShHandles.o            204               128
+    XShttio.o                60        3        9
+    abort.o                   6
+    exit.o                    4
+    fclose.o                126
+    fflush.o                172
+    fputc.o                  84
+    fseek.o                  36
+    heap0.o                 312                 8
+    heaptramp0.o              4
+    low_level_init.o          4
+    printf.o                 40
+    putchar.o                12
+    xcloseall.o              60
+    xencoding_8859_1.o       12
+    xfail_s.o                64                 4
+    xfgpos.o                 12
+    xfiles.o                          86      408
+    xfofind.o               156
+    xfspos.o                216
+    xfwprep.o               180
+    xgetmemchunk.o           44                 4
+    xlocale_c.o             104       27       72
+    xprintfsmall.o        1'265
+    xprout.o                 22
+    ---------------------------------------------
+    Total:                3'199      116      633
+
+m7M_tls.a: [3]
+    fpinit_M.o               34
+    ---------------------------------------------
+    Total:                   34
+
+rt7M_tl.a: [4]
+    ABImemcpy.o             134
+    cexit.o                  14
+    cmain.o                  30
+    cstart_closeall.o
+    cstartup_M.o             12
+    data_init.o              40
+    lz77_init_single.o      120
+    memchr.o                 88
+    strchr.o                 22
+    strlen.o                 54
+    zero_init3.o             58
+    ---------------------------------------------
+    Total:                  572
+
+shb_l.a: [5]
+    close.o                  24
+    dwrite.o                 30
+    exit.o                   20
+    iarttio.o               124
+    iarwrite.o               34
+    iarwstd.o                32
+    lseek.o                  74
+    remove.o                 20
+    write.o                  16
+    ---------------------------------------------
+    Total:                  374
+
+    Gaps                     17        4
+    Linker created                    32    3'072
+-------------------------------------------------
+    Grand Total:          7'614      475    3'782
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address   Size  Type      Object
+-----                       -------   ----  ----      ------
+.iar.init_table$$Base        0x1d68          --   Gb  - Linker created -
+.iar.init_table$$Limit       0x1d88          --   Gb  - Linker created -
+?main                        0x1d89         Code  Gb  cmain.o [4]
+Aldata                  0x2000'02a0    0x8  Data  Lc  heap0.o [2]
+CLK_EnableModuleClock         0xcf7   0x26  Code  Gb  clk.o [1]
+CLK_GetPLLClockFreq           0xd1d   0x6e  Code  Gb  clk.o [1]
+CLK_SetModuleClock            0xc0d   0xea  Code  Gb  clk.o [1]
+CSTACK$$Base            0x2000'02c8          --   Gb  - Linker created -
+CSTACK$$Limit           0x2000'06c8          --   Gb  - Linker created -
+CacheMore                     0x721   0x28  Code  Lc  xlocale_c.o [2]
+CheckSum                      0x9d1   0x30  Code  Gb  uart_p.o [1]
+CyclesPerUs             0x2000'0004    0x4  Data  Gb  system_M480.o [1]
+GPIO_SetMode                 0x12b9   0x32  Code  Gb  gpio.o [1]
+HEAP$$Base              0x2000'06c8          --   Gb  - Linker created -
+HEAP$$Limit             0x2000'0ec8          --   Gb  - Linker created -
+HXTInit                      0x1495    0xc  Code  Lc  system_M480.o [1]
+PllClock                0x2000'0008    0x4  Data  Gb  system_M480.o [1]
+ProcessHardFault             0x1ae9    0x2  Code  Gb  setup.o [1]
+Region$$Table$$Base          0x1d68          --   Gb  - Linker created -
+Region$$Table$$Limit         0x1d88          --   Gb  - Linker created -
+SH_Return                    0x1aeb    0x2  Code  Gb  setup.o [1]
+SYS_LockReg                  0x1ae1    0x8  Code  Lc  setup.o [1]
+SYS_ResetModule               0xdc1   0x26  Code  Gb  sys.o [1]
+SysTick_Handler              0x1aed   0x12  Code  Gb  setup.o [1]
+SysTick_Init                 0x1aff   0x14  Code  Gb  setup.o [1]
+SystemCoreClock         0x2000'0000    0x4  Data  Gb  system_M480.o [1]
+SystemCoreClockUpdate        0x1451   0x44  Code  Gb  system_M480.o [1]
+SystemInit                   0x14a1   0x50  Code  Gb  system_M480.o [1]
+UART0_IRQHandler              0xa01   0xdc  Code  Gb  uart_p.o [1]
+UART2_IRQHandler              0xadd   0xe4  Code  Gb  uart_p.o [1]
+UART_EnableInt                0xded    0x8  Code  Gb  uart.o [1]
+UART_Open                     0xdf5  0x1aa  Code  Gb  uart.o [1]
+UART_Write                    0xfdd   0x32  Code  Gb  uart.o [1]
+_Close_all                   0x1cbd   0x3c  Code  Gb  xcloseall.o [2]
+_Encoding_8859_1_Mbrlen
+                             0x1ee5    0x2  Code  Gb  xencoding_8859_1.o [2]
+_Files                  0x2000'014c   0x20  Data  Gb  xfiles.o [2]
+_Fofree                      0x191d   0x96  Code  Gb  xfofind.o [2]
+_Fspos                       0x152d   0xd8  Code  Gb  xfspos.o [2]
+_Fwprep                      0x1845   0xb4  Code  Gb  xfwprep.o [2]
+_LitobSmall                   0x5c3   0xce  Code  Lc  xprintfsmall.o [2]
+_Nnl                         0x16b1    0xc  Code  Gb  xfgpos.o [2]
+_PrintfSmall                  0x1f5  0x3c4  Code  Gb  xprintfsmall.o [2]
+_Prout                       0x1df5   0x16  Code  Gb  xprout.o [2]
+_PutcharsSmall                0x691   0x2e  Code  Lc  xprintfsmall.o [2]
+__Vectors                       0x0          --   Gb  startup_M480.o [1]
+__Vectors_End                 0x1f4         Data  Gb  startup_M480.o [1]
+__Vectors_Size {Abs}          0x1f4          --   Gb  startup_M480.o [1]
+__aeabi_memcpy4              0x1091         Code  Gb  ABImemcpy.o [4]
+__aeabi_memcpy8              0x1091         Code  Gb  ABImemcpy.o [4]
+__basic_free                 0x1397   0x16  Code  Gb  heap0.o [2]
+__basic_free_intern          0x13ad   0x74  Code  Lc  heap0.o [2]
+__basic_malloc               0x12ed   0x18  Code  Gb  heap0.o [2]
+__basic_malloc_intern        0x1305   0x92  Code  Lc  heap0.o [2]
+__cexit_closeall             0x1dcf         Code  Gb  cexit.o [4]
+__close                      0x1a3b   0x18  Code  Gb  close.o [5]
+__cmain                      0x1d89         Code  Gb  cmain.o [4]
+__cstart_closeall            0x1f18         Data  Gb  cstart_closeall.o [4]
+__data_GetMemChunk           0x1425   0x2c  Code  Gb  xgetmemchunk.o [2]
+__data_GetMemChunk::start
+                        0x2000'02b8    0x4  Data  Lc  xgetmemchunk.o [2]
+__dwrite                     0x17e5   0x1e  Code  Gb  dwrite.o [5]
+__exit                        0x879   0x14  Code  Gb  exit.o [5]
+__iar_Fail_s                  0x7a1   0x1c  Code  Gb  xfail_s.o [2]
+__iar_Memchr                  0x819         Code  Gb  memchr.o [4]
+__iar_Stderr            0x2000'0104   0x48  Data  Gb  xfiles.o [2]
+__iar_Stdin             0x2000'0074   0x48  Data  Gb  xfiles.o [2]
+__iar_Stdout            0x2000'00bc   0x48  Data  Gb  xfiles.o [2]
+__iar_Strchr                  0x789         Code  Gb  strchr.o [4]
+__iar_close_ttio              0x88d   0x2c  Code  Gb  iarttio.o [5]
+__iar_data_init3             0x1cf9   0x28  Code  Gb  data_init.o [4]
+__iar_get_ttio                0x8b9   0x4c  Code  Gb  iarttio.o [5]
+__iar_globLocale        0x2000'002c   0x48  Data  Lc  xlocale_c.o [2]
+__iar_init_vfp               0x1d45         Code  Gb  fpinit_M.o [3]
+__iar_lookup_ttioh            0x937    0x4  Code  Gb  XShttio.o [2]
+__iar_lz77_init_single3
+                             0x1a67   0x78  Code  Gb  lz77_init_single.o [4]
+__iar_program_start          0x1ed9         Code  Gb  cstartup_M.o [4]
+__iar_sh_Discard             0x1719   0x42  Code  Gb  XShHandles.o [2]
+__iar_sh_Move                0x175b   0x46  Code  Gb  XShHandles.o [2]
+__iar_sh_Pos                 0x17a1   0x3e  Code  Gb  XShHandles.o [2]
+__iar_sh_stdout              0x1803   0x20  Code  Gb  iarwstd.o [5]
+__iar_sh_write               0x1823   0x22  Code  Gb  iarwrite.o [5]
+__iar_ttio_guard_lock         0x909   0x1e  Code  Gb  XShttio.o [2]
+__iar_ttio_guard_unlock
+                              0x927   0x10  Code  Gb  XShttio.o [2]
+__iar_ttio_handles      0x2000'016c    0x8  Data  Lc  XShttio.o [2]
+__iar_zero_init3              0x6e7   0x3a  Code  Gb  zero_init3.o [4]
+__low_level_init             0x1da7    0x4  Code  Gb  low_level_init.o [2]
+__lseek                      0x16bd   0x4a  Code  Gb  lseek.o [5]
+__vector_table                  0x0         Data  Gb  startup_M480.o [1]
+__vector_table_0x1c            0x1c         Data  Gb  startup_M480.o [1]
+__write                      0x1707   0x10  Code  Gb  write.o [5]
+_call_main                   0x1d95         Code  Gb  cmain.o [4]
+_exit                        0x1dcd         Code  Gb  cexit.o [4]
+_gLocale_mblen                0x781    0x4  Code  Gb  xlocale_c.o [2]
+_gLocale_mblenInt             0x749   0x2c  Code  Gb  xlocale_c.o [2]
+_last_error             0x2000'02bc    0x2  Data  Gb  ecodes.o [1]
+_main                        0x1da3         Code  Gb  cmain.o [4]
+abort                         0x871    0x6  Code  Gb  abort.o [2]
+currentState            0x2000'02bf    0x1  Data  Gb  uart_p.o [1]
+ebuf                    0x2000'01f4   0x50  Data  Lc  xfiles.o [2]
+exit                         0x1db9    0x4  Code  Gb  exit.o [2]
+expectedLength          0x2000'02c0    0x1  Data  Gb  uart_p.o [1]
+fclose                       0x19bd   0x7e  Code  Gb  fclose.o [2]
+fflush                       0x1679   0x34  Code  Gb  fflush.o [2]
+fflushOne                    0x1605   0x74  Code  Lc  fflush.o [2]
+fputc                        0x1c2d   0x54  Code  Gb  fputc.o [2]
+frameReady              0x2000'02be    0x1  Data  Gb  uart_p.o [1]
+free                         0x19b9    0x4  Code  Gb  heaptramp0.o [2]
+fseek                        0x18f9   0x24  Code  Gb  fseek.o [2]
+gau32ClkSrcTbl          0x2000'000c   0x20  Data  Gb  system_M480.o [1]
+handle_error                 0x1011   0x4c  Code  Gb  ecodes.o [1]
+lastByteTime            0x2000'02b0    0x4  Data  Gb  uart_p.o [1]
+ledInit                      0x1141   0x10  Code  Gb  ledcontrol.o [1]
+log_error                    0x105d   0x20  Code  Gb  ecodes.o [1]
+loop                         0x1dbd   0x10  Code  Gb  loop.o [1]
+main                         0x1dab    0xe  Code  Gb  main.o [1]
+memchr                        0x819         Code  Gb  memchr.o [4]
+millis                  0x2000'02a8    0x4  Data  Gb  uart_p.o [1]
+millis500               0x2000'02ac    0x4  Data  Gb  uart_p.o [1]
+mode                    0x2000'02c3    0x1  Data  Gb  uart_p.o [1]
+obuf                    0x2000'0244   0x50  Data  Lc  xfiles.o [2]
+printf                       0x1119   0x28  Code  Gb  printf.o [2]
+processLED                   0x1151  0x12e  Code  Gb  ledcontrol.o [1]
+putchar                      0x1e0d    0xc  Code  Gb  putchar.o [2]
+receiveCounter          0x2000'02c4    0x1  Data  Gb  uart_p.o [1]
+remove                       0x1a53   0x14  Code  Gb  remove.o [5]
+rxBuffer                0x2000'0294    0xc  Data  Gb  uart_p.o [1]
+rxChecksum              0x2000'02c2    0x1  Data  Gb  uart_p.o [1]
+rxIndex                 0x2000'02c1    0x1  Data  Gb  uart_p.o [1]
+sFileInfo               0x2000'0174   0x80  Data  Lc  XShHandles.o [2]
+sec_hand                0x2000'02b4    0x4  Data  Lc  xfail_s.o [2]
+setup                        0x1b31   0x26  Code  Gb  setup.o [1]
+strchr                        0x789         Code  Gb  strchr.o [4]
+strlen                        0x7e1         Code  Gb  strlen.o [4]
+ttio_guard              0x2000'02c5    0x1  Data  Lc  XShttio.o [2]
+uart_app_init                0x1b59   0x22  Code  Gb  uartcontrol.o [1]
+uart_handle_error            0x1b7b   0x38  Code  Gb  uartcontrol.o [1]
+uart_init                     0x945   0x8c  Code  Gb  uart_p.o [1]
+
+
+[1] = C:\Users\capli\Documents\mks\iarr\uart_test\test\Obj
+[2] = dl7M_tlf.a
+[3] = m7M_tls.a
+[4] = rt7M_tl.a
+[5] = shb_l.a
+
+  7'614 bytes of readonly  code memory
+    475 bytes of readonly  data memory
+  3'782 bytes of readwrite data memory
+
+Errors: none
+Warnings: none

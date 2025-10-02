@@ -1,0 +1,494 @@
+###############################################################################
+#
+# IAR ELF Linker V8.40.1.212/W32 for ARM                  24/Sep/2025  16:06:32
+# Copyright 2007-2019 IAR Systems AB.
+#
+#    Output file  =
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Exe\Template.out
+#    Map file     =
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\List\Template.map
+#    Command line =
+#        -f C:\Users\capli\AppData\Local\Temp\EW21CE.tmp
+#        (C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj\bitbang_i2c.o
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj\clk.o
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj\ecodes.o
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj\gpio.o
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj\gpio_p.o
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj\ledcontrol.o
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj\loop.o
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj\main.o
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj\setup.o
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj\soft_I2C.o
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj\startup_Nano100Series.o
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj\sys.o
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj\system_Nano100Series.o
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj\timer.o
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj\uart.o
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj\uart_p.o
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj\uartcontrol.o
+#        --printf_multibytes --scanf_multibytes --no_out_extension -o
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Exe\Template.out
+#        --map
+#        C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\List\Template.map
+#        --config "C:\Program Files (x86)\IAR Systems\Embedded Workbench
+#        8.3\arm\CONFIG\generic_cortex.icf" --semihosting --entry Reset_Handler
+#        --inline --vfe --text_out locale)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__Heap_Handler  = Basic
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because no calls to memory allocation
+functions were found in the application outside of system library
+functions, and there are calls to deallocation functions in the
+application.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x0 { ro section .intvec };
+"P1":  place in [from 0x0 to 0x7'ffff] { ro };
+define block CSTACK with size = 1K, alignment = 8 { };
+define block PROC_STACK with size = 0, alignment = 8 { };
+define block HEAP with size = 2K, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2000'ffff] {
+          rw, block CSTACK, block PROC_STACK, block HEAP };
+initialize by copy { rw };
+
+  Section            Kind         Address    Size  Object
+  -------            ----         -------    ----  ------
+"A0":                                        0xc0
+  .intvec            ro code          0x0    0xc0  startup_Nano100Series.o [1]
+                                   - 0xc0    0xc0
+
+"P1":                                      0x1e86
+  .text              ro code         0xc0   0x55a  xprintfsmall.o [2]
+  .text              ro code        0x61a    0x7e  lz77_init_single.o [3]
+  .text              ro code        0x698    0x6c  xlocale_c.o [2]
+  .text              ro code        0x704    0x12  strchr.o [3]
+  .rodata            const          0x716     0x2  xlocale_c.o [2]
+  .text              ro code        0x718    0x48  xfail_s.o [2]
+  .text              ro code        0x760     0xe  strlen.o [3]
+  .text              ro code        0x770    0x16  memchr.o [3]
+  .text              ro code        0x786    0xe0  I32DivModFast.o [3]
+  .text              ro code        0x866     0xa  abort.o [2]
+  .text              ro code        0x870    0x14  exit.o [4]
+  .text              ro code        0x884    0x7c  iarttio.o [4]
+  .text              ro code        0x900     0x8  XShttio.o [2]
+  .text              ro code        0x908   0x2b8  clk.o [1]
+  .text              ro code        0xbc0    0xe4  system_Nano100Series.o [1]
+  .text              ro code        0xca4    0x34  ABImemcpy.o [3]
+  .text              ro code        0xcd8   0x1e0  soft_I2C.o [1]
+  .text              ro code        0xeb8    0x2e  gpio.o [1]
+  .text              ro code        0xee8   0x1e0  uart_p.o [1]
+  .text              ro code       0x10c8    0xe2  uart.o [1]
+  .text              ro code       0x11ac    0x84  ecodes.o [1]
+  .text              ro code       0x1230    0x28  printf.o [2]
+  .text              ro code       0x1258   0x140  heap0.o [2]
+  .text              ro code       0x1398    0x2c  xgetmemchunk.o [2]
+  .text              ro code       0x13c4   0x120  bitbang_i2c.o [1]
+  .text              ro code       0x14e4    0xe0  xfspos.o [2]
+  .text              ro code       0x15c4    0xb4  fflush.o [2]
+  .text              ro code       0x1678     0xc  xfgpos.o [2]
+  .text              ro code       0x1684    0x4a  lseek.o [4]
+  .text              ro code       0x16ce    0x10  write.o [4]
+  .text              ro code       0x16e0    0xc4  XShHandles.o [2]
+  .text              ro code       0x17a4    0x1e  dwrite.o [4]
+  .text              ro code       0x17c2    0x20  iarwstd.o [4]
+  .text              ro code       0x17e2    0x22  iarwrite.o [4]
+  .text              ro code       0x1804    0xc0  setup.o [1]
+  .text              ro code       0x18c4    0x6c  uartcontrol.o [1]
+  .text              ro code       0x1930    0x14  ledcontrol.o [1]
+  .text              ro code       0x1944    0xc0  xfwprep.o [2]
+  .text              ro code       0x1a04    0x24  fseek.o [2]
+  .text              ro code       0x1a28    0xa8  xfofind.o [2]
+  .text              ro code       0x1ad0     0x8  heaptramp0.o [2]
+  .text              ro code       0x1ad8    0x80  fclose.o [2]
+  .text              ro code       0x1b58    0x18  close.o [4]
+  .text              ro code       0x1b70    0x14  remove.o [4]
+  .text              ro code       0x1b84    0x54  fputc.o [2]
+  .rodata            const         0x1bd8    0x44  uartcontrol.o [1]
+  .text              ro code       0x1c1c    0x3c  zero_init3.o [3]
+  .text              ro code       0x1c58    0x38  xcloseall.o [2]
+  .text              ro code       0x1c90    0x2c  startup_Nano100Series.o [1]
+  .text              ro code       0x1cbc    0x28  data_init.o [3]
+  .rodata            const         0x1ce4    0x24  ecodes.o [1]
+  .iar.init_table    const         0x1d08    0x20  - Linker created -
+  .text              ro code       0x1d28    0x1e  cmain.o [3]
+  .text              ro code       0x1d46     0xc  main.o [1]
+  .text              ro code       0x1d52     0x8  exit.o [2]
+  .text              ro code       0x1d5a     0x8  loop.o [1]
+  .text              ro code       0x1d64     0xe  cexit.o [3]
+  .rodata            const         0x1d74    0x18  uartcontrol.o [1]
+  .text              ro code       0x1d8c    0x16  xprout.o [2]
+  .text              ro code       0x1da4    0x10  putchar.o [2]
+  .rodata            const         0x1db4    0x14  ecodes.o [1]
+  .rodata            const         0x1dc8    0x14  ecodes.o [1]
+  .rodata            const         0x1ddc    0x14  ecodes.o [1]
+  .rodata            const         0x1df0    0x14  uart_p.o [1]
+  .rodata            const         0x1e04    0x14  uart_p.o [1]
+  .rodata            const         0x1e18    0x14  uart_p.o [1]
+  .text              ro code       0x1e2c    0x14  startup_Nano100Series.o [1]
+  .rodata            const         0x1e40    0x10  clk.o [1]
+  .rodata            const         0x1e50    0x10  uart.o [1]
+  .text              ro code       0x1e60    0x10  startup_Nano100Series.o [1]
+  .rodata            const         0x1e70     0xc  uartcontrol.o [1]
+  .text              ro code       0x1e7c     0xc  cstartup_M.o [3]
+  .text              ro code       0x1e88     0xc  xencoding_8859_1.o [2]
+  .rodata            const         0x1e94     0x8  uartcontrol.o [1]
+  .text              ro code       0x1e9c     0x2  startup_Nano100Series.o [1]
+  .text              ro code       0x1ea0     0x0  cstart_closeall.o [3]
+  .rodata            const         0x1ea0     0x0  zero_init3.o [3]
+  .rodata            const         0x1ea0     0x0  lz77_init_single.o [3]
+  Initializer bytes  const         0x1ea0    0xa6  <for P2-1>
+                                 - 0x1f46  0x1e86
+
+"P2", part 1 of 3:                          0x18c
+  P2-1                        0x2000'0000   0x18c  <Init block>
+    .data            inited   0x2000'0000    0x34  bitbang_i2c.o [1]
+    .data            inited   0x2000'0034     0x8  bitbang_i2c.o [1]
+    .data            inited   0x2000'003c     0x4  system_Nano100Series.o [1]
+    .data            inited   0x2000'0040     0x4  system_Nano100Series.o [1]
+    .data            inited   0x2000'0044    0x48  xfiles.o [2]
+    .data            inited   0x2000'008c    0x48  xfiles.o [2]
+    .data            inited   0x2000'00d4    0x48  xfiles.o [2]
+    .data            inited   0x2000'011c    0x20  xfiles.o [2]
+    .data            inited   0x2000'013c     0x8  XShttio.o [2]
+    .data            inited   0x2000'0144    0x48  xlocale_c.o [2]
+                            - 0x2000'018c   0x18c
+
+"P2", part 2 of 3:                          0x55c
+  .bss               zero     0x2000'018c   0x400  bitbang_i2c.o [1]
+  .bss               zero     0x2000'058c    0x80  XShHandles.o [2]
+  .bss               zero     0x2000'060c    0x50  xfiles.o [2]
+  .bss               zero     0x2000'065c    0x50  xfiles.o [2]
+  .bss               zero     0x2000'06ac     0xc  uart_p.o [1]
+  .bss               zero     0x2000'06b8     0x8  heap0.o [2]
+  .bss               zero     0x2000'06c0     0x4  setup.o [1]
+  .bss               zero     0x2000'06c4     0x4  setup.o [1]
+  .bss               zero     0x2000'06c8     0x4  setup.o [1]
+  .bss               zero     0x2000'06cc     0x4  uart_p.o [1]
+  .bss               zero     0x2000'06d0     0x4  uart_p.o [1]
+  .bss               zero     0x2000'06d4     0x4  uart_p.o [1]
+  .bss               zero     0x2000'06d8     0x4  xgetmemchunk.o [2]
+  .bss               zero     0x2000'06dc     0x4  xfail_s.o [2]
+  .bss               zero     0x2000'06e0     0x2  ecodes.o [1]
+  .bss               zero     0x2000'06e2     0x1  uart_p.o [1]
+  .bss               zero     0x2000'06e3     0x1  uart_p.o [1]
+  .bss               zero     0x2000'06e4     0x1  uart_p.o [1]
+  .bss               zero     0x2000'06e5     0x1  uart_p.o [1]
+  .bss               zero     0x2000'06e6     0x1  uart_p.o [1]
+  .bss               zero     0x2000'06e7     0x1  uart_p.o [1]
+                            - 0x2000'06e8   0x55c
+
+"P2", part 3 of 3:                          0xc00
+  CSTACK                      0x2000'06e8   0x400  <Block>
+    CSTACK           uninit   0x2000'06e8   0x400  <Block tail>
+  HEAP                        0x2000'0ae8   0x800  <Block>
+    HEAP             uninit   0x2000'0ae8   0x800  <Block tail>
+                            - 0x2000'12e8   0xc00
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+       0x1f46     0x7'ffff  0x7'e0ba
+  0x2000'12e8  0x2000'ffff    0xed18
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x55c:
+          0x2000'018c  0x55c
+
+Copy/lz77 (__iar_lz77_init_single3)
+    1 source range, total size 0xa6 (41% of destination):
+               0x1ea0   0xa6
+    1 destination range, total size 0x18c:
+          0x2000'0000  0x18c
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module                   ro code  ro data  rw data
+    ------                   -------  -------  -------
+command line/config:
+    --------------------------------------------------
+    Total:
+
+C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj: [1]
+    bitbang_i2c.o                288       25    1'084
+    clk.o                        696       16
+    ecodes.o                     132       96        2
+    gpio.o                        46
+    ledcontrol.o                  20
+    loop.o                         8
+    main.o                        12
+    setup.o                      192                12
+    soft_I2C.o                   480
+    startup_Nano100Series.o      274
+    system_Nano100Series.o       228        3        8
+    uart.o                       226       16
+    uart_p.o                     480       60       30
+    uartcontrol.o                108      112
+    --------------------------------------------------
+    Total:                     3'190      328    1'136
+
+dl6M_tlf.a: [2]
+    XShHandles.o                 196               128
+    XShttio.o                      8        3        8
+    abort.o                       10
+    exit.o                         8
+    fclose.o                     128
+    fflush.o                     180
+    fputc.o                       84
+    fseek.o                       36
+    heap0.o                      320                 8
+    heaptramp0.o                   8
+    printf.o                      40
+    putchar.o                     16
+    xcloseall.o                   56
+    xencoding_8859_1.o            12
+    xfail_s.o                     72                 4
+    xfgpos.o                      12
+    xfiles.o                              104      408
+    xfofind.o                    168
+    xfspos.o                     224
+    xfwprep.o                    192
+    xgetmemchunk.o                44                 4
+    xlocale_c.o                  108       33       72
+    xprintfsmall.o             1'370
+    xprout.o                      22
+    --------------------------------------------------
+    Total:                     3'314      140      632
+
+rt6M_tl.a: [3]
+    ABImemcpy.o                   52
+    I32DivModFast.o              224
+    cexit.o                       14
+    cmain.o                       30
+    cstart_closeall.o
+    cstartup_M.o                  12
+    data_init.o                   40
+    lz77_init_single.o           126
+    memchr.o                      22
+    strchr.o                      18
+    strlen.o                      14
+    zero_init3.o                  60
+    --------------------------------------------------
+    Total:                       612
+
+shb_l.a: [4]
+    close.o                       24
+    dwrite.o                      30
+    exit.o                        20
+    iarttio.o                    124
+    iarwrite.o                    34
+    iarwstd.o                     32
+    lseek.o                       74
+    remove.o                      20
+    write.o                       16
+    --------------------------------------------------
+    Total:                       374
+
+    Gaps                          14        2
+    Linker created                         32    3'072
+------------------------------------------------------
+    Grand Total:               7'504      502    4'840
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address   Size  Type      Object
+-----                       -------   ----  ----      ------
+.iar.init_table$$Base        0x1d08          --   Gb  - Linker created -
+.iar.init_table$$Limit       0x1d28          --   Gb  - Linker created -
+?main                        0x1d29         Code  Gb  cmain.o [3]
+Aldata                  0x2000'06b8    0x8  Data  Lc  heap0.o [2]
+CLK_EnablePLL                 0xa99   0xc6  Code  Gb  clk.o [1]
+CLK_EnableXtalRC              0xa51   0x36  Code  Gb  clk.o [1]
+CLK_GetCPUFreq                0x915    0xc  Code  Gb  clk.o [1]
+CLK_GetHCLKFreq               0x909    0xc  Code  Gb  clk.o [1]
+CLK_GetPLLClockFreq           0x921   0x64  Code  Gb  clk.o [1]
+CLK_SetCoreClock              0x985   0x7c  Code  Gb  clk.o [1]
+CLK_SetHCLK                   0xa01   0x50  Code  Gb  clk.o [1]
+CLK_WaitClockReady            0xb79   0x20  Code  Gb  clk.o [1]
+CPU_Freq                0x2000'06c8    0x4  Data  Gb  setup.o [1]
+CSTACK$$Base            0x2000'06e8          --   Gb  - Linker created -
+CSTACK$$Limit           0x2000'0ae8          --   Gb  - Linker created -
+CacheMore                     0x699   0x28  Code  Lc  xlocale_c.o [2]
+CheckSum                      0xf5d   0x30  Code  Gb  uart_p.o [1]
+CyclesPerUs             0x2000'0040    0x4  Data  Gb  system_Nano100Series.o [1]
+GPIO_SetMode                  0xeb9   0x2e  Code  Gb  gpio.o [1]
+HCLK_Freq               0x2000'06c4    0x4  Data  Gb  setup.o [1]
+HEAP$$Base              0x2000'0ae8          --   Gb  - Linker created -
+HEAP$$Limit             0x2000'12e8          --   Gb  - Linker created -
+NVIC_EnableIRQ               0x1805    0xe  Code  Lc  setup.o [1]
+PLL_Freq                0x2000'06c0    0x4  Data  Gb  setup.o [1]
+ProcessHardFault             0x1835    0x4  Code  Gb  setup.o [1]
+Region$$Table$$Base          0x1d08          --   Gb  - Linker created -
+Region$$Table$$Limit         0x1d28          --   Gb  - Linker created -
+Reset_Handler                0x1c91         Code  Wk  startup_Nano100Series.o [1]
+SH_Return                    0x1839    0x2  Code  Gb  setup.o [1]
+SYS_LockReg                  0x182d    0x8  Code  Lc  setup.o [1]
+SYS_UnlockReg                0x1813   0x1a  Code  Lc  setup.o [1]
+SysGet_HCLKFreq               0xc25   0x40  Code  Gb  system_Nano100Series.o [1]
+SysGet_PLLClockFreq           0xbc1   0x64  Code  Gb  system_Nano100Series.o [1]
+SysTick_Handler              0x183b   0x12  Code  Gb  setup.o [1]
+SystemCoreClock         0x2000'003c    0x4  Data  Gb  system_Nano100Series.o [1]
+SystemCoreClockUpdate         0xc65   0x1c  Code  Gb  system_Nano100Series.o [1]
+UART0_IRQHandler              0xf8d   0xdc  Code  Gb  uart_p.o [1]
+UART1_IRQHandler             0x1069   0x12  Code  Gb  uart_p.o [1]
+UART_EnableInt               0x10c9    0x8  Code  Gb  uart.o [1]
+UART_Open                    0x10d1   0x9e  Code  Gb  uart.o [1]
+UART_Write                   0x117d   0x2e  Code  Gb  uart.o [1]
+_Close_all                   0x1c59   0x38  Code  Gb  xcloseall.o [2]
+_Encoding_8859_1_Mbrlen
+                             0x1e89    0x2  Code  Gb  xencoding_8859_1.o [2]
+_Files                  0x2000'011c   0x20  Data  Gb  xfiles.o [2]
+_Fofree                      0x1a29   0xa0  Code  Gb  xfofind.o [2]
+_Fspos                       0x14e5   0xe0  Code  Gb  xfspos.o [2]
+_Fwprep                      0x1945   0xc0  Code  Gb  xfwprep.o [2]
+_LitobSmall                   0x4f7   0xea  Code  Lc  xprintfsmall.o [2]
+_Nnl                         0x1679    0xc  Code  Gb  xfgpos.o [2]
+_PrintfSmall                   0xc1  0x40c  Code  Gb  xprintfsmall.o [2]
+_Prout                       0x1d8d   0x16  Code  Gb  xprout.o [2]
+_PutcharsSmall                0x5e5   0x36  Code  Lc  xprintfsmall.o [2]
+__aeabi_idiv                  0x7b3         Code  Gb  I32DivModFast.o [3]
+__aeabi_idivmod               0x7b3         Code  Gb  I32DivModFast.o [3]
+__aeabi_memcpy4               0xca5         Code  Gb  ABImemcpy.o [3]
+__aeabi_memcpy8               0xca5         Code  Gb  ABImemcpy.o [3]
+__aeabi_uidiv                 0x7b9         Code  Gb  I32DivModFast.o [3]
+__aeabi_uidivmod              0x7b9         Code  Gb  I32DivModFast.o [3]
+__basic_free                 0x1307   0x16  Code  Gb  heap0.o [2]
+__basic_free_intern          0x131d   0x76  Code  Lc  heap0.o [2]
+__basic_malloc               0x1259   0x18  Code  Gb  heap0.o [2]
+__basic_malloc_intern        0x1271   0x96  Code  Lc  heap0.o [2]
+__cexit_closeall             0x1d67         Code  Gb  cexit.o [3]
+__close                      0x1b59   0x18  Code  Gb  close.o [4]
+__cmain                      0x1d29         Code  Gb  cmain.o [3]
+__cstart_closeall            0x1ea0         Data  Gb  cstart_closeall.o [3]
+__data_GetMemChunk           0x1399   0x2c  Code  Gb  xgetmemchunk.o [2]
+__data_GetMemChunk::start
+                        0x2000'06d8    0x4  Data  Lc  xgetmemchunk.o [2]
+__dwrite                     0x17a5   0x1e  Code  Gb  dwrite.o [4]
+__exit                        0x871   0x14  Code  Gb  exit.o [4]
+__iar_Fail_s                  0x719   0x22  Code  Gb  xfail_s.o [2]
+__iar_Memchr                  0x771         Code  Gb  memchr.o [3]
+__iar_Stderr            0x2000'00d4   0x48  Data  Gb  xfiles.o [2]
+__iar_Stdin             0x2000'0044   0x48  Data  Gb  xfiles.o [2]
+__iar_Stdout            0x2000'008c   0x48  Data  Gb  xfiles.o [2]
+__iar_Strchr                  0x705         Code  Gb  strchr.o [3]
+__iar_close_ttio              0x885   0x2c  Code  Gb  iarttio.o [4]
+__iar_data_init3             0x1cbd   0x28  Code  Gb  data_init.o [3]
+__iar_get_ttio                0x8b1   0x4c  Code  Gb  iarttio.o [4]
+__iar_globLocale        0x2000'0144   0x48  Data  Lc  xlocale_c.o [2]
+__iar_lookup_ttioh            0x901    0x8  Code  Gb  XShttio.o [2]
+__iar_lz77_init_single3
+                              0x61b   0x7e  Code  Gb  lz77_init_single.o [3]
+__iar_program_start          0x1e7d         Code  Gb  cstartup_M.o [3]
+__iar_sh_Discard             0x16e1   0x3e  Code  Gb  XShHandles.o [2]
+__iar_sh_Move                0x171f   0x44  Code  Gb  XShHandles.o [2]
+__iar_sh_Pos                 0x1763   0x3c  Code  Gb  XShHandles.o [2]
+__iar_sh_stdout              0x17c3   0x20  Code  Gb  iarwstd.o [4]
+__iar_sh_write               0x17e3   0x22  Code  Gb  iarwrite.o [4]
+__iar_ttio_handles      0x2000'013c    0x8  Data  Lc  XShttio.o [2]
+__iar_zero_init3             0x1c1d   0x3c  Code  Gb  zero_init3.o [3]
+__lseek                      0x1685   0x4a  Code  Gb  lseek.o [4]
+__vector_table                  0x0         Data  Gb  startup_Nano100Series.o [1]
+__write                      0x16cf   0x10  Code  Gb  write.o [4]
+_call_main                   0x1d35         Code  Gb  cmain.o [3]
+_exit                        0x1d65         Code  Gb  cexit.o [3]
+_gLocale_mblen                0x6f5    0xa  Code  Gb  xlocale_c.o [2]
+_gLocale_mblenInt             0x6c1   0x34  Code  Gb  xlocale_c.o [2]
+_last_error             0x2000'06e0    0x2  Data  Gb  ecodes.o [1]
+_main                        0x1d43         Code  Gb  cmain.o [3]
+abort                         0x867    0xa  Code  Gb  abort.o [2]
+clear_display                0x13c5   0x22  Code  Gb  bitbang_i2c.o [1]
+currentState            0x2000'06e3    0x1  Data  Gb  uart_p.o [1]
+delay_halfbit_time            0xcd9   0x2e  Code  Gb  soft_I2C.o [1]
+display                      0x146d   0x1a  Code  Gb  bitbang_i2c.o [1]
+drawPixel                    0x13e7   0x86  Code  Gb  bitbang_i2c.o [1]
+ebuf                    0x2000'060c   0x50  Data  Lc  xfiles.o [2]
+exit                         0x1d53    0x8  Code  Gb  exit.o [2]
+expectedLength          0x2000'06e4    0x1  Data  Gb  uart_p.o [1]
+fclose                       0x1ad9   0x80  Code  Gb  fclose.o [2]
+fflush                       0x1639   0x38  Code  Gb  fflush.o [2]
+fflushOne                    0x15c5   0x74  Code  Lc  fflush.o [2]
+fputc                        0x1b85   0x54  Code  Gb  fputc.o [2]
+frameReady              0x2000'06e2    0x1  Data  Gb  uart_p.o [1]
+free                         0x1ad1    0x8  Code  Gb  heaptramp0.o [2]
+fseek                        0x1a05   0x24  Code  Gb  fseek.o [2]
+g_display_buffer        0x2000'018c  0x400  Data  Gb  bitbang_i2c.o [1]
+handle_error                 0x11ad   0x4e  Code  Gb  ecodes.o [1]
+i2c_check_ack                 0xdcf   0x24  Code  Gb  soft_I2C.o [1]
+i2c_init                      0xd07   0x34  Code  Gb  soft_I2C.o [1]
+i2c_send_byte                 0xd81   0x4e  Code  Gb  soft_I2C.o [1]
+i2c_start                     0xd3b   0x20  Code  Gb  soft_I2C.o [1]
+i2c_stop                      0xd5b   0x26  Code  Gb  soft_I2C.o [1]
+i2c_transmit_stream           0xe01   0x52  Code  Gb  soft_I2C.o [1]
+i2c_write_data_stream         0xe53   0x66  Code  Gb  soft_I2C.o [1]
+initBuffer              0x2000'0000   0x34  Data  Gb  bitbang_i2c.o [1]
+lastByteTime            0x2000'06d4    0x4  Data  Gb  uart_p.o [1]
+ledInit                      0x1931   0x10  Code  Gb  ledcontrol.o [1]
+log_error                    0x11fb   0x20  Code  Gb  ecodes.o [1]
+loop                         0x1d5b    0x8  Code  Gb  loop.o [1]
+main                         0x1d47    0xc  Code  Gb  main.o [1]
+memchr                        0x771         Code  Gb  memchr.o [3]
+millis                  0x2000'06cc    0x4  Data  Gb  uart_p.o [1]
+millis500               0x2000'06d0    0x4  Data  Gb  uart_p.o [1]
+obuf                    0x2000'065c   0x50  Data  Lc  xfiles.o [2]
+oled_start                   0x1487   0x52  Code  Gb  bitbang_i2c.o [1]
+printf                       0x1231   0x28  Code  Gb  printf.o [2]
+putchar                      0x1da5   0x10  Code  Gb  putchar.o [2]
+receiveCounter          0x2000'06e7    0x1  Data  Gb  uart_p.o [1]
+refresh_buffer          0x2000'0034    0x8  Data  Gb  bitbang_i2c.o [1]
+remove                       0x1b71   0x14  Code  Gb  remove.o [4]
+rxBuffer                0x2000'06ac    0xc  Data  Gb  uart_p.o [1]
+rxChecksum              0x2000'06e6    0x1  Data  Gb  uart_p.o [1]
+rxIndex                 0x2000'06e5    0x1  Data  Gb  uart_p.o [1]
+sFileInfo               0x2000'058c   0x80  Data  Lc  XShHandles.o [2]
+sec_hand                0x2000'06dc    0x4  Data  Lc  xfail_s.o [2]
+setup                        0x184d   0x58  Code  Gb  setup.o [1]
+strchr                        0x705         Code  Gb  strchr.o [3]
+strlen                        0x761         Code  Gb  strlen.o [3]
+uart_app_init                0x18c5   0x1e  Code  Gb  uartcontrol.o [1]
+uart_handle_error            0x18e3   0x38  Code  Gb  uartcontrol.o [1]
+uart_init                     0xee9   0x74  Code  Gb  uart_p.o [1]
+
+
+[1] = C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\NANO120\Obj
+[2] = dl6M_tlf.a
+[3] = rt6M_tl.a
+[4] = shb_l.a
+
+  7'504 bytes of readonly  code memory
+    502 bytes of readonly  data memory
+  4'840 bytes of readwrite data memory
+
+Errors: none
+Warnings: none

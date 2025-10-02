@@ -1,0 +1,46 @@
+#Generating source browse information for project Template
+
+
+#Abbreviations
+cc = C$:\Program$ Files$ (x86)\IAR$ Systems\Embedded$ Workbench$ 8.3\common\bin\SourceIndexer.exe
+ll = C$:\Program$ Files$ (x86)\IAR$ Systems\Embedded$ Workbench$ 8.3\common\bin\PbdLink.exe
+bd = C$:\Program$ Files$ (x86)\IAR$ Systems\Embedded$ Workbench$ 8.3\common\bin\makeBrowseData.exe
+
+
+
+#Rules
+rule index
+  depfile = $out.dep
+  command = $cc -out=$out -f $in
+rule link
+  command = $ll -M $out $in
+rule browsedata
+  command = $bd $in -output  $out
+
+
+
+#Build steps
+build ledcontrol.pbi : index ledcontrol.xcl
+build oled_control.pbi : index oled_control.xcl
+build oled_font.pbi : index oled_font.xcl
+build uartcontrol.pbi : index uartcontrol.xcl
+build loop.pbi : index loop.xcl
+build main.pbi : index main.xcl
+build setup.pbi : index setup.xcl
+build gpio_p.pbi : index gpio_p.xcl
+build soft_I2C.pbi : index soft_I2C.xcl
+build uart_p.pbi : index uart_p.xcl
+build system_Nano100Series.pbi : index system_Nano100Series.xcl
+build clk.pbi : index clk.xcl
+build gpio.pbi : index gpio.xcl
+build sys.pbi : index sys.xcl
+build uart.pbi : index uart.xcl
+build ecodes.pbi : index ecodes.xcl
+build Template_part0.pbi : link ledcontrol.pbi oled_control.pbi oled_font.pbi uartcontrol.pbi
+build Template_part1.pbi : link loop.pbi main.pbi setup.pbi gpio_p.pbi
+build Template_part2.pbi : link soft_I2C.pbi uart_p.pbi system_Nano100Series.pbi clk.pbi
+build Template_part3.pbi : link gpio.pbi sys.pbi uart.pbi ecodes.pbi
+build Template.pbd : link Template_part0.pbi Template_part1.pbi Template_part2.pbi Template_part3.pbi
+build Template.pbw : browsedata Template.pbd
+
+

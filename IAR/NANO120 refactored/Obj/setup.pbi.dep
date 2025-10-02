@@ -1,0 +1,47 @@
+setup.pbi: \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\IAR\..\inc\ledcontrol.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\IAR\..\inc\soft_I2C.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\IAR\..\inc\oled_font.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\IAR\..\inc\oled_control.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\IAR\..\inc\macros.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\IAR\..\inc\includes.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\IAR\..\inc\uart_p.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\IAR\..\inc\ecodes.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\IAR\..\inc\types.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\lcd.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\i2s.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\wwdt.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\wdt.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\usbd.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\uart.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\timer.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\spi.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\scuart.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\sc.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\rtc.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\pwm.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\pdma.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\crc.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\i2c.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\gpio.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\ebi.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\fmc.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\dac.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\adc.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\clk.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\lib\Nano100\StdDriver\inc\sys.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\IAR\..\lib\Nano100\Device\Nuvoton\Nano100Series\Include\system_Nano100Series.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\IAR\..\lib\Nano100\CMSIS\Include\core_cmFunc.h \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.3\arm\inc\c\iccarm_builtin.h \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.3\arm\inc\c\cmsis_iar.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\IAR\..\lib\Nano100\CMSIS\Include\core_cmInstr.h \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.3\arm\inc\c\DLib_Product.h \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.3\arm\inc\c\DLib_Defaults.h \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.3\arm\inc\c\yvals.h \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.3\arm\inc\c\ycheck.h \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.3\arm\inc\c\stdint.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\IAR\..\lib\Nano100\CMSIS\Include\core_cm0.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\IAR\..\lib\Nano100\Device\Nuvoton\Nano100Series\Include\Nano100Series.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\IAR\..\inc\configs.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\IAR\..\inc\uartcontrol.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\src\core\setup.c

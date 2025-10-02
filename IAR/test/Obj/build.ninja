@@ -1,0 +1,44 @@
+#Generating source browse information for project uart
+
+
+#Abbreviations
+cc = C$:\Program$ Files$ (x86)\IAR$ Systems\Embedded$ Workbench$ 8.3\common\bin\SourceIndexer.exe
+ll = C$:\Program$ Files$ (x86)\IAR$ Systems\Embedded$ Workbench$ 8.3\common\bin\PbdLink.exe
+bd = C$:\Program$ Files$ (x86)\IAR$ Systems\Embedded$ Workbench$ 8.3\common\bin\makeBrowseData.exe
+
+
+
+#Rules
+rule index
+  depfile = $out.dep
+  command = $cc -out=$out -f $in
+rule link
+  command = $ll -M $out $in
+rule browsedata
+  command = $bd $in -output  $out
+
+
+
+#Build steps
+build bitbang.pbi : index bitbang.xcl
+build ledcontrol.pbi : index ledcontrol.xcl
+build soft_I2C.pbi : index soft_I2C.xcl
+build uartcontrol.pbi : index uartcontrol.xcl
+build loop.pbi : index loop.xcl
+build main.pbi : index main.xcl
+build setup.pbi : index setup.xcl
+build uart_p.pbi : index uart_p.xcl
+build clk.pbi : index clk.xcl
+build gpio.pbi : index gpio.xcl
+build sys.pbi : index sys.xcl
+build system_M480.pbi : index system_M480.xcl
+build uart.pbi : index uart.xcl
+build ecodes.pbi : index ecodes.xcl
+build uart_part0.pbi : link bitbang.pbi ledcontrol.pbi soft_I2C.pbi uartcontrol.pbi
+build uart_part1.pbi : link loop.pbi main.pbi setup.pbi uart_p.pbi
+build uart_part2.pbi : link clk.pbi gpio.pbi sys.pbi system_M480.pbi
+build uart_part3.pbi : link uart.pbi ecodes.pbi
+build uart.pbd : link uart_part0.pbi uart_part1.pbi uart_part2.pbi uart_part3.pbi
+build uart.pbw : browsedata uart.pbd
+
+

@@ -1,0 +1,106 @@
+# ==============================================================================
+# A. CONFIGURATION
+# ==============================================================================
+
+# Toolchain Prefix (should be 'arm-none-eabi')
+TOOLCHAIN_PREFIX := arm-none-eabi
+
+# Compiler and Linker
+CC := $(TOOLCHAIN_PREFIX)-gcc
+AS := $(TOOLCHAIN_PREFIX)-as
+LD := $(TOOLCHAIN_PREFIX)-ld
+OBJCOPY := $(TOOLCHAIN_PREFIX)-objcopy
+GDB := $(TOOLCHAIN_PREFIX)-gdb
+
+# Target MCU Architecture Flags (M4 is common for Nuvoton)
+# Adjust these based on your specific Nuvoton Cortex-M core (M0, M4, M23, etc.)
+# Example for Cortex-M4:
+ARCH_FLAGS := -mcpu=cortex-m0 -mthumb -mfloat-abi=hard -mfpu=fpv4-sp-d1
+
+# Build Directories
+BUILD_DIR := Build
+SRC_DIRS := Src Libs/CMSIS # Add all directories containing source files
+INC_DIRS := Inc Libs/CMSIS/Include # Add all directories containing header files
+
+# Output File Name (without extension)
+PROJECT_NAME := firmware
+
+# Linker Script (must be provided by Nuvoton or your development environment)
+LDSCRIPT := Libs/CMSIS/linker_script.ld 
+
+# Source File Extensions
+C_SRCS := $(foreach dir, $(SRC_DIRS), $(wildcard $(dir)/*.c))
+CPP_SRCS := $(foreach dir, $(SRC_DIRS), $(wildcard $(dir)/*.cpp))
+ASM_SRCS := $(foreach dir, $(SRC_DIRS), $(wildcard $(dir)/*.s))
+
+# ==============================================================================
+# B. FLAGS
+# ==============================================================================
+
+# Include Paths
+INC_FLAGS := $(foreach dir, $(INC_DIRS), -I$(dir))
+
+# Compiler Options for C
+CFLAGS := $(ARCH_FLAGS) -Wall -Wextra -Os -g3 -std=gnu11 -MMD -MP $(INC_FLAGS)
+CFLAGS += -ffunction-sections -fdata-sections -specs=nano.specs
+
+# Compiler Options for C++ (if used)
+CXXFLAGS := $(CFLAGS) -std=gnu++17 -fno-exceptions -fno-rtti
+
+# Assembler Options
+ASFLAGS := $(ARCH_FLAGS) -g3 -x assembler-with-cpp $(INC_FLAGS)
+
+# Linker Options
+LDFLAGS := $(ARCH_FLAGS) -Wl,--gc-sections -T$(LDSCRIPT)
+LDFLAGS += -Wl,-Map=$(BUILD_DIR)/$(PROJECT_NAME).map
+
+# ==============================================================================
+# C. BUILD TARGETS
+# ==============================================================================
+
+# Create list of all source and object files
+SRCS := $(C_SRCS) $(CPP_SRCS) $(ASM_SRCS)
+OBJS := $(patsubst %.c, $(BUILD_DIR)/%.o, $(notdir $(C_SRCS)))
+OBJS += $(patsubst %.cpp, $(BUILD_DIR)/%.o, $(notdir $(CPP_SRCS)))
+OBJS += $(patsubst %.s, $(BUILD_DIR)/%.o, $(notdir $(ASM_SRCS)))
+DEPS := $(OBJS:.o=.d)
+
+# Default target: builds the project
+.PHONY: all
+all: $(BUILD_DIR)/$(PROJECT_NAME).elf
+
+# Main link rule: combines object files into the final ELF
+$(BUILD_DIR)/$(PROJECT_NAME).elf: $(BUILD_DIR) $(OBJS) $(LDSCRIPT)
+	@echo "Linking $@"
+	$(CC) $(OBJS) $(LDFLAGS) -o $@
+	$(OBJCOPY) -O binary $@ $(BUILD_DIR)/$(PROJECT_NAME).bin
+	$(OBJCOPY) -O ihex $@ $(BUILD_DIR)/$(PROJECT_NAME).hex
+	@echo "Build successful: $(BUILD_DIR)/$(PROJECT_NAME).bin"
+
+# Rule to create the build directory
+$(BUILD_DIR):
+	mkdir -p $@
+
+# Rule to compile C files
+$(BUILD_DIR)/%.o: Src/%.c | $(BUILD_DIR)
+	@echo "Compiling $<"
+	$(CC) $(CFLAGS) -c $< -o $@
+
+# Rule to compile C++ files
+$(BUILD_DIR)/%.o: Src/%.cpp | $(BUILD_DIR)
+	@echo "Compiling $<"
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Rule to compile Assembly files
+$(BUILD_DIR)/%.o: Libs/CMSIS/%.s | $(BUILD_DIR)
+	@echo "Assembling $<"
+	$(AS) $(ASFLAGS) -c $< -o $@
+
+# Include dependency files
+-include $(DEPS)
+
+# Clean target: removes all generated files
+.PHONY: clean
+clean:
+	@echo "Cleaning build directory..."
+	$(RM) -r $(BUILD_DIR)

@@ -1,0 +1,26 @@
+{
+  "workspace": {
+    "path": "${workspaceFolder}\\IAR\\LEDviaUART.eww"
+  },
+  "workspaces": {
+    "${workspaceFolder}\\LEDviaUART.eww": {
+      "configs": {
+        "${workspaceFolder}\\Template.ewp": "Release"
+      },
+      "selected": {
+        "path": "${workspaceFolder}\\Template.ewp"
+      }
+    },
+    "${workspaceFolder}\\IAR\\LEDviaUART.eww": {
+      "configs": {
+        "${workspaceFolder}\\IAR\\Template.ewp": "Release"
+      },
+      "selected": {
+        "path": "${workspaceFolder}\\IAR\\Template.ewp"
+      }
+    }
+  },
+  "workbench": {
+    "path": "C:\\Program Files (x86)\\IAR Systems\\Embedded Workbench 8.3"
+  }
+}

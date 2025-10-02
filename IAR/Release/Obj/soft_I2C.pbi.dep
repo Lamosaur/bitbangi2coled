@@ -1,0 +1,7 @@
+soft_I2C.pbi: \
+  C:\Program\ Files\ (x86)\IAR\ Systems\Embedded\ Workbench\ 8.3\arm\inc\c\stdint.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\utils\ecodes.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\utils\types.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\utils\includes.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\soft_I2C.h \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\soft_I2C.c
