@@ -24,13 +24,16 @@ void pulse_test();
 
 #if PLATFORM == PLATFORM_M482ZIDAE
 #define I2C_DELAY_CALIB_VAL   ((uint32_t)84) //   5 us 
+#define t_su_dat_ ((uint32_t)10) //625 ns
+
 #elif PLATFORM == PLATFORM_NANO120SERIES
-#define I2C_DELAY_CALIB_VAL   ((uint32_t)10) //   5 us 
+#define I2C_DELAY_CALIB_VAL   ((uint32_t)11) //   5 us 
+#define t_su_dat_ ((uint32_t)3) //625 ns
+
 #endif
 
-#define t_su_dat_ ((uint32_t)10) //625 ns
 #define delay_100 ((uint8_t) 20)
-#define delay_2000 ((uint32_t) 800)
+#define delay_2000 ((uint32_t) 3200) // 30ms, 20ms is too little
 #define delay_5 ((uint8_t) 2)
 #define delay_def ((uint8_t) 1)
 #define HIGH 1

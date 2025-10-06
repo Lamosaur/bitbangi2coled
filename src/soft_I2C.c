@@ -67,17 +67,17 @@ void i2c_send_bit(uint8_t bit) {
     delay_halfbit_time(delay_def);
     SDA_pin = (bit) ? HIGH : LOW; // Set the data line
 
-    // Data setup time delay
-    #if PLATFORM == PLATFORM_M482ZIDAE
+    // Data setup time 
         for (volatile uint32_t i = 0; i < t_su_dat_; i++) {
             __NOP();
         }
-    #endif
 
     SCL_pin = HIGH; // Clock high - slave reads the bit
     delay_halfbit_time(delay_def);
     SCL_pin = LOW;  // Clock low - end of bit transmission
+    #if PLATFORM == PLATFORM_M482ZIDAE
     delay_halfbit_time(delay_def);
+    #endif
 }
 
 void i2c_send_byte(uint8_t byte) {

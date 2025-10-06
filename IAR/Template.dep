@@ -1,212 +1,276 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project>
     <fileVersion>4</fileVersion>
-    <fileChecksum>874560103</fileChecksum>
+    <fileChecksum>608461006</fileChecksum>
     <configuration>
         <name>M482</name>
         <outputs>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\NuMicro.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\crypto_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\sys.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\system_M480.h</file>
+            <file>$PROJ_DIR$\..\inc\oled_font.h</file>
+            <file>$PROJ_DIR$\..\inc\ledcontrol.h</file>
+            <file>$PROJ_DIR$\..\src\ledcontrol.c</file>
+            <file>$PROJ_DIR$\..\src\oled_control.c</file>
+            <file>$PROJ_DIR$\..\src\uartcontrol.c</file>
+            <file>$PROJ_DIR$\..\src\core\loop.c</file>
+            <file>$PROJ_DIR$\..\src\core\main.c</file>
+            <file>$PROJ_DIR$\..\inc\uartcontrol.h</file>
+            <file>$PROJ_DIR$\..\src\oled_font.c</file>
+            <file>$PROJ_DIR$\..\src\core\setup.c</file>
+            <file>$PROJ_DIR$\..\inc\gpio_p.h</file>
+            <file>$PROJ_DIR$\..\inc\oled_control.h</file>
+            <file>$PROJ_DIR$\..\inc\soft_I2C.h</file>
+            <file>$PROJ_DIR$\..\inc\uart_p.h</file>
+            <file>$PROJ_DIR$\..\src\soft_I2C.c</file>
             <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\M480.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\usbd_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\uuart_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\rtc.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\spi_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\CMSIS\Include\cmsis_version.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\spi.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\usci_spi.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\crc.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\ui2c_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\CMSIS\Include\mpu_armv7.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\wwdt.h</file>
+            <file>$PROJ_DIR$\..\src\gpio_p.c</file>
+            <file>$PROJ_DIR$\..\src\uart_p.c</file>
             <file>$PROJ_DIR$\M482\List\Template.map</file>
-            <file>$PROJ_DIR$\M482\Obj\timer.o</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\otg.h</file>
+            <file>$PROJ_DIR$\M482\Exe\Template.out</file>
             <file>$TOOLKIT_DIR$\inc\c\DLib_Config_Full.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\scuart.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\eadc_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\DLib_Defaults.h</file>
-            <file>$PROJ_DIR$\M482\Obj\ecodes.xcl</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\rtc_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\qspi_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\ebi.h</file>
-            <file>$TOOLKIT_DIR$\lib\rt7M_tl.a</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\timer.h</file>
-            <file>$TOOLKIT_DIR$\config\generic_cortex.icf</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\qei.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\clk.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\usbh_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\qei_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\gpio.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\sc_reg.h</file>
-            <file>$PROJ_DIR$\M482\Obj\bitbang_i2c.xcl</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\fmc.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\usci_uart.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\ecap_reg.h</file>
-            <file>$PROJ_DIR$\peripheral\uart_p.c</file>
-            <file>$PROJ_DIR$\M482\Obj\main.__cstat.et</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\hsusbd.h</file>
-            <file>$PROJ_DIR$\M482\Obj\gpio.__cstat.et</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\i2c_reg.h</file>
-            <file>$PROJ_DIR$\bitbang_i2c.c</file>
-            <file>$PROJ_DIR$\M482\Obj\uart_p.o</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\epwm.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\dac.h</file>
-            <file>$PROJ_DIR$\utils\macros.h</file>
-            <file>$PROJ_DIR$\utils\types.h</file>
-            <file>$PROJ_DIR$\M482\Exe\Template.bin</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\can_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\timer_pwm.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\acmp.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\crc_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\wdt.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\CMSIS\Include\cmsis_compiler.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\sdh_reg.h</file>
-            <file>$PROJ_DIR$\utils\ecodes.h</file>
-            <file>$PROJ_DIR$\M482\Obj\uart_p.xcl</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\emac_reg.h</file>
-            <file>$TOOLKIT_DIR$\lib\dl7M_tlf.a</file>
-            <file>$PROJ_DIR$\uartcontrol.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\pdma.h</file>
-            <file>$PROJ_DIR$\core\setup.c</file>
-            <file>$TOOLKIT_DIR$\inc\c\ycheck.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\bpwm_reg.h</file>
-            <file>$PROJ_DIR$\M482\Obj\uart.__cstat.et</file>
-            <file>$TOOLKIT_DIR$\inc\c\DLib_Product.h</file>
-            <file>$PROJ_DIR$\gpio_p.c</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\fmc_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\epwm_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\hsotg_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\hsotg.h</file>
-            <file>$PROJ_DIR$\M482\Obj\loop.o</file>
-            <file>$TOOLKIT_DIR$\inc\c\cmsis_iar.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\uspi_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\stdio.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\DLib_Product_string.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\sys_reg.h</file>
-            <file>$PROJ_DIR$\M482\Obj\ledcontrol.xcl</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\hsusbh_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\pdma_reg.h</file>
-            <file>$PROJ_DIR$\M482\Obj\system_M480.xcl</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\eadc.h</file>
-            <file>$PROJ_DIR$\M482\Obj\setup.o</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\uart.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\spim_reg.h</file>
+            <file>$PROJ_DIR$\M482\Obj\startup_M480.o</file>
             <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\CMSIS\Include\core_cm4.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\ccap_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\iccarm_builtin.h</file>
-            <file>$PROJ_DIR$\M482\Obj\ecodes.__cstat.et</file>
-            <file>$TOOLKIT_DIR$\inc\c\string.h</file>
-            <file>$PROJ_DIR$\M482\Obj\clk.xcl</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\acmp_reg.h</file>
+            <file>$PROJ_DIR$\M482\Obj\sys.o</file>
+            <file>$PROJ_DIR$\M482\Obj\soft_I2C.xcl</file>
+            <file>$TOOLKIT_DIR$\inc\c\yvals.h</file>
+            <file>$PROJ_DIR$\M482\Obj\uart.o</file>
+            <file>$PROJ_DIR$\M482\Obj\sys.xcl</file>
+            <file>$PROJ_DIR$\M482\Obj\gpio_p.xcl</file>
+            <file>$PROJ_DIR$\M482\Obj\main.xcl</file>
+            <file>$PROJ_DIR$\M482\Obj\clk.o</file>
+            <file>$PROJ_DIR$\M482\Obj\gpio.xcl</file>
+            <file>$PROJ_DIR$\M482\Obj\loop.xcl</file>
+            <file>$PROJ_DIR$\M482\Obj\system_M480.o</file>
+            <file>$PROJ_DIR$\M482\Obj\setup.xcl</file>
+            <file>$PROJ_DIR$\M482\Obj\loop.o</file>
+            <file>$TOOLKIT_DIR$\inc\c\ycheck.h</file>
+            <file>$TOOLKIT_DIR$\lib\dl7M_tlf.a</file>
+            <file>$PROJ_DIR$\M482\Obj\system_M480.xcl</file>
+            <file>$PROJ_DIR$\M482\Obj\soft_I2C.o</file>
+            <file>$PROJ_DIR$\M482\Obj\oled_font.o</file>
+            <file>$PROJ_DIR$\M482\Obj\Template.pbd</file>
+            <file>$PROJ_DIR$\M482\Obj\oled_control.xcl</file>
+            <file>$PROJ_DIR$\M482\Obj\oled_control.o</file>
+            <file>$PROJ_DIR$\M482\Obj\oled_font.xcl</file>
+            <file>$PROJ_DIR$\M482\Obj\timer.o</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Defaults.h</file>
+            <file>$PROJ_DIR$\M482\Obj\uart_p.o</file>
+            <file>$PROJ_DIR$\M482\Exe\Template.bin</file>
+            <file>$TOOLKIT_DIR$\config\generic_cortex.icf</file>
+            <file>$PROJ_DIR$\M482\Obj\uart_p.xcl</file>
+            <file>$TOOLKIT_DIR$\lib\rt7M_tl.a</file>
+            <file>$PROJ_DIR$\M482\Obj\ecodes.xcl</file>
             <file>$PROJ_DIR$\M482\Obj\gpio_p.o</file>
             <file>$PROJ_DIR$\M482\Obj\uartcontrol.o</file>
-            <file>$TOOLKIT_DIR$\lib\shb_l.a</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\wdt_reg.h</file>
-            <file>$PROJ_DIR$\M482\Obj\main.o</file>
-            <file>$PROJ_DIR$\M482\Obj\ledcontrol.o</file>
-            <file>$PROJ_DIR$\M482\Obj\gpio.o</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\gpio.c</file>
-            <file>$PROJ_DIR$\M482\Obj\uartcontrol.xcl</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\uart.c</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\trng.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\stdint.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\clk_reg.h</file>
-            <file>$PROJ_DIR$\M482\Obj\soft_I2C.__cstat.et</file>
-            <file>$PROJ_DIR$\M482\Obj\system_M480.__cstat.et</file>
-            <file>$TOOLKIT_DIR$\inc\c\ysizet.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\timer_reg.h</file>
-            <file>$PROJ_DIR$\M482\Obj\ecodes.o</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\usci_i2c.h</file>
-            <file>$PROJ_DIR$\M482\Obj\clk.__cstat.et</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\ebi_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\ccap.h</file>
-            <file>$PROJ_DIR$\M482\Obj\timer.xcl</file>
-            <file>$PROJ_DIR$\M482\Obj\bitbang_i2c.__cstat.et</file>
+            <file>$TOOLKIT_DIR$\inc\c\iccarm_builtin.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Product.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Product_string.h</file>
             <file>$PROJ_DIR$\M482\Obj\uart.xcl</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\ecap.h</file>
+            <file>$PROJ_DIR$\M482\Obj\timer.xcl</file>
+            <file>$PROJ_DIR$\M482\Obj\uartcontrol.xcl</file>
+            <file>$TOOLKIT_DIR$\inc\c\stdint.h</file>
+            <file>$PROJ_DIR$\M482\Obj\ledcontrol.o</file>
+            <file>$PROJ_DIR$\M482\Obj\setup.o</file>
+            <file>$TOOLKIT_DIR$\inc\c\cmsis_iar.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\string.h</file>
+            <file>$PROJ_DIR$\M482\Obj\gpio.o</file>
+            <file>$TOOLKIT_DIR$\inc\c\stdio.h</file>
+            <file>$PROJ_DIR$\M482\Obj\ledcontrol.xcl</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\clk.c</file>
+            <file>$PROJ_DIR$\..\inc\includes.h</file>
+            <file>$PROJ_DIR$\..\inc\types.h</file>
+            <file>$PROJ_DIR$\..\inc\configs.h</file>
+            <file>$PROJ_DIR$\..\src\ecodes.c</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\uart.c</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\Device\Nuvoton\Nano100Series\Include\system_Nano100Series.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\ysizet.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\src\sys.c</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\sys.c</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\gpio.c</file>
+            <file>$PROJ_DIR$\M482\Obj\clk.xcl</file>
+            <file>$PROJ_DIR$\..\inc\macros.h</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\Device\Nuvoton\Nano100Series\Source\system_Nano100Series.c</file>
+            <file>$PROJ_DIR$\M482\Obj\main.o</file>
+            <file>$PROJ_DIR$\..\inc\ecodes.h</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\Device\Nuvoton\Nano100Series\Include\Nano100Series.h</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\Device\Nuvoton\Nano100Series\Source\IAR\startup_Nano100Series.s</file>
+            <file>$TOOLKIT_DIR$\lib\shb_l.a</file>
+            <file>$PROJ_DIR$\M482\Obj\ecodes.o</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Source\IAR\startup_M480.s</file>
+            <file>$PROJ_DIR$\..\lib\M480\CMSIS\Include\cmsis_compiler.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\sys_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\bpwm_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\wdt_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\qei_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\CMSIS\Include\core_cm4.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\spim_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\i2c_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\uuart_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\wwdt_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\i2s_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\pdma_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\M480.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\timer_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\uspi_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\emac_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\CMSIS\Include\mpu_armv7.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\spi_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\qspi_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\rtc_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\gpio_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\system_M480.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\CMSIS\Include\cmsis_version.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\clk_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\fmc_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\ecap_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\epwm_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\uart_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\sc_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\opa.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\crc.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\ebi.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\eadc.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\can.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\usci_i2c.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\i2s.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\rtc.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\usci_uart.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\timer.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\spim.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\usbd.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\sc.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\otg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\pdma.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\epwm.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\crypto.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\bpwm.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\trng.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\wdt.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\spi.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\sdh.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\qspi.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\scuart.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\hsusbd.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\timer_pwm.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\i2c.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\fmc.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\wwdt.h</file>
+            <file>$TOOLKIT_DIR$\lib\m7M_tl.a</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Source\system_M480.c</file>
+            <file>$PROJ_DIR$\M482\Obj\gpio.__cstat.et</file>
+            <file>$PROJ_DIR$\M482\Obj\clk.__cstat.et</file>
+            <file>$PROJ_DIR$\M482\Obj\system_M480.__cstat.et</file>
+            <file>$PROJ_DIR$\M482\Obj\oled_control.__cstat.et</file>
             <file>$PROJ_DIR$\M482\Obj\loop.__cstat.et</file>
-            <file>$PROJ_DIR$\bitbang_i2c.h</file>
-            <file>$PROJ_DIR$\M482\Obj\sys.__cstat.et</file>
-            <file>$PROJ_DIR$\M482\Obj\main.xcl</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\sys.c</file>
-            <file>$PROJ_DIR$\M482\Obj\soft_I2C.xcl</file>
-            <file>$PROJ_DIR$\M482\Obj\startup_M480.o</file>
-            <file>$PROJ_DIR$\M482\Obj\sys.o</file>
-            <file>$PROJ_DIR$\M482\Obj\gpio_p.xcl</file>
-            <file>$PROJ_DIR$\M482\Obj\uartcontrol.__cstat.et</file>
-            <file>$PROJ_DIR$\M482\Obj\sys.xcl</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\wwdt_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\crypto.h</file>
-            <file>$PROJ_DIR$\M482\Obj\gpio_p.__cstat.et</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\uart_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\yvals.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\bpwm.h</file>
-            <file>$PROJ_DIR$\soft_I2C.c</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\clk.c</file>
             <file>$PROJ_DIR$\M482\Obj\timer.__cstat.et</file>
-            <file>$PROJ_DIR$\utils\ecodes.c</file>
-            <file>$PROJ_DIR$\M482\Obj\gpio.xcl</file>
-            <file>$PROJ_DIR$\utils\includes.h</file>
-            <file>$PROJ_DIR$\core\main.c</file>
-            <file>$PROJ_DIR$\uartcontrol.c</file>
-            <file>$PROJ_DIR$\M482\Obj\loop.xcl</file>
-            <file>$PROJ_DIR$\M482\Obj\setup.xcl</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\otg_reg.h</file>
-            <file>$PROJ_DIR$\M482\Obj\uart.o</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\Device\Nuvoton\M480\Source\system_M480.c</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\sdh.h</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\Device\Nuvoton\M480\Source\IAR\startup_M480.s</file>
-            <file>$PROJ_DIR$\ledcontrol.h</file>
-            <file>$PROJ_DIR$\M482\Obj\soft_I2C.o</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\opa_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\qspi.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\sc.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\i2s_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\spim.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\gpio_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\usbd.h</file>
-            <file>$PROJ_DIR$\M482\Obj\setup.__cstat.et</file>
+            <file>$PROJ_DIR$\M482\Obj\uart.__cstat.et</file>
+            <file>$PROJ_DIR$\M482\Obj\oled_font.__cstat.et</file>
             <file>$PROJ_DIR$\M482\Obj\ledcontrol.__cstat.et</file>
-            <file>$PROJ_DIR$\gpio_p.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\emac.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\opa.h</file>
-            <file>$PROJ_DIR$\ledcontrol.c</file>
-            <file>$TOOLKIT_DIR$\lib\m7M_tls.a</file>
-            <file>$PROJ_DIR$\utils\configs.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\can.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\dac_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\i2s.h</file>
-            <file>$PROJ_DIR$\M482\Obj\bitbang_i2c.o</file>
-            <file>$PROJ_DIR$\M482\Exe\Template.out</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\timer.c</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\hsusbd_reg.h</file>
-            <file>$PROJ_DIR$\soft_I2C.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\trng_reg.h</file>
-            <file>$PROJ_DIR$\peripheral\uart_p.h</file>
-            <file>$PROJ_DIR$\M482\Obj\system_M480.o</file>
+            <file>$PROJ_DIR$\M482\Obj\main.__cstat.et</file>
+            <file>$PROJ_DIR$\M482\Obj\sys.__cstat.et</file>
+            <file>$PROJ_DIR$\M482\Obj\soft_I2C.__cstat.et</file>
+            <file>$PROJ_DIR$\M482\Obj\uartcontrol.__cstat.et</file>
+            <file>$PROJ_DIR$\M482\Obj\gpio_p.__cstat.et</file>
+            <file>$PROJ_DIR$\M482\Obj\setup.__cstat.et</file>
             <file>$PROJ_DIR$\M482\Obj\uart_p.__cstat.et</file>
-            <file>$PROJ_DIR$\M482\Obj\clk.o</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\i2c.h</file>
-            <file>$PROJ_DIR$\core\loop.c</file>
+            <file>$PROJ_DIR$\M482\Obj\ecodes.__cstat.et</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\uart.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\usci_spi.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\hsusbd_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\usbh_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\acmp_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\eadc_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\gpio.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\usbd_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\ui2c_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\otg_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\opa_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\ecap.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\ccap.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\qei.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\hsotg_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\sdh_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\crc_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\can_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\dac_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\sys.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\trng_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\hsusbh_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\ebi_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\ccap_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\clk.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\acmp.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\dac.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\crypto_reg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\emac.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\NuMicro.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\inc\hsotg.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\src\gpio.c</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\src\timer.c</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\src\sys.c</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\src\uart.c</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Source\IAR\startup_M480.s</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\src\clk.c</file>
         </outputs>
         <file>
             <name>[ROOT_NODE]</name>
             <outputs>
                 <tool>
                     <name>ILINK</name>
-                    <file> 16 175</file>
+                    <file> 19 18</file>
                 </tool>
             </outputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\peripheral\uart_p.c</name>
+            <name>$PROJ_DIR$\..\src\ledcontrol.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 46</file>
+                    <file> 62</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 68</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 158</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 1 70 72 102 95 61 36 25 46 20 56 112 90 64 55 106 111 91 113 114 110 101 103 93 99 109 116 92 94 115 117 105 118 100 107 108 96 97 98 104 175 184 182 189 174 169 170 188 176 181 183 194 187 172 185 171 177 190 186 191 192 193 195 167 168 173 179 178 180 128 144 133 135 137 146 129 145 125 134 122 136 138 147 119 120 121 124 142 131 139 141 123 126 127 140 67 76 130 143 132 197 196 71 84 13 81</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\src\oled_control.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 43</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 42</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 153</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 11 0 61 36 25 46 20 56 70 72 102 95 112 90 64 55 106 111 91 113 114 110 101 103 93 99 109 116 92 94 115 117 105 118 100 107 108 96 97 98 104 175 184 182 189 174 169 170 188 176 181 183 194 187 172 185 171 177 190 186 191 192 193 195 167 168 173 179 178 180 128 144 133 135 137 146 129 145 125 134 122 136 138 147 119 120 121 124 142 131 139 141 123 126 127 140 67 76 130 143 132 197 196 71 84 13 81 12</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\src\uartcontrol.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 54</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
@@ -214,305 +278,89 @@
                 </tool>
                 <tool>
                     <name>__cstat</name>
-                    <file> 182</file>
+                    <file> 162</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 180 59 107 66 137 22 19 69 144 4 89 9 57 76 91 14 3 80 108 71 161 83 112 99 133 24 72 67 33 39 136 61 35 159 8 25 88 44 6 77 13 52 58 116 5 177 32 82 149 73 55 1 179 21 172 95 156 90 2 31 54 48 166 87 11 34 117 121 30 28 53 64 134 106 37 160 184 173 47 85 138 56 15 167 12 26 114 20 158 10 157 171 7 38 152 78 111 162 42 18 74 0 50 49 170 93 79</file>
+                    <file> 7 70 72 102 95 61 36 25 46 20 56 112 90 64 55 106 111 91 113 114 110 101 103 93 99 109 116 92 94 115 117 105 118 100 107 108 96 97 98 104 175 184 182 189 174 169 170 188 176 181 183 194 187 172 185 171 177 190 186 191 192 193 195 167 168 173 179 178 180 128 144 133 135 137 146 129 145 125 134 122 136 138 147 119 120 121 124 142 131 139 141 123 126 127 140 67 76 130 143 132 197 196 71 84 13 81 11 0 12 1</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\bitbang_i2c.c</name>
+            <name>$PROJ_DIR$\..\src\core\loop.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 174</file>
+                    <file> 35</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 36</file>
+                    <file> 32</file>
                 </tool>
                 <tool>
                     <name>__cstat</name>
-                    <file> 119</file>
+                    <file> 154</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 123 144 4 89 107 66 137 22 19 69 9 57 76 91 14 3 80 108 71 161 83 112 99 133 24 72 67 33 39 136 61 35 159 8 25 88 44 6 77 13 52 58 116 5 177 32 82 149 73 55 1 179 21 172 95 156 90 2 31 54 48 166 87 11 34 117 121 30 28 53 64 134 106 37 160 184 173 47 85 138 56 15 167 12 26 114 20 158 10 157 171 7 38 152 78 111 162 42 18 74 0 50 59 180 49 170 178</file>
+                    <file> 7 70 72 102 95 61 36 25 46 20 56 112 90 64 55 106 111 91 113 114 110 101 103 93 99 109 116 92 94 115 117 105 118 100 107 108 96 97 98 104 175 184 182 189 174 169 170 188 176 181 183 194 187 172 185 171 177 190 186 191 192 193 195 167 168 173 179 178 180 128 144 133 135 137 146 129 145 125 134 122 136 138 147 119 120 121 124 142 131 139 141 123 126 127 140 67 76 130 143 132 197 196 71 84 13 81 11 0 12 1</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\core\setup.c</name>
+            <name>$PROJ_DIR$\..\src\core\main.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 86</file>
+                    <file> 83</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 148</file>
+                    <file> 29</file>
                 </tool>
                 <tool>
                     <name>__cstat</name>
-                    <file> 163</file>
+                    <file> 159</file>
+                </tool>
+            </outputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\src\oled_font.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 40</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 44</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 157</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 154 144 4 89 107 66 137 22 19 69 9 57 76 91 14 3 80 108 71 161 83 112 99 133 24 72 67 33 39 136 61 35 159 8 25 88 44 6 77 13 52 58 116 5 177 32 82 149 73 55 1 179 21 172 95 156 90 2 31 54 48 166 87 11 34 117 121 30 28 53 64 134 106 37 160 184 173 47 85 138 56 15 167 12 26 114 20 158 10 157 171 7 38 152 78 111 162 42 18 74 0 50 59 180 49 170 63</file>
+                    <file> 0 61 36 25 46 20 56</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\gpio_p.c</name>
+            <name>$PROJ_DIR$\..\src\core\setup.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 96</file>
+                    <file> 63</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 130</file>
-                </tool>
-                <tool>
-                    <name>__cstat</name>
-                    <file> 135</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 165</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\gpio.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 102</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 143</file>
-                </tool>
-                <tool>
-                    <name>__cstat</name>
-                    <file> 43</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 0 4 89 107 66 137 22 19 69 9 57 76 91 14 3 80 108 71 161 83 112 99 133 24 72 67 33 39 136 61 35 159 8 25 88 44 6 77 13 52 58 116 5 177 32 82 149 73 55 1 179 21 172 95 156 90 2 31 54 48 166 87 11 34 117 121 30 28 53 64 134 106 37 160 184 173 47 85 138 56 15 167 12 26 114 20 158 10 157 171 7 38 152 78 111 162 42 18 74</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\uart.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 150</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 120</file>
-                </tool>
-                <tool>
-                    <name>__cstat</name>
-                    <file> 68</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 78 66 137 22 19 69 111 0 4 89 107 9 57 76 91 14 3 80 108 71 161 83 112 99 133 24 72 67 33 39 136 61 35 159 8 25 88 44 6 77 13 52 58 116 5 177 32 82 149 73 55 1 179 21 172 95 156 90 2 31 54 48 166 87 11 34 117 121 30 28 53 64 134 106 37 160 184 173 47 85 138 56 15 167 12 26 114 20 158 10 157 171 7 38 152 162 42 18 74</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\sys.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 129</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 132</file>
-                </tool>
-                <tool>
-                    <name>__cstat</name>
-                    <file> 124</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 0 4 89 107 66 137 22 19 69 9 57 76 91 14 3 80 108 71 161 83 112 99 133 24 72 67 33 39 136 61 35 159 8 25 88 44 6 77 13 52 58 116 5 177 32 82 149 73 55 1 179 21 172 95 156 90 2 31 54 48 166 87 11 34 117 121 30 28 53 64 134 106 37 160 184 173 47 85 138 56 15 167 12 26 114 20 158 10 157 171 7 38 152 78 111 162 42 18 74</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\soft_I2C.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 155</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 127</file>
-                </tool>
-                <tool>
-                    <name>__cstat</name>
-                    <file> 109</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 178 144 4 89 107 66 137 22 19 69 9 57 76 91 14 3 80 108 71 161 83 112 99 133 24 72 67 33 39 136 61 35 159 8 25 88 44 6 77 13 52 58 116 5 177 32 82 149 73 55 1 179 21 172 95 156 90 2 31 54 48 166 87 11 34 117 121 30 28 53 64 134 106 37 160 184 173 47 85 138 56 15 167 12 26 114 20 158 10 157 171 7 38 152 78 111 162 42 18 74 0 50 59 180 49 170</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\clk.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 183</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 94</file>
-                </tool>
-                <tool>
-                    <name>__cstat</name>
-                    <file> 115</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 0 4 89 107 66 137 22 19 69 9 57 76 91 14 3 80 108 71 161 83 112 99 133 24 72 67 33 39 136 61 35 159 8 25 88 44 6 77 13 52 58 116 5 177 32 82 149 73 55 1 179 21 172 95 156 90 2 31 54 48 166 87 11 34 117 121 30 28 53 64 134 106 37 160 184 173 47 85 138 56 15 167 12 26 114 20 158 10 157 171 7 38 152 78 111 162 42 18 74</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\utils\ecodes.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 113</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 23</file>
-                </tool>
-                <tool>
-                    <name>__cstat</name>
-                    <file> 92</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 59 107 66 137 22 19 69 78 111</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\core\main.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 100</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 125</file>
-                </tool>
-                <tool>
-                    <name>__cstat</name>
-                    <file> 41</file>
-                </tool>
-            </outputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\uartcontrol.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 97</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 104</file>
-                </tool>
-                <tool>
-                    <name>__cstat</name>
-                    <file> 131</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 63 144 4 89 107 66 137 22 19 69 9 57 76 91 14 3 80 108 71 161 83 112 99 133 24 72 67 33 39 136 61 35 159 8 25 88 44 6 77 13 52 58 116 5 177 32 82 149 73 55 1 179 21 172 95 156 90 2 31 54 48 166 87 11 34 117 121 30 28 53 64 134 106 37 160 184 173 47 85 138 56 15 167 12 26 114 20 158 10 157 171 7 38 152 78 111 162 42 18 74 0 50 59 180 49 170</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\Device\Nuvoton\M480\Source\system_M480.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 181</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 84</file>
-                </tool>
-                <tool>
-                    <name>__cstat</name>
-                    <file> 110</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 0 4 89 107 66 137 22 19 69 9 57 76 91 14 3 80 108 71 161 83 112 99 133 24 72 67 33 39 136 61 35 159 8 25 88 44 6 77 13 52 58 116 5 177 32 82 149 73 55 1 179 21 172 95 156 90 2 31 54 48 166 87 11 34 117 121 30 28 53 64 134 106 37 160 184 173 47 85 138 56 15 167 12 26 114 20 158 10 157 171 7 38 152 78 111 162 42 18 74</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\Device\Nuvoton\M480\Source\IAR\startup_M480.s</name>
-            <outputs>
-                <tool>
-                    <name>AARM</name>
-                    <file> 128</file>
-                </tool>
-            </outputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\ledcontrol.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 101</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 81</file>
+                    <file> 34</file>
                 </tool>
                 <tool>
                     <name>__cstat</name>
@@ -522,7 +370,76 @@
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 154 144 4 89 107 66 137 22 19 69 9 57 76 91 14 3 80 108 71 161 83 112 99 133 24 72 67 33 39 136 61 35 159 8 25 88 44 6 77 13 52 58 116 5 177 32 82 149 73 55 1 179 21 172 95 156 90 2 31 54 48 166 87 11 34 117 121 30 28 53 64 134 106 37 160 184 173 47 85 138 56 15 167 12 26 114 20 158 10 157 171 7 38 152 78 111 162 42 18 74 0 50 59 180 49 170</file>
+                    <file> 7 70 72 102 95 61 36 25 46 20 56 112 90 64 55 106 111 91 113 114 110 101 103 93 99 109 116 92 94 115 117 105 118 100 107 108 96 97 98 104 175 184 182 189 174 169 170 188 176 181 183 194 187 172 185 171 177 190 186 191 192 193 195 167 168 173 179 178 180 128 144 133 135 137 146 129 145 125 134 122 136 138 147 119 120 121 124 142 131 139 141 123 126 127 140 67 76 130 143 132 197 196 71 84 13 81 11 0 12 1</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\src\soft_I2C.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 39</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 24</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 161</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 12 70 72 102 95 61 36 25 46 20 56 112 90 64 55 106 111 91 113 114 110 101 103 93 99 109 116 92 94 115 117 105 118 100 107 108 96 97 98 104 175 184 182 189 174 169 170 188 176 181 183 194 187 172 185 171 177 190 186 191 192 193 195 167 168 173 179 178 180 128 144 133 135 137 146 129 145 125 134 122 136 138 147 119 120 121 124 142 131 139 141 123 126 127 140 67 76 130 143 132 197 196 71 84 13 81</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\src\gpio_p.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 53</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 28</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 163</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 10</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\src\uart_p.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 47</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 50</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 165</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 13 84 61 36 25 46 20 56 70 72 102 95 112 90 64 55 106 111 91 113 114 110 101 103 93 99 109 116 92 94 115 117 105 118 100 107 108 96 97 98 104 175 184 182 189 174 169 170 188 176 181 183 194 187 172 185 171 177 190 186 191 192 193 195 167 168 173 179 178 180 128 144 133 135 137 146 129 145 125 134 122 136 138 147 119 120 121 124 142 131 139 141 123 126 127 140 67 76 130 143 132 197 196 71 81 65 57</file>
                 </tool>
             </inputs>
         </file>
@@ -530,234 +447,138 @@
             <name>$PROJ_DIR$\M482\Exe\Template.out</name>
             <outputs>
                 <tool>
+                    <name>ILINK</name>
+                    <file> 18</file>
+                </tool>
+                <tool>
                     <name>OBJCOPY</name>
-                    <file> 51</file>
-                </tool>
-                <tool>
-                    <name>ILINK</name>
-                    <file> 16</file>
+                    <file> 48</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ILINK</name>
-                    <file> 29 174 183 113 102 96 101 75 100 86 155 128 129 181 17 150 46 97 98 27 169 62</file>
+                    <file> 49 30 88 66 53 62 35 83 43 40 63 39 21 23 33 45 26 47 54 87 51 148 37</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\timer.c</name>
+            <name>$PROJ_DIR$\..\src\ecodes.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 17</file>
+                    <file> 88</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 118</file>
+                    <file> 52</file>
                 </tool>
                 <tool>
                     <name>__cstat</name>
-                    <file> 141</file>
+                    <file> 166</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 0 4 89 107 66 137 22 19 69 9 57 76 91 14 3 80 108 71 161 83 112 99 133 24 72 67 33 39 136 61 35 159 8 25 88 44 6 77 13 52 58 116 5 177 32 82 149 73 55 1 179 21 172 95 156 90 2 31 54 48 166 87 11 34 117 121 30 28 53 64 134 106 37 160 184 173 47 85 138 56 15 167 12 26 114 20 158 10 157 171 7 38 152 78 111 162 42 18 74</file>
+                    <file> 84 61 36 25 46 20 56 67 76</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\core\loop.c</name>
+            <name>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Source\system_M480.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 75</file>
+                    <file> 33</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 147</file>
+                    <file> 38</file>
                 </tool>
                 <tool>
                     <name>__cstat</name>
-                    <file> 122</file>
+                    <file> 152</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 154 144 4 89 107 66 137 22 19 69 9 57 76 91 14 3 80 108 71 161 83 112 99 133 24 72 67 33 39 136 61 35 159 8 25 88 44 6 77 13 52 58 116 5 177 32 82 149 73 55 1 179 21 172 95 156 90 2 31 54 48 166 87 11 34 117 121 30 28 53 64 134 106 37 160 184 173 47 85 138 56 15 167 12 26 114 20 158 10 157 171 7 38 152 78 111 162 42 18 74 0 50 59 180 49 170 123 178</file>
+                    <file> 196 102 95 61 36 25 46 20 56 112 90 64 55 106 111 91 113 114 110 101 103 93 99 109 116 92 94 115 117 105 118 100 107 108 96 97 98 104 175 184 182 189 174 169 170 188 176 181 183 194 187 172 185 171 177 190 186 191 192 193 195 167 168 173 179 178 180 128 144 133 135 137 146 129 145 125 134 122 136 138 147 119 120 121 124 142 131 139 141 123 126 127 140 67 76 130 143 132 197</file>
                 </tool>
             </inputs>
         </file>
-        <forcedrebuild>
-            <name>[MULTI_TOOL]</name>
-            <tool>ILINK</tool>
-        </forcedrebuild>
-    </configuration>
-    <configuration>
-        <name>NANO120</name>
-        <outputs>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\CMSIS\Include\core_cm0.h</file>
-            <file>$PROJ_DIR$\NANO120\Obj\gpio.__cstat.et</file>
-            <file>$PROJ_DIR$\NANO120\List\Template.map</file>
-            <file>$PROJ_DIR$\NANO120\Obj\loop.xcl</file>
-            <file>$PROJ_DIR$\NANO120\Obj\system_Nano100Series.__cstat.et</file>
-            <file>$PROJ_DIR$\NANO120\Obj\uart.o</file>
-            <file>$TOOLKIT_DIR$\lib\dl6M_tlf.a</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\sc.h</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\gpio.c</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\pwm.h</file>
-            <file>$PROJ_DIR$\NANO120\Obj\main.o</file>
-            <file>$PROJ_DIR$\NANO120\Obj\uart_p.xcl</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\timer.c</file>
-            <file>$PROJ_DIR$\NANO120\Obj\main.__cstat.et</file>
-            <file>$PROJ_DIR$\NANO120\Obj\soft_I2C.__cstat.et</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\uart.c</file>
-            <file>$PROJ_DIR$\NANO120\Obj\sys.o</file>
-            <file>$PROJ_DIR$\NANO120\Obj\loop.o</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\rtc.h</file>
-            <file>$PROJ_DIR$\NANO120\Obj\bitbang_i2c.xcl</file>
-            <file>$PROJ_DIR$\NANO120\Obj\timer.__cstat.et</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\fmc.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\i2s.h</file>
-            <file>$PROJ_DIR$\NANO120\Obj\setup.o</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\Device\Nuvoton\Nano100Series\Source\IAR\startup_Nano100Series.s</file>
-            <file>$PROJ_DIR$\NANO120\Obj\startup_Nano100Series.o</file>
-            <file>$PROJ_DIR$\NANO120\Obj\timer.o</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\scuart.h</file>
-            <file>$PROJ_DIR$\NANO120\Obj\bitbang_i2c.__cstat.et</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\crc.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\sys.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\DLib_Config_Full.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\DLib_Defaults.h</file>
-            <file>$TOOLKIT_DIR$\config\generic_cortex.icf</file>
-            <file>$PROJ_DIR$\peripheral\uart_p.c</file>
-            <file>$PROJ_DIR$\bitbang_i2c.c</file>
-            <file>$PROJ_DIR$\utils\macros.h</file>
-            <file>$PROJ_DIR$\utils\types.h</file>
-            <file>$PROJ_DIR$\utils\ecodes.h</file>
-            <file>$PROJ_DIR$\uartcontrol.h</file>
-            <file>$PROJ_DIR$\core\setup.c</file>
-            <file>$TOOLKIT_DIR$\inc\c\ycheck.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\DLib_Product.h</file>
-            <file>$PROJ_DIR$\gpio_p.c</file>
-            <file>$TOOLKIT_DIR$\inc\c\cmsis_iar.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\stdio.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\DLib_Product_string.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\iccarm_builtin.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\string.h</file>
-            <file>$TOOLKIT_DIR$\lib\shb_l.a</file>
-            <file>$TOOLKIT_DIR$\inc\c\stdint.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\ysizet.h</file>
-            <file>$PROJ_DIR$\bitbang_i2c.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\yvals.h</file>
-            <file>$PROJ_DIR$\soft_I2C.c</file>
-            <file>$PROJ_DIR$\utils\ecodes.c</file>
-            <file>$PROJ_DIR$\utils\includes.h</file>
-            <file>$PROJ_DIR$\core\main.c</file>
-            <file>$PROJ_DIR$\uartcontrol.c</file>
-            <file>$PROJ_DIR$\ledcontrol.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\Device\Nuvoton\Nano100Series\Include\Nano100Series.h</file>
-            <file>$PROJ_DIR$\NANO120\Obj\clk.__cstat.et</file>
-            <file>$PROJ_DIR$\NANO120\Obj\ledcontrol.__cstat.et</file>
-            <file>$PROJ_DIR$\NANO120\Obj\uart.__cstat.et</file>
-            <file>$PROJ_DIR$\NANO120\Obj\soft_I2C.xcl</file>
-            <file>$PROJ_DIR$\NANO120\Exe\Template.out</file>
-            <file>$PROJ_DIR$\gpio_p.h</file>
-            <file>$PROJ_DIR$\ledcontrol.c</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\usbd.h</file>
-            <file>$PROJ_DIR$\utils\configs.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\Device\Nuvoton\Nano100Series\Include\system_Nano100Series.h</file>
-            <file>$PROJ_DIR$\soft_I2C.h</file>
-            <file>$PROJ_DIR$\peripheral\uart_p.h</file>
-            <file>$PROJ_DIR$\core\loop.c</file>
-            <file>$PROJ_DIR$\NANO120\Obj\clk.xcl</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\clk.c</file>
-            <file>$PROJ_DIR$\NANO120\Obj\main.xcl</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\adc.h</file>
-            <file>$PROJ_DIR$\NANO120\Obj\timer.xcl</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\CMSIS\Include\core_cmFunc.h</file>
-            <file>$PROJ_DIR$\NANO120\Obj\loop.__cstat.et</file>
-            <file>$PROJ_DIR$\NANO120\Exe\Template.bin</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\lcd.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\clk.h</file>
-            <file>$PROJ_DIR$\NANO120\Obj\bitbang_i2c.o</file>
-            <file>$PROJ_DIR$\NANO120\Obj\system_Nano100Series.xcl</file>
-            <file>$PROJ_DIR$\NANO120\Obj\soft_I2C.o</file>
-            <file>$PROJ_DIR$\NANO120\Obj\sys.__cstat.et</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\wwdt.h</file>
-            <file>$PROJ_DIR$\NANO120\Obj\clk.o</file>
-            <file>$PROJ_DIR$\NANO120\Obj\ledcontrol.o</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\uart.h</file>
-            <file>$PROJ_DIR$\NANO120\Obj\ecodes.xcl</file>
-            <file>$PROJ_DIR$\NANO120\Obj\uartcontrol.o</file>
-            <file>$PROJ_DIR$\NANO120\Obj\setup.__cstat.et</file>
-            <file>$PROJ_DIR$\NANO120\Obj\ledcontrol.xcl</file>
-            <file>$PROJ_DIR$\NANO120\Obj\gpio_p.__cstat.et</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\spi.h</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\sys.c</file>
-            <file>$TOOLKIT_DIR$\lib\rt6M_tl.a</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\dac.h</file>
-            <file>$PROJ_DIR$\NANO120\Obj\gpio.xcl</file>
-            <file>$PROJ_DIR$\NANO120\Obj\uartcontrol.xcl</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\Device\Nuvoton\Nano100Series\Source\system_Nano100Series.c</file>
-            <file>$PROJ_DIR$\NANO120\Obj\gpio.o</file>
-            <file>$PROJ_DIR$\NANO120\Obj\uart_p.__cstat.et</file>
-            <file>$PROJ_DIR$\NANO120\Obj\sys.xcl</file>
-            <file>$PROJ_DIR$\NANO120\Obj\ecodes.__cstat.et</file>
-            <file>$PROJ_DIR$\NANO120\Obj\uart.xcl</file>
-            <file>$PROJ_DIR$\NANO120\Obj\gpio_p.xcl</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\ebi.h</file>
-            <file>$PROJ_DIR$\NANO120\Obj\ecodes.o</file>
-            <file>$PROJ_DIR$\NANO120\Obj\uartcontrol.__cstat.et</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\pdma.h</file>
-            <file>$PROJ_DIR$\NANO120\Obj\gpio_p.o</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\timer.h</file>
-            <file>$PROJ_DIR$\NANO120\Obj\system_Nano100Series.o</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\CMSIS\Include\core_cmInstr.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\gpio.h</file>
-            <file>$PROJ_DIR$\NANO120\Obj\uart_p.o</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\i2c.h</file>
-            <file>$TOOLKIT_DIR$\lib\m6M_tl.a</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\wdt.h</file>
-            <file>$PROJ_DIR$\NANO120\Obj\setup.xcl</file>
-        </outputs>
         <file>
-            <name>[ROOT_NODE]</name>
-            <outputs>
-                <tool>
-                    <name>ILINK</name>
-                    <file> 2 65</file>
-                </tool>
-            </outputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\gpio.c</name>
+            <name>$PROJ_DIR$\..\lib\M480\StdDriver\src\gpio.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 104</file>
+                    <file> 66</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 101</file>
+                    <file> 31</file>
                 </tool>
                 <tool>
                     <name>__cstat</name>
-                    <file> 1</file>
+                    <file> 150</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 60 0 50 41 53 32 31 42 117 44 47 79 70 30 83 77 100 21 110 118 120 29 113 9 18 7 27 97 115 91 68 122 88 22 82</file>
+                    <file> 196 102 95 61 36 25 46 20 56 112 90 64 55 106 111 91 113 114 110 101 103 93 99 109 116 92 94 115 117 105 118 100 107 108 96 97 98 104 175 184 182 189 174 169 170 188 176 181 183 194 187 172 185 171 177 190 186 191 192 193 195 167 168 173 179 178 180 128 144 133 135 137 146 129 145 125 134 122 136 138 147 119 120 121 124 142 131 139 141 123 126 127 140 67 76 130 143 132 197</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\timer.c</name>
+            <name>$PROJ_DIR$\..\lib\M480\StdDriver\src\timer.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 45</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 59</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 155</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 196 102 95 61 36 25 46 20 56 112 90 64 55 106 111 91 113 114 110 101 103 93 99 109 116 92 94 115 117 105 118 100 107 108 96 97 98 104 175 184 182 189 174 169 170 188 176 181 183 194 187 172 185 171 177 190 186 191 192 193 195 167 168 173 179 178 180 128 144 133 135 137 146 129 145 125 134 122 136 138 147 119 120 121 124 142 131 139 141 123 126 127 140 67 76 130 143 132 197</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\lib\M480\StdDriver\src\sys.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 23</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 27</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 160</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 196 102 95 61 36 25 46 20 56 112 90 64 55 106 111 91 113 114 110 101 103 93 99 109 116 92 94 115 117 105 118 100 107 108 96 97 98 104 175 184 182 189 174 169 170 188 176 181 183 194 187 172 185 171 177 190 186 191 192 193 195 167 168 173 179 178 180 128 144 133 135 137 146 129 145 125 134 122 136 138 147 119 120 121 124 142 131 139 141 123 126 127 140 67 76 130 143 132 197</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\lib\M480\StdDriver\src\uart.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
@@ -765,95 +586,230 @@
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 78</file>
+                    <file> 58</file>
                 </tool>
                 <tool>
                     <name>__cstat</name>
-                    <file> 20</file>
+                    <file> 156</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 60 0 50 41 53 32 31 42 117 44 47 79 70 30 83 77 100 21 110 118 120 29 113 9 18 7 27 97 115 91 68 122 88 22 82</file>
+                    <file> 67 36 25 46 20 56 76 196 102 95 61 112 90 64 55 106 111 91 113 114 110 101 103 93 99 109 116 92 94 115 117 105 118 100 107 108 96 97 98 104 175 184 182 189 174 169 170 188 176 181 183 194 187 172 185 171 177 190 186 191 192 193 195 167 168 173 179 178 180 128 144 133 135 137 146 129 145 125 134 122 136 138 147 119 120 121 124 142 131 139 141 123 126 127 140 130 143 132 197</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\uart.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 5</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 108</file>
-                </tool>
-                <tool>
-                    <name>__cstat</name>
-                    <file> 63</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 45 41 53 32 31 42 51 60 0 50 117 44 47 79 70 30 83 77 100 21 110 118 120 29 113 9 18 7 27 97 115 91 68 122 88 22 82</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\Device\Nuvoton\Nano100Series\Source\IAR\startup_Nano100Series.s</name>
+            <name>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Source\IAR\startup_M480.s</name>
             <outputs>
                 <tool>
                     <name>AARM</name>
-                    <file> 25</file>
+                    <file> 21</file>
                 </tool>
             </outputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\peripheral\uart_p.c</name>
+            <name>$PROJ_DIR$\..\lib\M480\StdDriver\src\clk.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 119</file>
+                    <file> 30</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 11</file>
+                    <file> 80</file>
                 </tool>
                 <tool>
                     <name>__cstat</name>
-                    <file> 105</file>
+                    <file> 151</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 72 38 50 41 53 32 31 42 56 69 60 0 117 44 47 79 70 30 83 77 100 21 110 118 120 29 113 9 18 7 27 97 115 91 68 122 88 22 82 37 36 48 51 46</file>
+                    <file> 196 102 95 61 36 25 46 20 56 112 90 64 55 106 111 91 113 114 110 101 103 93 99 109 116 92 94 115 117 105 118 100 107 108 96 97 98 104 175 184 182 189 174 169 170 188 176 181 183 194 187 172 185 171 177 190 186 191 192 193 195 167 168 173 179 178 180 128 144 133 135 137 146 129 145 125 134 122 136 138 147 119 120 121 124 142 131 139 141 123 126 127 140 67 76 130 143 132 197</file>
                 </tool>
             </inputs>
         </file>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\clk.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\uart.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\sys.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\gpio.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+        <forcedrebuild>
+            <name>$PROJ_DIR$\..\lib\Nano100\Device\Nuvoton\Nano100Series\Source\system_Nano100Series.c</name>
+            <tool>ICCARM</tool>
+        </forcedrebuild>
+    </configuration>
+    <configuration>
+        <name>NANO120</name>
+        <outputs>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Config_Full.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\yvals.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\ycheck.h</file>
+            <file>$PROJ_DIR$\uartcontrol.h</file>
+            <file>$PROJ_DIR$\gpio_p.c</file>
+            <file>$PROJ_DIR$\core\setup.c</file>
+            <file>$PROJ_DIR$\utils\ecodes.c</file>
+            <file>$PROJ_DIR$\bitbang_i2c.h</file>
+            <file>$PROJ_DIR$\soft_I2C.c</file>
+            <file>$PROJ_DIR$\utils\configs.h</file>
+            <file>$PROJ_DIR$\core\loop.c</file>
+            <file>$PROJ_DIR$\gpio_p.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\gpio.__cstat.et</file>
+            <file>$PROJ_DIR$\ledcontrol.c</file>
+            <file>$PROJ_DIR$\soft_I2C.h</file>
+            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\gpio.c</file>
+            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\timer.c</file>
+            <file>$TOOLKIT_DIR$\lib\dl6M_tlf.a</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\CMSIS\Include\core_cm0.h</file>
+            <file>$PROJ_DIR$\core\main.c</file>
+            <file>$PROJ_DIR$\uartcontrol.c</file>
+            <file>$PROJ_DIR$\ledcontrol.h</file>
+            <file>$PROJ_DIR$\NANO120\List\Template.map</file>
+            <file>$PROJ_DIR$\peripheral\uart_p.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\soft_I2C.__cstat.et</file>
+            <file>$PROJ_DIR$\utils\includes.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Defaults.h</file>
+            <file>$TOOLKIT_DIR$\config\generic_cortex.icf</file>
+            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\Device\Nuvoton\Nano100Series\Source\IAR\startup_Nano100Series.s</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\crc.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\sc.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\sys.o</file>
+            <file>$PROJ_DIR$\NANO120\Obj\system_Nano100Series.__cstat.et</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\i2s.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\uart_p.xcl</file>
+            <file>$PROJ_DIR$\NANO120\Obj\main.__cstat.et</file>
+            <file>$PROJ_DIR$\NANO120\Obj\bitbang_i2c.xcl</file>
+            <file>$PROJ_DIR$\NANO120\Obj\uart.o</file>
+            <file>$PROJ_DIR$\NANO120\Obj\setup.o</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\rtc.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\sys.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\main.o</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\fmc.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\bitbang_i2c.__cstat.et</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\Device\Nuvoton\Nano100Series\Include\Nano100Series.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\ledcontrol.__cstat.et</file>
+            <file>$PROJ_DIR$\NANO120\Obj\soft_I2C.xcl</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\Device\Nuvoton\Nano100Series\Include\system_Nano100Series.h</file>
+            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\uart.c</file>
+            <file>$PROJ_DIR$\NANO120\Obj\clk.__cstat.et</file>
+            <file>$PROJ_DIR$\NANO120\Obj\loop.xcl</file>
+            <file>$PROJ_DIR$\NANO120\Obj\startup_Nano100Series.o</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\scuart.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\clk.o</file>
+            <file>$PROJ_DIR$\NANO120\Obj\soft_I2C.o</file>
+            <file>$PROJ_DIR$\NANO120\Obj\timer.__cstat.et</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\uart.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\loop.o</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\pwm.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\timer.o</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\adc.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\usbd.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\clk.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\ledcontrol.o</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\CMSIS\Include\core_cmInstr.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\uart_p.o</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\spi.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\clk.xcl</file>
+            <file>$PROJ_DIR$\NANO120\Obj\ecodes.xcl</file>
+            <file>$PROJ_DIR$\NANO120\Obj\gpio_p.__cstat.et</file>
+            <file>$PROJ_DIR$\NANO120\Obj\timer.xcl</file>
+            <file>$PROJ_DIR$\NANO120\Obj\sys.xcl</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\i2c.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\system_Nano100Series.xcl</file>
+            <file>$PROJ_DIR$\NANO120\Obj\uartcontrol.o</file>
+            <file>$PROJ_DIR$\NANO120\Obj\uart.__cstat.et</file>
+            <file>$PROJ_DIR$\NANO120\Obj\main.xcl</file>
+            <file>$PROJ_DIR$\NANO120\Obj\loop.__cstat.et</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\dac.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\sys.__cstat.et</file>
+            <file>$PROJ_DIR$\NANO120\Obj\setup.__cstat.et</file>
+            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\clk.c</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\CMSIS\Include\core_cmFunc.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\ledcontrol.xcl</file>
+            <file>$PROJ_DIR$\NANO120\Exe\Template.bin</file>
+            <file>$PROJ_DIR$\NANO120\Obj\bitbang_i2c.o</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\wwdt.h</file>
+            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\sys.c</file>
+            <file>$TOOLKIT_DIR$\lib\rt6M_tl.a</file>
+            <file>$PROJ_DIR$\NANO120\Exe\Template.out</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\lcd.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\uartcontrol.__cstat.et</file>
+            <file>$PROJ_DIR$\NANO120\Obj\setup.xcl</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\wdt.h</file>
+            <file>$TOOLKIT_DIR$\lib\m6M_tl.a</file>
+            <file>$PROJ_DIR$\NANO120\Obj\system_Nano100Series.o</file>
+            <file>$PROJ_DIR$\utils\ecodes.h</file>
+            <file>$PROJ_DIR$\utils\types.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\gpio.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\uart_p.__cstat.et</file>
+            <file>$PROJ_DIR$\NANO120\Obj\uart.xcl</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\pdma.h</file>
+            <file>$PROJ_DIR$\peripheral\uart_p.c</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\timer.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\inc\ebi.h</file>
+            <file>$PROJ_DIR$\NANO120\Obj\gpio_p.xcl</file>
+            <file>$PROJ_DIR$\NANO120\Obj\gpio_p.o</file>
+            <file>$PROJ_DIR$\bitbang_i2c.c</file>
+            <file>$PROJ_DIR$\NANO120\Obj\ecodes.__cstat.et</file>
+            <file>$PROJ_DIR$\NANO120\Obj\uartcontrol.xcl</file>
+            <file>$PROJ_DIR$\NANO120\Obj\gpio.xcl</file>
+            <file>$PROJ_DIR$\NANO120\Obj\ecodes.o</file>
+            <file>$PROJ_DIR$\NANO120\Obj\gpio.o</file>
+            <file>$PROJ_DIR$\utils\macros.h</file>
+            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\Device\Nuvoton\Nano100Series\Source\system_Nano100Series.c</file>
+            <file>$TOOLKIT_DIR$\inc\c\iccarm_builtin.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Product.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Product_string.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\stdint.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\cmsis_iar.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\string.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\stdio.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\ysizet.h</file>
+            <file>$TOOLKIT_DIR$\lib\shb_l.a</file>
+        </outputs>
         <file>
-            <name>$PROJ_DIR$\bitbang_i2c.c</name>
+            <name>[ROOT_NODE]</name>
+            <outputs>
+                <tool>
+                    <name>ILINK</name>
+                    <file> 22 89</file>
+                </tool>
+            </outputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\gpio_p.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 84</file>
+                    <file> 106</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 19</file>
+                    <file> 105</file>
                 </tool>
                 <tool>
                     <name>__cstat</name>
-                    <file> 28</file>
+                    <file> 69</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 52 56 69 60 0 50 41 53 32 31 42 117 44 47 79 70 30 83 77 100 21 110 118 120 29 113 9 18 7 27 97 115 91 68 122 88 22 82 37 38 72 36 71</file>
+                    <file> 11</file>
                 </tool>
             </inputs>
         </file>
@@ -862,67 +818,21 @@
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 23</file>
+                    <file> 38</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 123</file>
+                    <file> 92</file>
                 </tool>
                 <tool>
                     <name>__cstat</name>
-                    <file> 94</file>
+                    <file> 80</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 59 56 69 60 0 50 41 53 32 31 42 117 44 47 79 70 30 83 77 100 21 110 118 120 29 113 9 18 7 27 97 115 91 68 122 88 22 82 37 38 72 36 39</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\gpio_p.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 114</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 109</file>
-                </tool>
-                <tool>
-                    <name>__cstat</name>
-                    <file> 96</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 66</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\soft_I2C.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 86</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 64</file>
-                </tool>
-                <tool>
-                    <name>__cstat</name>
-                    <file> 14</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 71 56 69 60 0 50 41 53 32 31 42 117 44 47 79 70 30 83 77 100 21 110 118 120 29 113 9 18 7 27 97 115 91 68 122 88 22 82 37 38 72 36</file>
+                    <file> 21 25 9 44 18 118 2 1 26 0 116 64 119 115 82 47 40 62 60 78 42 104 98 72 29 101 58 39 30 52 66 103 56 61 93 86 33 90 97 96 23 113 3</file>
                 </tool>
             </inputs>
         </file>
@@ -935,99 +845,40 @@
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 92</file>
+                    <file> 68</file>
                 </tool>
                 <tool>
                     <name>__cstat</name>
-                    <file> 107</file>
+                    <file> 108</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 38 50 41 53 32 31 42 45 51</file>
+                    <file> 96 118 2 1 26 0 116 121 122</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\core\main.c</name>
+            <name>$PROJ_DIR$\soft_I2C.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 10</file>
+                    <file> 54</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 76</file>
+                    <file> 46</file>
                 </tool>
                 <tool>
                     <name>__cstat</name>
-                    <file> 13</file>
-                </tool>
-            </outputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\uartcontrol.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 93</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 102</file>
-                </tool>
-                <tool>
-                    <name>__cstat</name>
-                    <file> 112</file>
+                    <file> 24</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 39 56 69 60 0 50 41 53 32 31 42 117 44 47 79 70 30 83 77 100 21 110 118 120 29 113 9 18 7 27 97 115 91 68 122 88 22 82 37 38 72 36</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\NANO120\Exe\Template.out</name>
-            <outputs>
-                <tool>
-                    <name>OBJCOPY</name>
-                    <file> 81</file>
-                </tool>
-                <tool>
-                    <name>ILINK</name>
-                    <file> 2</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ILINK</name>
-                    <file> 33 84 89 111 104 114 90 17 10 23 86 25 16 116 26 5 119 93 49 99 121 6</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\ledcontrol.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 90</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 95</file>
-                </tool>
-                <tool>
-                    <name>__cstat</name>
-                    <file> 62</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 59 56 69 60 0 50 41 53 32 31 42 117 44 47 79 70 30 83 77 100 21 110 118 120 29 113 9 18 7 27 97 115 91 68 122 88 22 82 37 38 72 36</file>
+                    <file> 14 25 9 44 18 118 2 1 26 0 116 64 119 115 82 47 40 62 60 78 42 104 98 72 29 101 58 39 30 52 66 103 56 61 93 86 33 90 97 96 23 113</file>
                 </tool>
             </inputs>
         </file>
@@ -1036,21 +887,162 @@
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 17</file>
+                    <file> 57</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 3</file>
+                    <file> 50</file>
                 </tool>
                 <tool>
                     <name>__cstat</name>
-                    <file> 80</file>
+                    <file> 77</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 59 56 69 60 0 50 41 53 32 31 42 117 44 47 79 70 30 83 77 100 21 110 118 120 29 113 9 18 7 27 97 115 91 68 122 88 22 82 37 38 72 36 52 71</file>
+                    <file> 21 25 9 44 18 118 2 1 26 0 116 64 119 115 82 47 40 62 60 78 42 104 98 72 29 101 58 39 30 52 66 103 56 61 93 86 33 90 97 96 23 113 7 14</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\ledcontrol.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 63</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 83</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 45</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 21 25 9 44 18 118 2 1 26 0 116 64 119 115 82 47 40 62 60 78 42 104 98 72 29 101 58 39 30 52 66 103 56 61 93 86 33 90 97 96 23 113</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\gpio.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 112</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 110</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 12</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 44 18 118 2 1 26 0 116 64 119 115 82 47 40 62 60 78 42 104 98 72 29 101 58 39 30 52 66 103 56 61 93 86 33 90</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\timer.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 59</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 70</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 55</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 44 18 118 2 1 26 0 116 64 119 115 82 47 40 62 60 78 42 104 98 72 29 101 58 39 30 52 66 103 56 61 93 86 33 90</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\core\main.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 41</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 76</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 35</file>
+                </tool>
+            </outputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\uartcontrol.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 74</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 109</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 91</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 3 25 9 44 18 118 2 1 26 0 116 64 119 115 82 47 40 62 60 78 42 104 98 72 29 101 58 39 30 52 66 103 56 61 93 86 33 90 97 96 23 113</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\Device\Nuvoton\Nano100Series\Source\IAR\startup_Nano100Series.s</name>
+            <outputs>
+                <tool>
+                    <name>AARM</name>
+                    <file> 51</file>
+                </tool>
+            </outputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\uart.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 37</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 100</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 75</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 121 2 1 26 0 116 122 44 18 118 64 119 115 82 47 40 62 60 78 42 104 98 72 29 101 58 39 30 52 66 103 56 61 93 86 33 90</file>
                 </tool>
             </inputs>
         </file>
@@ -1059,21 +1051,21 @@
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 89</file>
+                    <file> 53</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 74</file>
+                    <file> 67</file>
                 </tool>
                 <tool>
                     <name>__cstat</name>
-                    <file> 61</file>
+                    <file> 49</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 60 0 50 41 53 32 31 42 117 44 47 79 70 30 83 77 100 21 110 118 120 29 113 9 18 7 27 97 115 91 68 122 88 22 82</file>
+                    <file> 44 18 118 2 1 26 0 116 64 119 115 82 47 40 62 60 78 42 104 98 72 29 101 58 39 30 52 66 103 56 61 93 86 33 90</file>
                 </tool>
             </inputs>
         </file>
@@ -1082,21 +1074,86 @@
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 16</file>
+                    <file> 31</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 106</file>
+                    <file> 71</file>
                 </tool>
                 <tool>
                     <name>__cstat</name>
-                    <file> 87</file>
+                    <file> 79</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 60 0 50 41 53 32 31 42 117 44 47 79 70 30 83 77 100 21 110 118 120 29 113 9 18 7 27 97 115 91 68 122 88 22 82</file>
+                    <file> 44 18 118 2 1 26 0 116 64 119 115 82 47 40 62 60 78 42 104 98 72 29 101 58 39 30 52 66 103 56 61 93 86 33 90</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\NANO120\Exe\Template.out</name>
+            <outputs>
+                <tool>
+                    <name>ILINK</name>
+                    <file> 22</file>
+                </tool>
+                <tool>
+                    <name>OBJCOPY</name>
+                    <file> 84</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ILINK</name>
+                    <file> 27 85 53 111 112 106 63 57 41 38 54 51 31 95 59 37 65 74 123 88 94 17</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\peripheral\uart_p.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 65</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 34</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 99</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 23 96 118 2 1 26 0 116 25 9 44 18 64 119 115 82 47 40 62 60 78 42 104 98 72 29 101 58 39 30 52 66 103 56 61 93 86 33 90 97 113 120 122 117</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\bitbang_i2c.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 85</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 36</file>
+                </tool>
+                <tool>
+                    <name>__cstat</name>
+                    <file> 43</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 7 25 9 44 18 118 2 1 26 0 116 64 119 115 82 47 40 62 60 78 42 104 98 72 29 101 58 39 30 52 66 103 56 61 93 86 33 90 97 96 23 113 14</file>
                 </tool>
             </inputs>
         </file>
@@ -1105,21 +1162,21 @@
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 116</file>
+                    <file> 95</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 85</file>
+                    <file> 73</file>
                 </tool>
                 <tool>
                     <name>__cstat</name>
-                    <file> 4</file>
+                    <file> 32</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 50 41 53 32 31 42 60 0 117 44 47 79 70 30 83 77 100 21 110 118 120 29 113 9 18 7 27 97 115 91 68 122 88 22 82</file>
+                    <file> 118 2 1 26 0 116 44 18 64 119 115 82 47 40 62 60 78 42 104 98 72 29 101 58 39 30 52 66 103 56 61 93 86 33 90</file>
                 </tool>
             </inputs>
         </file>
@@ -1131,401 +1188,151 @@
     <configuration>
         <name>NANO120 refactored</name>
         <outputs>
-            <file>$PROJ_DIR$\..\lib\Nano100\Device\Nuvoton\Nano100Series\Include\Nano100Series.h</file>
-            <file>$PROJ_DIR$\..\inc\types.h</file>
-            <file>$PROJ_DIR$\..\src\ecodes.c</file>
-            <file>$PROJ_DIR$\..\inc\ecodes.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\clk.c</file>
-            <file>$PROJ_DIR$\..\src\gpio_p.c</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\sys.c</file>
-            <file>$PROJ_DIR$\..\inc\configs.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\Device\Nuvoton\Nano100Series\Source\IAR\startup_Nano100Series.s</file>
-            <file>$PROJ_DIR$\..\src\soft_I2C.c</file>
-            <file>$PROJ_DIR$\..\src\uart_p.c</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\gpio.c</file>
-            <file>$PROJ_DIR$\..\src\core\setup.c</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\Device\Nuvoton\Nano100Series\Include\system_Nano100Series.h</file>
-            <file>$PROJ_DIR$\..\inc\gpio_p.h</file>
-            <file>$PROJ_DIR$\..\inc\includes.h</file>
-            <file>$PROJ_DIR$\..\inc\macros.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\Device\Nuvoton\Nano100Series\Source\system_Nano100Series.c</file>
-            <file>$PROJ_DIR$\..\inc\soft_I2C.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\uart.c</file>
-            <file>$PROJ_DIR$\..\inc\uart_p.h</file>
-            <file>$PROJ_DIR$\..\inc\oled_control.h</file>
             <file>$PROJ_DIR$\..\inc\oled_font.h</file>
-            <file>$PROJ_DIR$\..\inc\uartcontrol.h</file>
-            <file>$PROJ_DIR$\..\src\oled_font.c</file>
+            <file>$PROJ_DIR$\..\inc\ledcontrol.h</file>
+            <file>$PROJ_DIR$\..\src\ledcontrol.c</file>
+            <file>$PROJ_DIR$\..\src\oled_control.c</file>
             <file>$PROJ_DIR$\..\src\uartcontrol.c</file>
             <file>$PROJ_DIR$\..\src\core\loop.c</file>
             <file>$PROJ_DIR$\..\src\core\main.c</file>
-            <file>$PROJ_DIR$\..\src\ledcontrol.c</file>
-            <file>$PROJ_DIR$\..\src\oled_control.c</file>
-            <file>$PROJ_DIR$\..\inc\ledcontrol.h</file>
-            <file>$TOOLKIT_DIR$\lib\dl6M_tlf.a</file>
-            <file>$TOOLKIT_DIR$\inc\c\DLib_Config_Full.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\DLib_Defaults.h</file>
-            <file>$TOOLKIT_DIR$\config\generic_cortex.icf</file>
-            <file>$TOOLKIT_DIR$\inc\c\ycheck.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\DLib_Product.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\cmsis_iar.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\stdio.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\DLib_Product_string.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\iccarm_builtin.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\string.h</file>
-            <file>$TOOLKIT_DIR$\lib\shb_l.a</file>
-            <file>$TOOLKIT_DIR$\inc\c\stdint.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\ysizet.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\yvals.h</file>
-            <file>$TOOLKIT_DIR$\lib\rt6M_tl.a</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\src\clk.c</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\startup_Nano100Series.o</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\timer.o</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\clk.o</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\src\gpio.c</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Exe\Template.out</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\ecodes.o</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\uart.xcl</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\Device\Nuvoton\Nano100Series\Source\IAR\startup_Nano100Series.s</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\system_Nano100Series.xcl</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\uartcontrol.xcl</file>
-            <file>$TOOLKIT_DIR$\lib\m6M_tl.a</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\Device\Nuvoton\Nano100Series\Source\system_Nano100Series.c</file>
+            <file>$PROJ_DIR$\..\inc\uartcontrol.h</file>
+            <file>$PROJ_DIR$\..\src\oled_font.c</file>
+            <file>$PROJ_DIR$\..\src\core\setup.c</file>
+            <file>$PROJ_DIR$\..\inc\gpio_p.h</file>
+            <file>$PROJ_DIR$\..\inc\oled_control.h</file>
+            <file>$PROJ_DIR$\..\inc\soft_I2C.h</file>
+            <file>$PROJ_DIR$\..\inc\uart_p.h</file>
+            <file>$PROJ_DIR$\..\src\soft_I2C.c</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\M480.h</file>
+            <file>$PROJ_DIR$\..\src\gpio_p.c</file>
+            <file>$PROJ_DIR$\..\src\uart_p.c</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\usbd.h</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\sys.h</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\CMSIS\Include\core_cm0.h</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\pwm.h</file>
             <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\src\sys.c</file>
             <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\uart.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\CMSIS\Include\core_cmFunc.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\fmc.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\adc.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\sc.h</file>
             <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\i2s.h</file>
             <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\timer.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\wdt.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\crc.h</file>
             <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\spi.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\rtc.h</file>
             <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\clk.h</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\rtc.h</file>
             <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\gpio.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\dac.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\ebi.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\pdma.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\src\timer.c</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\usbd.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\pwm.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\wwdt.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\lcd.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\src\uart.c</file>
             <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\scuart.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\CMSIS\Include\core_cm0.h</file>
-            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\sys.h</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\fmc.h</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\system_Nano100Series.xcl</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\dac.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\src\timer.c</file>
             <file>$PROJ_DIR$\..\lib\Nano100\CMSIS\Include\core_cmInstr.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\Device\Nuvoton\Nano100Series\Source\IAR\startup_Nano100Series.s</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\wdt.h</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\lcd.h</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\sc.h</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\wwdt.h</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\adc.h</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\CMSIS\Include\core_cmFunc.h</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\crc.h</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\uartcontrol.xcl</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\pdma.h</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\ebi.h</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Exe\Template.out</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\Device\Nuvoton\Nano100Series\Source\system_Nano100Series.c</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\src\uart.c</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Config_Full.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\yvals.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\ycheck.h</file>
+            <file>$TOOLKIT_DIR$\lib\dl6M_tlf.a</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Defaults.h</file>
+            <file>$TOOLKIT_DIR$\config\generic_cortex.icf</file>
+            <file>$TOOLKIT_DIR$\lib\rt6M_tl.a</file>
+            <file>$TOOLKIT_DIR$\lib\m6M_tl.a</file>
             <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\inc\i2c.h</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\Template.pbd</file>
-            <file>$PROJ_DIR$\NANO120 refactored\List\Template.map</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\loop.o</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Exe\Template.bin</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\setup.o</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\system_Nano100Series.o</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\gpio.o</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\ledcontrol.o</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\ledcontrol.xcl</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\oled_control.xcl</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\sys.xcl</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\setup.xcl</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\gpio_p.xcl</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\uartcontrol.o</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\oled_font.o</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\gpio_p.o</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\oled_font.xcl</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\gpio.xcl</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\soft_I2C.o</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\sys.o</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\oled_control.o</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\uart_p.xcl</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\ecodes.xcl</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\uart_p.o</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\soft_I2C.xcl</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\main.xcl</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\main.o</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\clk.xcl</file>
             <file>$PROJ_DIR$\NANO120 refactored\Obj\uart.o</file>
-            <file>$PROJ_DIR$\NANO120 refactored\Obj\loop.xcl</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\oled_font.xcl</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\main.o</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\ledcontrol.o</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\gpio.o</file>
             <file>$PROJ_DIR$\NANO120 refactored\Obj\timer.xcl</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\loop.xcl</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Exe\Template.bin</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\gpio_p.o</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\system_Nano100Series.o</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\ecodes.xcl</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\soft_I2C.o</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\uartcontrol.o</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\loop.o</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\setup.o</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\setup.xcl</file>
+            <file>$PROJ_DIR$\NANO120 refactored\List\Template.map</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\soft_I2C.xcl</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\uart_p.xcl</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\ledcontrol.xcl</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\oled_font.o</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\sys.xcl</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\gpio.xcl</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\oled_control.o</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\uart_p.o</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\clk.o</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\Template.pbd</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\gpio_p.xcl</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\startup_Nano100Series.o</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\clk.xcl</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\main.xcl</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\uart.xcl</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\timer.o</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\sys.o</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\src\gpio.c</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\Nano100\StdDriver\src\clk.c</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\ecodes.o</file>
+            <file>$PROJ_DIR$\NANO120 refactored\Obj\oled_control.xcl</file>
+            <file>$TOOLKIT_DIR$\inc\c\iccarm_builtin.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Product.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\stdint.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\cmsis_iar.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\stdio.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\sys.h</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\clk.c</file>
+            <file>$PROJ_DIR$\..\inc\includes.h</file>
+            <file>$PROJ_DIR$\..\inc\types.h</file>
+            <file>$PROJ_DIR$\..\inc\configs.h</file>
+            <file>$PROJ_DIR$\..\src\ecodes.c</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\src\clk.c</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\src\uart.c</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\uart.c</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\Device\Nuvoton\Nano100Series\Include\system_Nano100Series.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\ysizet.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\src\sys.c</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\sys.c</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\src\gpio.c</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\gpio.c</file>
+            <file>$PROJ_DIR$\..\inc\macros.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\src\timer.c</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\Device\Nuvoton\Nano100Series\Source\system_Nano100Series.c</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\system_M480.h</file>
+            <file>$PROJ_DIR$\..\inc\ecodes.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\NuMicro.h</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\Device\Nuvoton\Nano100Series\Include\Nano100Series.h</file>
+            <file>$PROJ_DIR$\..\lib\Nano100\Device\Nuvoton\Nano100Series\Source\IAR\startup_Nano100Series.s</file>
+            <file>$TOOLKIT_DIR$\lib\shb_l.a</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Source\IAR\startup_M480.s</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Source\system_M480.c</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\M480.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\system_M480.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Source\system_M480.c</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Include\NuMicro.h</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\src\gpio.c</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\src\timer.c</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\src\sys.c</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\src\uart.c</file>
+            <file>$PROJ_DIR$\..\lib\M480\Device\Nuvoton\M480\Source\IAR\startup_M480.s</file>
+            <file>$PROJ_DIR$\..\lib\M480\StdDriver\src\clk.c</file>
         </outputs>
         <file>
             <name>[ROOT_NODE]</name>
             <outputs>
                 <tool>
                     <name>ILINK</name>
-                    <file> 52 89</file>
-                </tool>
-            </outputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\src\ecodes.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 53</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 110</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 3 43 35 45 33 32 36 38 44</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\clk.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 50</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 115</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 0 84 43 35 45 33 32 36 86 37 40 62 13 85 72 64 74 63 75 73 87 69 76 79 71 65 83 70 67 61 78 68 80 66 81</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\src\gpio_p.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 103</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 100</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 14</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\sys.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 107</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 98</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 0 84 43 35 45 33 32 36 86 37 40 62 13 85 72 64 74 63 75 73 87 69 76 79 71 65 83 70 67 61 78 68 80 66 81</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\lib\Nano100\Device\Nuvoton\Nano100Series\Source\IAR\startup_Nano100Series.s</name>
-            <outputs>
-                <tool>
-                    <name>AARM</name>
-                    <file> 48</file>
-                </tool>
-            </outputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\src\soft_I2C.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 106</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 112</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 18 15 7 0 84 43 35 45 33 32 36 86 37 40 62 13 85 72 64 74 63 75 73 87 69 76 79 71 65 83 70 67 61 78 68 80 66 81 1 3 20 16</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\src\uart_p.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 111</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 109</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 20 3 43 35 45 33 32 36 15 7 0 84 86 37 40 62 13 85 72 64 74 63 75 73 87 69 76 79 71 65 83 70 67 61 78 68 80 66 81 1 16 41 44 39</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\gpio.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 94</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 105</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 0 84 43 35 45 33 32 36 86 37 40 62 13 85 72 64 74 63 75 73 87 69 76 79 71 65 83 70 67 61 78 68 80 66 81</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\src\core\setup.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 92</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 99</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 23 15 7 0 84 43 35 45 33 32 36 86 37 40 62 13 85 72 64 74 63 75 73 87 69 76 79 71 65 83 70 67 61 78 68 80 66 81 1 3 20 16 21 22 18 30</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\lib\Nano100\Device\Nuvoton\Nano100Series\Source\system_Nano100Series.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 93</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 56</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 43 35 45 33 32 36 0 84 86 37 40 62 13 85 72 64 74 63 75 73 87 69 76 79 71 65 83 70 67 61 78 68 80 66 81</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\uart.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 116</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 54</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 38 35 45 33 32 36 44 0 84 43 86 37 40 62 13 85 72 64 74 63 75 73 87 69 76 79 71 65 83 70 67 61 78 68 80 66 81</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\src\oled_font.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 102</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 104</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 22 43 35 45 33 32 36</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\src\uartcontrol.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 101</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 57</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 23 15 7 0 84 43 35 45 33 32 36 86 37 40 62 13 85 72 64 74 63 75 73 87 69 76 79 71 65 83 70 67 61 78 68 80 66 81 1 3 20 16 21 22 18</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\src\core\loop.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 90</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 117</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 23 15 7 0 84 43 35 45 33 32 36 86 37 40 62 13 85 72 64 74 63 75 73 87 69 76 79 71 65 83 70 67 61 78 68 80 66 81 1 3 20 16 21 22 18</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\src\core\main.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 114</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 113</file>
+                    <file> 47 75</file>
                 </tool>
             </outputs>
         </file>
@@ -1533,9 +1340,20 @@
             <name>$PROJ_DIR$\..\src\ledcontrol.c</name>
             <outputs>
                 <tool>
-                    <name>ICCARM</name>
-                    <file> 95</file>
+                    <name>BICOMP</name>
+                    <file> 78</file>
                 </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 1 104 106</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\src\oled_control.c</name>
+            <outputs>
                 <tool>
                     <name>BICOMP</name>
                     <file> 96</file>
@@ -1544,106 +1362,146 @@
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 30 15 7 0 84 43 35 45 33 32 36 86 37 40 62 13 85 72 64 74 63 75 73 87 69 76 79 71 65 83 70 67 61 78 68 80 66 81 1 3 20 16</file>
+                    <file> 11 0 99 52 51 54 50 98 104 106</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\..\src\oled_control.c</name>
+            <name>$PROJ_DIR$\..\src\uartcontrol.c</name>
             <outputs>
                 <tool>
-                    <name>ICCARM</name>
-                    <file> 108</file>
-                </tool>
-                <tool>
                     <name>BICOMP</name>
-                    <file> 97</file>
+                    <file> 44</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 21 22 43 35 45 33 32 36 15 7 0 84 86 37 40 62 13 85 72 64 74 63 75 73 87 69 76 79 71 65 83 70 67 61 78 68 80 66 81 1 3 20 16 18</file>
+                    <file> 7 104 106</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\clk.c</name>
+            <name>$PROJ_DIR$\..\src\core\loop.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 65</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 7 104 106</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\src\core\main.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 50</file>
+                    <file> 61</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 115</file>
-                </tool>
-            </outputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\gpio.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 94</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 105</file>
-                </tool>
-            </outputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\NANO120 refactored\Exe\Template.out</name>
-            <outputs>
-                <tool>
-                    <name>OBJCOPY</name>
-                    <file> 91</file>
-                </tool>
-                <tool>
-                    <name>ILINK</name>
                     <file> 89</file>
                 </tool>
             </outputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\src\oled_font.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 79</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 60</file>
+                </tool>
+            </outputs>
             <inputs>
                 <tool>
-                    <name>ILINK</name>
-                    <file> 34 50 53 94 103 95 90 114 108 102 92 106 48 107 93 116 111 101 42 46 58 31</file>
+                    <name>ICCARM</name>
+                    <file> 0 99 52 51 54 50 98</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\Device\Nuvoton\Nano100Series\Source\IAR\startup_Nano100Series.s</name>
+            <name>$PROJ_DIR$\..\src\core\setup.c</name>
             <outputs>
                 <tool>
-                    <name>AARM</name>
-                    <file> 48</file>
+                    <name>BICOMP</name>
+                    <file> 74</file>
                 </tool>
             </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 7 104 106</file>
+                </tool>
+            </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\Device\Nuvoton\Nano100Series\Source\system_Nano100Series.c</name>
+            <name>$PROJ_DIR$\..\src\soft_I2C.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 76</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 12 104 106</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\src\gpio_p.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 93</file>
+                    <file> 67</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 56</file>
+                    <file> 86</file>
                 </tool>
             </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 10</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\src\uart_p.c</name>
+            <outputs>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 77</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 13 121 99 52 51 54 50 98 104 106</file>
+                </tool>
+            </inputs>
         </file>
         <file>
             <name>$PROJ_DIR$\..\..\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\sys.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 107</file>
+                    <file> 92</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 98</file>
+                    <file> 80</file>
                 </tool>
             </outputs>
         </file>
@@ -1652,11 +1510,52 @@
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 49</file>
+                    <file> 91</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 118</file>
+                    <file> 64</file>
+                </tool>
+            </outputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\..\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\Device\Nuvoton\Nano100Series\Source\IAR\startup_Nano100Series.s</name>
+            <outputs>
+                <tool>
+                    <name>AARM</name>
+                    <file> 87</file>
+                </tool>
+            </outputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\NANO120 refactored\Exe\Template.out</name>
+            <outputs>
+                <tool>
+                    <name>ILINK</name>
+                    <file> 75</file>
+                </tool>
+                <tool>
+                    <name>OBJCOPY</name>
+                    <file> 66</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ILINK</name>
+                    <file> 55 84 95 63 67 62 72 61 82 79 73 70 87 92 68 59 83 71 125 56 57 53</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\..\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\Device\Nuvoton\Nano100Series\Source\system_Nano100Series.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 68</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 32</file>
                 </tool>
             </outputs>
         </file>
@@ -1665,398 +1564,141 @@
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 116</file>
+                    <file> 59</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 54</file>
-                </tool>
-            </outputs>
-        </file>
-    </configuration>
-    <configuration>
-        <name>Release</name>
-        <outputs>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\NuMicro.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\crypto_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\sys.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\system_M480.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\M480.h</file>
-            <file>$PROJ_DIR$\Release\Obj\bitbang_i2c.xcl</file>
-            <file>$PROJ_DIR$\Release\Obj\main.o</file>
-            <file>$PROJ_DIR$\Release\Obj\ledcontrol.xcl</file>
-            <file>$PROJ_DIR$\Release\Obj\system_M480.o</file>
-            <file>$PROJ_DIR$\Release\Obj\soft_I2C.o</file>
-            <file>$PROJ_DIR$\Release\Obj\uart.xcl</file>
-            <file>$PROJ_DIR$\Release\Obj\bitbang.xcl</file>
-            <file>$PROJ_DIR$\Release\Obj\ecodes.o</file>
-            <file>$PROJ_DIR$\Release\Obj\system_M480.xcl</file>
-            <file>$PROJ_DIR$\Release\Obj\main.xcl</file>
-            <file>$PROJ_DIR$\Release\Obj\gpio.xcl</file>
-            <file>$PROJ_DIR$\Release\Exe\Template.out</file>
-            <file>$PROJ_DIR$\Release\Obj\clk.xcl</file>
-            <file>$PROJ_DIR$\bitbang.h</file>
-            <file>$PROJ_DIR$\Release\Obj\timer.xcl</file>
-            <file>$PROJ_DIR$\Release\Obj\soft_I2C.xcl</file>
-            <file>$PROJ_DIR$\Release\Obj\sys.o</file>
-            <file>$PROJ_DIR$\Release\Obj\loop.o</file>
-            <file>$PROJ_DIR$\Release\Obj\clk.o</file>
-            <file>$PROJ_DIR$\Release\Obj\ledcontrol.o</file>
-            <file>$PROJ_DIR$\Release\Exe\Template.bin</file>
-            <file>$PROJ_DIR$\Release\Obj\sys.xcl</file>
-            <file>$PROJ_DIR$\Release\Obj\gpio_p.o</file>
-            <file>$PROJ_DIR$\Release\Obj\setup.o</file>
-            <file>$PROJ_DIR$\Release\Obj\uart.o</file>
-            <file>$PROJ_DIR$\Release\Obj\bitbang_i2c.o</file>
-            <file>$PROJ_DIR$\Release\Obj\bitbang.o</file>
-            <file>$PROJ_DIR$\Release\Obj\ecodes.xcl</file>
-            <file>$PROJ_DIR$\Release\Obj\uartcontrol.o</file>
-            <file>$PROJ_DIR$\Release\Obj\uart_p.xcl</file>
-            <file>$PROJ_DIR$\Release\Obj\uartcontrol.xcl</file>
-            <file>$PROJ_DIR$\Release\Obj\timer.o</file>
-            <file>$PROJ_DIR$\Release\Obj\gpio_p.xcl</file>
-            <file>$PROJ_DIR$\Release\Obj\loop.xcl</file>
-            <file>$PROJ_DIR$\Release\List\Template.map</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\usbd_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\uuart_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\rtc.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\spi_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\CMSIS\Include\cmsis_version.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\spi.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\usci_spi.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\crc.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\ui2c_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\CMSIS\Include\mpu_armv7.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\wwdt.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\otg.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\DLib_Config_Full.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\scuart.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\eadc_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\DLib_Defaults.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\rtc_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\qspi_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\ebi.h</file>
-            <file>$TOOLKIT_DIR$\lib\rt7M_tl.a</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\timer.h</file>
-            <file>$TOOLKIT_DIR$\config\generic_cortex.icf</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\qei.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\clk.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\usbh_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\qei_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\gpio.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\sc_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\fmc.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\usci_uart.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\ecap_reg.h</file>
-            <file>$PROJ_DIR$\peripheral\uart_p.c</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\hsusbd.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\i2c_reg.h</file>
-            <file>$PROJ_DIR$\bitbang_i2c.c</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\epwm.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\dac.h</file>
-            <file>$PROJ_DIR$\utils\macros.h</file>
-            <file>$PROJ_DIR$\utils\types.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\can_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\timer_pwm.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\acmp.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\crc_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\wdt.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\CMSIS\Include\cmsis_compiler.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\sdh_reg.h</file>
-            <file>$PROJ_DIR$\utils\ecodes.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\emac_reg.h</file>
-            <file>$TOOLKIT_DIR$\lib\dl7M_tlf.a</file>
-            <file>$PROJ_DIR$\uartcontrol.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\pdma.h</file>
-            <file>$PROJ_DIR$\core\setup.c</file>
-            <file>$TOOLKIT_DIR$\inc\c\ycheck.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\bpwm_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\DLib_Product.h</file>
-            <file>$PROJ_DIR$\gpio_p.c</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\fmc_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\epwm_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\hsotg_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\hsotg.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\cmsis_iar.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\uspi_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\stdio.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\DLib_Product_string.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\sys_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\hsusbh_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\pdma_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\eadc.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\uart.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\spim_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\CMSIS\Include\core_cm4.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\ccap_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\iccarm_builtin.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\string.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\acmp_reg.h</file>
-            <file>$TOOLKIT_DIR$\lib\shb_l.a</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\wdt_reg.h</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\gpio.c</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\uart.c</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\trng.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\stdint.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\clk_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\ysizet.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\timer_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\usci_i2c.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\ebi_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\ccap.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\ecap.h</file>
-            <file>$PROJ_DIR$\bitbang_i2c.h</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\sys.c</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\wwdt_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\crypto.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\uart_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\c\yvals.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\bpwm.h</file>
-            <file>$PROJ_DIR$\soft_I2C.c</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\clk.c</file>
-            <file>$PROJ_DIR$\utils\ecodes.c</file>
-            <file>$PROJ_DIR$\utils\includes.h</file>
-            <file>$PROJ_DIR$\core\main.c</file>
-            <file>$PROJ_DIR$\uartcontrol.c</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\otg_reg.h</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\Device\Nuvoton\M480\Source\system_M480.c</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\sdh.h</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\Device\Nuvoton\M480\Source\IAR\startup_M480.s</file>
-            <file>$PROJ_DIR$\ledcontrol.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\opa_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\qspi.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\sc.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\i2s_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\spim.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\gpio_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\usbd.h</file>
-            <file>$PROJ_DIR$\gpio_p.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\emac.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\opa.h</file>
-            <file>$PROJ_DIR$\ledcontrol.c</file>
-            <file>$TOOLKIT_DIR$\lib\m7M_tls.a</file>
-            <file>$PROJ_DIR$\utils\configs.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\can.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\dac_reg.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\i2s.h</file>
-            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\timer.c</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\hsusbd_reg.h</file>
-            <file>$PROJ_DIR$\soft_I2C.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\trng_reg.h</file>
-            <file>$PROJ_DIR$\peripheral\uart_p.h</file>
-            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\i2c.h</file>
-            <file>$PROJ_DIR$\core\loop.c</file>
-            <file>$PROJ_DIR$\Release\Obj\startup_M480.o</file>
-            <file>$PROJ_DIR$\Release\Obj\gpio.o</file>
-            <file>$PROJ_DIR$\bitbang.c</file>
-            <file>$PROJ_DIR$\Release\Obj\setup.xcl</file>
-            <file>$PROJ_DIR$\Release\Obj\uart_p.o</file>
-        </outputs>
-        <file>
-            <name>[ROOT_NODE]</name>
-            <outputs>
-                <tool>
-                    <name>ILINK</name>
-                    <file> 39 16</file>
+                    <file> 90</file>
                 </tool>
             </outputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\Release\Exe\Template.out</name>
-            <outputs>
-                <tool>
-                    <name>OBJCOPY</name>
-                    <file> 25</file>
-                </tool>
-                <tool>
-                    <name>ILINK</name>
-                    <file> 39</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ILINK</name>
-                    <file> 61 30 23 12 170 27 24 22 6 28 9 169 21 8 36 29 173 33 115 59 157 88</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\peripheral\uart_p.c</name>
+            <name>$PROJ_DIR$\..\..\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\gpio.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 173</file>
+                    <file> 63</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 34</file>
+                    <file> 81</file>
+                </tool>
+            </outputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\..\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\Nano100\StdDriver\src\clk.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 84</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 88</file>
+                </tool>
+            </outputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\clk.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 84</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 88</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 166 86 120 92 133 55 52 94 138 4 110 44 84 100 112 49 3 104 121 96 151 106 123 116 130 56 97 93 65 70 132 87 67 149 43 57 109 73 41 101 48 79 85 125 40 163 64 105 141 98 82 1 165 54 160 114 146 111 2 63 81 76 154 108 46 66 126 127 62 60 80 90 131 119 68 150 167 161 75 107 134 83 50 155 47 58 124 53 148 45 147 159 42 69 143 102 122 152 72 51 99 0 78 77 158 113 103</file>
+                    <file> 123 20 99 52 51 54 50 98 35 100 97 42 111 19 27 41 33 31 46 29 58 43 45 21 28 39 30 26 25 23 18 37 40 24 38</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\bitbang_i2c.c</name>
+            <name>$PROJ_DIR$\..\src\ecodes.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 30</file>
+                    <file> 95</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 5</file>
+                    <file> 69</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 128 138 4 110 120 92 133 55 52 94 44 84 100 112 49 3 104 121 96 151 106 123 116 130 56 97 93 65 70 132 87 67 149 43 57 109 73 41 101 48 79 85 125 40 163 64 105 141 98 82 1 165 54 160 114 146 111 2 63 81 76 154 108 46 66 126 127 62 60 80 90 131 119 68 150 167 161 75 107 134 83 50 155 47 58 124 53 148 45 147 159 42 69 143 102 122 152 72 51 99 0 78 86 166 77 158 164</file>
+                    <file> 121 99 52 51 54 50 98 101 112</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\core\setup.c</name>
+            <name>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\uart.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 28</file>
+                    <file> 59</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 172</file>
+                    <file> 90</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 145 138 4 110 120 92 133 55 52 94 44 84 100 112 49 3 104 121 96 151 106 123 116 130 56 97 93 65 70 132 87 67 149 43 57 109 73 41 101 48 79 85 125 40 163 64 105 141 98 82 1 165 54 160 114 146 111 2 63 81 76 154 108 46 66 126 127 62 60 80 90 131 119 68 150 167 161 75 107 134 83 50 155 47 58 124 53 148 45 147 159 42 69 143 102 122 152 72 51 99 0 78 86 166 77 158 89</file>
+                    <file> 101 52 51 54 50 98 112 123 20 99 35 100 97 42 111 19 27 41 33 31 46 29 58 43 45 21 28 39 30 26 25 23 18 37 40 24 38</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\gpio_p.c</name>
+            <name>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\sys.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 27</file>
+                    <file> 92</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 37</file>
+                    <file> 80</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 153</file>
+                    <file> 123 20 99 52 51 54 50 98 35 100 97 42 111 19 27 41 33 31 46 29 58 43 45 21 28 39 30 26 25 23 18 37 40 24 38</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\gpio.c</name>
+            <name>$PROJ_DIR$\..\lib\Nano100\StdDriver\src\gpio.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 170</file>
+                    <file> 63</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 15</file>
+                    <file> 81</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 0 4 110 120 92 133 55 52 94 44 84 100 112 49 3 104 121 96 151 106 123 116 130 56 97 93 65 70 132 87 67 149 43 57 109 73 41 101 48 79 85 125 40 163 64 105 141 98 82 1 165 54 160 114 146 111 2 63 81 76 154 108 46 66 126 127 62 60 80 90 131 119 68 150 167 161 75 107 134 83 50 155 47 58 124 53 148 45 147 159 42 69 143 102 122 152 72 51 99</file>
+                    <file> 123 20 99 52 51 54 50 98 35 100 97 42 111 19 27 41 33 31 46 29 58 43 45 21 28 39 30 26 25 23 18 37 40 24 38</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\uart.c</name>
+            <name>$PROJ_DIR$\..\lib\Nano100\Device\Nuvoton\Nano100Series\Source\system_Nano100Series.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 29</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 10</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 102 92 133 55 52 94 122 0 4 110 120 44 84 100 112 49 3 104 121 96 151 106 123 116 130 56 97 93 65 70 132 87 67 149 43 57 109 73 41 101 48 79 85 125 40 163 64 105 141 98 82 1 165 54 160 114 146 111 2 63 81 76 154 108 46 66 126 127 62 60 80 90 131 119 68 150 167 161 75 107 134 83 50 155 47 58 124 53 148 45 147 159 42 69 143 152 72 51 99</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\sys.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 21</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 26</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 0 4 110 120 92 133 55 52 94 44 84 100 112 49 3 104 121 96 151 106 123 116 130 56 97 93 65 70 132 87 67 149 43 57 109 73 41 101 48 79 85 125 40 163 64 105 141 98 82 1 165 54 160 114 146 111 2 63 81 76 154 108 46 66 126 127 62 60 80 90 131 119 68 150 167 161 75 107 134 83 50 155 47 58 124 53 148 45 147 159 42 69 143 102 122 152 72 51 99</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\soft_I2C.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 9</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 20</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 164 138 4 110 120 92 133 55 52 94 44 84 100 112 49 3 104 121 96 151 106 123 116 130 56 97 93 65 70 132 87 67 149 43 57 109 73 41 101 48 79 85 125 40 163 64 105 141 98 82 1 165 54 160 114 146 111 2 63 81 76 154 108 46 66 126 127 62 60 80 90 131 119 68 150 167 161 75 107 134 83 50 155 47 58 124 53 148 45 147 159 42 69 143 102 122 152 72 51 99 0 78 86 166 77 158</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\clk.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 23</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 17</file>
-                </tool>
-            </outputs>
-            <inputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 0 4 110 120 92 133 55 52 94 44 84 100 112 49 3 104 121 96 151 106 123 116 130 56 97 93 65 70 132 87 67 149 43 57 109 73 41 101 48 79 85 125 40 163 64 105 141 98 82 1 165 54 160 114 146 111 2 63 81 76 154 108 46 66 126 127 62 60 80 90 131 119 68 150 167 161 75 107 134 83 50 155 47 58 124 53 148 45 147 159 42 69 143 102 122 152 72 51 99</file>
-                </tool>
-            </inputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\utils\ecodes.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 12</file>
+                    <file> 68</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
@@ -2066,12 +1708,251 @@
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 86 120 92 133 55 52 94 102 122</file>
+                    <file> 99 52 51 54 50 98 123 20 35 100 97 42 111 19 27 41 33 31 46 29 58 43 45 21 28 39 30 26 25 23 18 37 40 24 38</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\core\main.c</name>
+            <name>$PROJ_DIR$\..\lib\Nano100\Device\Nuvoton\Nano100Series\Source\IAR\startup_Nano100Series.s</name>
+            <outputs>
+                <tool>
+                    <name>AARM</name>
+                    <file> 87</file>
+                </tool>
+            </outputs>
+        </file>
+        <forcedrebuild>
+            <name>[MULTI_TOOL]</name>
+            <tool>ILINK</tool>
+        </forcedrebuild>
+    </configuration>
+    <configuration>
+        <name>Release</name>
+        <outputs>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\M480.h</file>
+            <file>$PROJ_DIR$\Release\Obj\clk.xcl</file>
+            <file>$PROJ_DIR$\Release\Obj\system_M480.xcl</file>
+            <file>$PROJ_DIR$\Release\Obj\clk.o</file>
+            <file>$PROJ_DIR$\Release\Exe\Template.bin</file>
+            <file>$PROJ_DIR$\Release\Obj\loop.o</file>
+            <file>$PROJ_DIR$\Release\Obj\bitbang.o</file>
+            <file>$PROJ_DIR$\Release\Obj\gpio.xcl</file>
+            <file>$PROJ_DIR$\Release\Exe\Template.out</file>
+            <file>$PROJ_DIR$\Release\Obj\gpio_p.o</file>
+            <file>$PROJ_DIR$\bitbang.h</file>
+            <file>$PROJ_DIR$\Release\Obj\ecodes.o</file>
+            <file>$PROJ_DIR$\Release\Obj\ledcontrol.o</file>
+            <file>$PROJ_DIR$\Release\Obj\startup_M480.o</file>
+            <file>$PROJ_DIR$\Release\Obj\sys.xcl</file>
+            <file>$PROJ_DIR$\Release\Obj\system_M480.o</file>
+            <file>$PROJ_DIR$\Release\Obj\soft_I2C.o</file>
+            <file>$PROJ_DIR$\Release\Obj\bitbang_i2c.o</file>
+            <file>$PROJ_DIR$\Release\Obj\bitbang_i2c.xcl</file>
+            <file>$PROJ_DIR$\Release\Obj\setup.o</file>
+            <file>$PROJ_DIR$\Release\Obj\timer.xcl</file>
+            <file>$PROJ_DIR$\Release\Obj\uart_p.xcl</file>
+            <file>$PROJ_DIR$\Release\Obj\uart.o</file>
+            <file>$PROJ_DIR$\Release\Obj\uartcontrol.o</file>
+            <file>$PROJ_DIR$\Release\Obj\bitbang.xcl</file>
+            <file>$PROJ_DIR$\Release\Obj\ecodes.xcl</file>
+            <file>$PROJ_DIR$\Release\Obj\main.o</file>
+            <file>$PROJ_DIR$\Release\Obj\sys.o</file>
+            <file>$PROJ_DIR$\Release\Obj\ledcontrol.xcl</file>
+            <file>$PROJ_DIR$\Release\Obj\uartcontrol.xcl</file>
+            <file>$PROJ_DIR$\Release\Obj\uart.xcl</file>
+            <file>$PROJ_DIR$\Release\Obj\main.xcl</file>
+            <file>$PROJ_DIR$\Release\Obj\soft_I2C.xcl</file>
+            <file>$PROJ_DIR$\Release\Obj\uart_p.o</file>
+            <file>$PROJ_DIR$\Release\Obj\gpio.o</file>
+            <file>$PROJ_DIR$\Release\List\Template.map</file>
+            <file>$PROJ_DIR$\Release\Obj\loop.xcl</file>
+            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\clk.c</file>
+            <file>$PROJ_DIR$\bitbang.c</file>
+            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\uart.c</file>
+            <file>$PROJ_DIR$\Release\Obj\gpio_p.xcl</file>
+            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\Device\Nuvoton\M480\Source\system_M480.c</file>
+            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\timer.c</file>
+            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\gpio.c</file>
+            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\sys.c</file>
+            <file>$PROJ_DIR$\Release\Obj\setup.xcl</file>
+            <file>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\Device\Nuvoton\M480\Source\IAR\startup_M480.s</file>
+            <file>$PROJ_DIR$\Release\Obj\timer.o</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\spi.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\spim.h</file>
+            <file>$TOOLKIT_DIR$\lib\m7M_tls.a</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\dac_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\i2s.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\can.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\usbd.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\trng_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\CMSIS\Include\cmsis_version.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\qei.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\hsusbd_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\i2c.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\crc.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\i2s_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\emac.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\sc.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\qspi.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\opa.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\ui2c_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\uuart_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\spi_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\wwdt.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\scuart.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\qspi_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\gpio_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\CMSIS\Include\mpu_armv7.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\otg.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Config_Full.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\ebi.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\hsotg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\CMSIS\Include\core_cm4.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\pdma.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\ccap_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\crypto.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\yvals.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\pdma_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\sdh.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\opa_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\wwdt_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\otg_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\uart_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\uart.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\bpwm.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\ycheck.h</file>
+            <file>$TOOLKIT_DIR$\lib\dl7M_tlf.a</file>
+            <file>$PROJ_DIR$\uartcontrol.h</file>
+            <file>$PROJ_DIR$\gpio_p.c</file>
+            <file>$PROJ_DIR$\core\setup.c</file>
+            <file>$PROJ_DIR$\utils\ecodes.c</file>
+            <file>$PROJ_DIR$\bitbang_i2c.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\acmp.h</file>
+            <file>$PROJ_DIR$\soft_I2C.c</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\can_reg.h</file>
+            <file>$PROJ_DIR$\utils\configs.h</file>
+            <file>$PROJ_DIR$\core\loop.c</file>
+            <file>$PROJ_DIR$\gpio_p.h</file>
+            <file>$PROJ_DIR$\ledcontrol.c</file>
+            <file>$PROJ_DIR$\soft_I2C.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\i2c_reg.h</file>
+            <file>$PROJ_DIR$\core\main.c</file>
+            <file>$PROJ_DIR$\uartcontrol.c</file>
+            <file>$PROJ_DIR$\ledcontrol.h</file>
+            <file>$PROJ_DIR$\peripheral\uart_p.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\wdt.h</file>
+            <file>$PROJ_DIR$\utils\includes.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\usbh_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\rtc_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\hsusbd.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Defaults.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\emac_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\qei_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\epwm.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\CMSIS\Include\cmsis_compiler.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\eadc_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\timer.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\rtc.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\sdh_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\crc_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\usci_spi.h</file>
+            <file>$TOOLKIT_DIR$\config\generic_cortex.icf</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\usbd_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\fmc.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\dac.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\usci_uart.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\gpio.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\ecap_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\clk.h</file>
+            <file>$TOOLKIT_DIR$\lib\rt7M_tl.a</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\crypto_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\timer_pwm.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\sc_reg.h</file>
+            <file>$PROJ_DIR$\utils\ecodes.h</file>
+            <file>$PROJ_DIR$\utils\types.h</file>
+            <file>$PROJ_DIR$\peripheral\uart_p.c</file>
+            <file>$PROJ_DIR$\bitbang_i2c.c</file>
+            <file>$PROJ_DIR$\utils\macros.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\eadc.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\usci_i2c.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\sys_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\spim_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\ebi_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\iccarm_builtin.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Product.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\DLib_Product_string.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\ecap.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\wdt_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\bpwm_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\fmc_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\stdint.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\hsusbh_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\epwm_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\cmsis_iar.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\hsotg_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\uspi_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\ccap.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\string.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\acmp_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\stdio.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\timer_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\sys.h</file>
+            <file>$TOOLKIT_DIR$\inc\c\ysizet.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\clk_reg.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\system_M480.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\Device\Nuvoton\M480\Include\NuMicro.h</file>
+            <file>$TOOLKIT_DIR$\inc\Nuvoton\M480\StdDriver\inc\trng.h</file>
+            <file>$TOOLKIT_DIR$\lib\shb_l.a</file>
+        </outputs>
+        <file>
+            <name>[ROOT_NODE]</name>
+            <outputs>
+                <tool>
+                    <name>ILINK</name>
+                    <file> 35 8</file>
+                </tool>
+            </outputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\Release\Exe\Template.out</name>
+            <outputs>
+                <tool>
+                    <name>ILINK</name>
+                    <file> 35</file>
+                </tool>
+                <tool>
+                    <name>OBJCOPY</name>
+                    <file> 4</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ILINK</name>
+                    <file> 127 17 3 11 34 9 12 5 26 19 16 13 27 15 47 22 33 23 173 135 50 92</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\clk.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 3</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 1</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 171 0 78 156 91 82 116 75 150 56 120 159 149 73 170 146 169 155 72 83 166 153 86 114 158 154 118 133 88 117 138 61 68 71 147 106 67 161 66 100 124 148 128 58 113 157 87 160 125 136 55 121 51 164 85 80 167 134 98 130 62 89 126 132 162 152 57 122 137 79 81 172 129 49 59 52 119 144 90 111 69 65 60 76 145 70 63 48 64 53 123 131 84 165 168 54 115 74 77</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\bitbang.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
@@ -2079,26 +1960,32 @@
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 14</file>
-                </tool>
-            </outputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\uartcontrol.c</name>
-            <outputs>
-                <tool>
-                    <name>ICCARM</name>
-                    <file> 33</file>
-                </tool>
-                <tool>
-                    <name>BICOMP</name>
-                    <file> 35</file>
+                    <file> 24</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 89 138 4 110 120 92 133 55 52 94 44 84 100 112 49 3 104 121 96 151 106 123 116 130 56 97 93 65 70 132 87 67 149 43 57 109 73 41 101 48 79 85 125 40 163 64 105 141 98 82 1 165 54 160 114 146 111 2 63 81 76 154 108 46 66 126 127 62 60 80 90 131 119 68 150 167 161 75 107 134 83 50 155 47 58 124 53 148 45 147 159 42 69 143 102 122 152 72 51 99 0 78 86 166 77 158</file>
+                    <file> 10 112 0 78 156 91 82 116 75 150 56 120 159 149 73 170 146 169 155 72 83 166 153 86 114 158 154 118 133 88 117 138 61 68 71 147 106 67 161 66 100 124 148 128 58 113 157 87 160 125 136 55 121 51 164 85 80 167 134 98 130 62 89 126 132 162 152 57 122 137 79 81 172 129 49 59 52 119 144 90 111 69 65 60 76 145 70 63 48 64 53 123 131 84 165 168 54 115 74 77 171 140 139 110 143 101</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\uart.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 22</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 30</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 165 91 82 116 75 150 168 171 0 78 156 56 120 159 149 73 170 146 169 155 72 83 166 153 86 114 158 154 118 133 88 117 138 61 68 71 147 106 67 161 66 100 124 148 128 58 113 157 87 160 125 136 55 121 51 164 85 80 167 134 98 130 62 89 126 132 162 152 57 122 137 79 81 172 129 49 59 52 119 144 90 111 69 65 60 76 145 70 63 48 64 53 123 131 84 54 115 74 77</file>
                 </tool>
             </inputs>
         </file>
@@ -2107,35 +1994,45 @@
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 8</file>
+                    <file> 15</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 13</file>
+                    <file> 2</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 0 4 110 120 92 133 55 52 94 44 84 100 112 49 3 104 121 96 151 106 123 116 130 56 97 93 65 70 132 87 67 149 43 57 109 73 41 101 48 79 85 125 40 163 64 105 141 98 82 1 165 54 160 114 146 111 2 63 81 76 154 108 46 66 126 127 62 60 80 90 131 119 68 150 167 161 75 107 134 83 50 155 47 58 124 53 148 45 147 159 42 69 143 102 122 152 72 51 99</file>
+                    <file> 171 0 78 156 91 82 116 75 150 56 120 159 149 73 170 146 169 155 72 83 166 153 86 114 158 154 118 133 88 117 138 61 68 71 147 106 67 161 66 100 124 148 128 58 113 157 87 160 125 136 55 121 51 164 85 80 167 134 98 130 62 89 126 132 162 152 57 122 137 79 81 172 129 49 59 52 119 144 90 111 69 65 60 76 145 70 63 48 64 53 123 131 84 165 168 54 115 74 77</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\Device\Nuvoton\M480\Source\IAR\startup_M480.s</name>
-            <outputs>
-                <tool>
-                    <name>AARM</name>
-                    <file> 169</file>
-                </tool>
-            </outputs>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\ledcontrol.c</name>
+            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\timer.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 24</file>
+                    <file> 47</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 20</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 171 0 78 156 91 82 116 75 150 56 120 159 149 73 170 146 169 155 72 83 166 153 86 114 158 154 118 133 88 117 138 61 68 71 147 106 67 161 66 100 124 148 128 58 113 157 87 160 125 136 55 121 51 164 85 80 167 134 98 130 62 89 126 132 162 152 57 122 137 79 81 172 129 49 59 52 119 144 90 111 69 65 60 76 145 70 63 48 64 53 123 131 84 165 168 54 115 74 77</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\gpio.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 34</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
@@ -2145,26 +2042,111 @@
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 145 138 4 110 120 92 133 55 52 94 44 84 100 112 49 3 104 121 96 151 106 123 116 130 56 97 93 65 70 132 87 67 149 43 57 109 73 41 101 48 79 85 125 40 163 64 105 141 98 82 1 165 54 160 114 146 111 2 63 81 76 154 108 46 66 126 127 62 60 80 90 131 119 68 150 167 161 75 107 134 83 50 155 47 58 124 53 148 45 147 159 42 69 143 102 122 152 72 51 99 0 78 86 166 77 158</file>
+                    <file> 171 0 78 156 91 82 116 75 150 56 120 159 149 73 170 146 169 155 72 83 166 153 86 114 158 154 118 133 88 117 138 61 68 71 147 106 67 161 66 100 124 148 128 58 113 157 87 160 125 136 55 121 51 164 85 80 167 134 98 130 62 89 126 132 162 152 57 122 137 79 81 172 129 49 59 52 119 144 90 111 69 65 60 76 145 70 63 48 64 53 123 131 84 165 168 54 115 74 77</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\timer.c</name>
+            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\StdDriver\src\sys.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 36</file>
+                    <file> 27</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 19</file>
+                    <file> 14</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 0 4 110 120 92 133 55 52 94 44 84 100 112 49 3 104 121 96 151 106 123 116 130 56 97 93 65 70 132 87 67 149 43 57 109 73 41 101 48 79 85 125 40 163 64 105 141 98 82 1 165 54 160 114 146 111 2 63 81 76 154 108 46 66 126 127 62 60 80 90 131 119 68 150 167 161 75 107 134 83 50 155 47 58 124 53 148 45 147 159 42 69 143 102 122 152 72 51 99</file>
+                    <file> 171 0 78 156 91 82 116 75 150 56 120 159 149 73 170 146 169 155 72 83 166 153 86 114 158 154 118 133 88 117 138 61 68 71 147 106 67 161 66 100 124 148 128 58 113 157 87 160 125 136 55 121 51 164 85 80 167 134 98 130 62 89 126 132 162 152 57 122 137 79 81 172 129 49 59 52 119 144 90 111 69 65 60 76 145 70 63 48 64 53 123 131 84 165 168 54 115 74 77</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\..\..\..\..\..\Program Files (x86)\IAR Systems\Embedded Workbench 8.3\arm\inc\Nuvoton\M480\Device\Nuvoton\M480\Source\IAR\startup_M480.s</name>
+            <outputs>
+                <tool>
+                    <name>AARM</name>
+                    <file> 13</file>
+                </tool>
+            </outputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\gpio_p.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 9</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 40</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 103</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\core\setup.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 19</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 45</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 109 112 0 78 156 91 82 116 75 150 56 120 159 149 73 170 146 169 155 72 83 166 153 86 114 158 154 118 133 88 117 138 61 68 71 147 106 67 161 66 100 124 148 128 58 113 157 87 160 125 136 55 121 51 164 85 80 167 134 98 130 62 89 126 132 162 152 57 122 137 79 81 172 129 49 59 52 119 144 90 111 69 65 60 76 145 70 63 48 64 53 123 131 84 165 168 54 115 74 77 171 140 139 110 143 101 93</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\utils\ecodes.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 11</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 25</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 139 156 91 82 116 75 150 165 168</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\soft_I2C.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 16</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 32</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 105 112 0 78 156 91 82 116 75 150 56 120 159 149 73 170 146 169 155 72 83 166 153 86 114 158 154 118 133 88 117 138 61 68 71 147 106 67 161 66 100 124 148 128 58 113 157 87 160 125 136 55 121 51 164 85 80 167 134 98 130 62 89 126 132 162 152 57 122 137 79 81 172 129 49 59 52 119 144 90 111 69 65 60 76 145 70 63 48 64 53 123 131 84 165 168 54 115 74 77 171 140 139 110 143 101</file>
                 </tool>
             </inputs>
         </file>
@@ -2173,36 +2155,106 @@
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 22</file>
+                    <file> 5</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 38</file>
+                    <file> 36</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 145 138 4 110 120 92 133 55 52 94 44 84 100 112 49 3 104 121 96 151 106 123 116 130 56 97 93 65 70 132 87 67 149 43 57 109 73 41 101 48 79 85 125 40 163 64 105 141 98 82 1 165 54 160 114 146 111 2 63 81 76 154 108 46 66 126 127 62 60 80 90 131 119 68 150 167 161 75 107 134 83 50 155 47 58 124 53 148 45 147 159 42 69 143 102 122 152 72 51 99 0 78 86 166 77 158 128 164</file>
+                    <file> 109 112 0 78 156 91 82 116 75 150 56 120 159 149 73 170 146 169 155 72 83 166 153 86 114 158 154 118 133 88 117 138 61 68 71 147 106 67 161 66 100 124 148 128 58 113 157 87 160 125 136 55 121 51 164 85 80 167 134 98 130 62 89 126 132 162 152 57 122 137 79 81 172 129 49 59 52 119 144 90 111 69 65 60 76 145 70 63 48 64 53 123 131 84 165 168 54 115 74 77 171 140 139 110 143 101 97 105</file>
                 </tool>
             </inputs>
         </file>
         <file>
-            <name>$PROJ_DIR$\bitbang.c</name>
+            <name>$PROJ_DIR$\ledcontrol.c</name>
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 31</file>
+                    <file> 12</file>
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 11</file>
+                    <file> 28</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 18 138 4 110 120 92 133 55 52 94 44 84 100 112 49 3 104 121 96 151 106 123 116 130 56 97 93 65 70 132 87 67 149 43 57 109 73 41 101 48 79 85 125 40 163 64 105 141 98 82 1 165 54 160 114 146 111 2 63 81 76 154 108 46 66 126 127 62 60 80 90 131 119 68 150 167 161 75 107 134 83 50 155 47 58 124 53 148 45 147 159 42 69 143 102 122 152 72 51 99 0 78 86 166 77 158</file>
+                    <file> 109 112 0 78 156 91 82 116 75 150 56 120 159 149 73 170 146 169 155 72 83 166 153 86 114 158 154 118 133 88 117 138 61 68 71 147 106 67 161 66 100 124 148 128 58 113 157 87 160 125 136 55 121 51 164 85 80 167 134 98 130 62 89 126 132 162 152 57 122 137 79 81 172 129 49 59 52 119 144 90 111 69 65 60 76 145 70 63 48 64 53 123 131 84 165 168 54 115 74 77 171 140 139 110 143 101</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\core\main.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 26</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 31</file>
+                </tool>
+            </outputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\uartcontrol.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 23</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 29</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 93 112 0 78 156 91 82 116 75 150 56 120 159 149 73 170 146 169 155 72 83 166 153 86 114 158 154 118 133 88 117 138 61 68 71 147 106 67 161 66 100 124 148 128 58 113 157 87 160 125 136 55 121 51 164 85 80 167 134 98 130 62 89 126 132 162 152 57 122 137 79 81 172 129 49 59 52 119 144 90 111 69 65 60 76 145 70 63 48 64 53 123 131 84 165 168 54 115 74 77 171 140 139 110 143 101</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\peripheral\uart_p.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 33</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 21</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 110 139 156 91 82 116 75 150 112 0 78 56 120 159 149 73 170 146 169 155 72 83 166 153 86 114 158 154 118 133 88 117 138 61 68 71 147 106 67 161 66 100 124 148 128 58 113 157 87 160 125 136 55 121 51 164 85 80 167 134 98 130 62 89 126 132 162 152 57 122 137 79 81 172 129 49 59 52 119 144 90 111 69 65 60 76 145 70 63 48 64 53 123 131 84 165 168 54 115 74 77 171 140 143 101 163 151</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\bitbang_i2c.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 17</file>
+                </tool>
+                <tool>
+                    <name>BICOMP</name>
+                    <file> 18</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 97 112 0 78 156 91 82 116 75 150 56 120 159 149 73 170 146 169 155 72 83 166 153 86 114 158 154 118 133 88 117 138 61 68 71 147 106 67 161 66 100 124 148 128 58 113 157 87 160 125 136 55 121 51 164 85 80 167 134 98 130 62 89 126 132 162 152 57 122 137 79 81 172 129 49 59 52 119 144 90 111 69 65 60 76 145 70 63 48 64 53 123 131 84 165 168 54 115 74 77 171 140 139 110 143 101 105</file>
                 </tool>
             </inputs>
         </file>

@@ -7,6 +7,7 @@
                 "lib/Nano100/**",
                 "lib/Nano100/Device/Nuvoton/Nano100Series/Include/**",
                 "lib/Nano100/",
+                "lib/M480/**",
                 "inc/",
                 "src/"
             ],

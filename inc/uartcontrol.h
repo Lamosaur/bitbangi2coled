@@ -2,6 +2,7 @@
 #include "ecodes.h"
 #include "macros.h"
 #include "oled_control.h"
+#include "ledcontrol.h"
 
 ECODE uart_app_init();
 void uart_handle_error(UartStatus status);

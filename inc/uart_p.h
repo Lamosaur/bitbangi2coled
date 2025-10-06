@@ -26,11 +26,11 @@ extern uint8_t expectedLength ;
 extern uint8_t rxBuffer[];
 extern uint8_t rxIndex;
 extern uint8_t rxChecksum ;
-extern uint8_t mode;
 extern volatile uint32_t millis;
 extern volatile uint32_t millis500;
 extern volatile uint32_t lastByteTime;
 extern volatile uint8_t frameReady;
+extern volatile uint8_t stringReady;
 extern volatile uint8_t receiveCounter;
 
 // UART-specific error codes

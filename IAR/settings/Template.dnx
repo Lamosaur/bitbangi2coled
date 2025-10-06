@@ -12,7 +12,7 @@
         <ByteLimit>50</ByteLimit>
     </Stack>
     <DebugChecksum>
-        <Checksum>1163702191</Checksum>
+        <Checksum>2481085364</Checksum>
     </DebugChecksum>
     <Exceptions>
         <StopOnUncaught>_ 0</StopOnUncaught>
@@ -52,28 +52,25 @@
         <Bp12>_ "STD_CODE" "{$PROJ_DIR$\bitbang_i2c.c}.68.5" 0 0 0 0 "" 0 ""</Bp12>
         <Bp13>_ "STD_CODE" "{$PROJ_DIR$\bitbang_i2c.c}.78.5" 0 0 0 0 "" 0 ""</Bp13>
         <Bp14>_ "STD_CODE" "{$PROJ_DIR$}.40.3" 0 0 0 0 "" 0 ""</Bp14>
-        <Bp15>_ "STD_CODE" "{$PROJ_DIR$\..\src\core\setup.c}.55.5" 1 0 0 0 "" 0 ""</Bp15>
-        <Bp16>_ "STD_CODE" "{$PROJ_DIR$\..\src\uartcontrol.c}.85.1" 0 0 0 0 "" 0 ""</Bp16>
-        <Bp17>_ "STD_CODE" "{$PROJ_DIR$\..\src\ledcontrol.c}.87.9" 0 0 0 0 "" 0 ""</Bp17>
-        <Bp18>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.306.1" 0 0 0 0 "" 0 ""</Bp18>
-        <Bp19>_ "STD_CODE" "{$PROJ_DIR$\..\src\uartcontrol.c}.74.7" 1 0 0 0 "" 0 ""</Bp19>
-        <Bp20>_ "STD_CODE" "{$PROJ_DIR$\..\src\uartcontrol.c}.78.7" 0 0 0 0 "" 0 ""</Bp20>
-        <Bp21>_ "STD_CODE" "{$PROJ_DIR$\..\src\uartcontrol.c}.71.5" 1 0 0 0 "" 0 ""</Bp21>
-        <Bp22>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.306.1" 0 0 0 0 "" 0 ""</Bp22>
-        <Bp23>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.306.1" 0 0 0 0 "" 0 ""</Bp23>
-        <Bp24>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.306.1" 0 0 0 0 "" 0 ""</Bp24>
-        <Bp25>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.62.1" 1 0 0 0 "" 0 ""</Bp25>
-        <Bp26>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.62.3" 1 0 0 0 "" 0 ""</Bp26>
-        <Bp27>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.306.1" 0 0 0 0 "" 0 ""</Bp27>
-        <Bp28>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.306.5" 0 0 0 0 "" 0 ""</Bp28>
-        <Bp29>_ "STD_CODE" "{$TOOLKIT_DIR$\inc\Nuvoton}.196.5" 0 0 0 0 "" 0 ""</Bp29>
-        <Bp30>_ "STD_CODE" "{$TOOLKIT_DIR$\inc\Nuvoton}.207.13" 0 0 0 0 "" 0 ""</Bp30>
-        <Bp31>_ "STD_CODE" "{$TOOLKIT_DIR$\inc\Nuvoton}.205.13" 0 0 0 0 "" 0 ""</Bp31>
-        <Bp32>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.94.3" 1 0 0 0 "" 0 ""</Bp32>
-        <Bp33>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.218.3" 1 0 0 0 "" 0 ""</Bp33>
-        <Bp34>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.219.3" 1 0 0 0 "" 0 ""</Bp34>
-        <Bp35>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.217.3" 1 0 0 0 "" 0 ""</Bp35>
-        <Count>36</Count>
+        <Bp15>_ "STD_CODE" "{$PROJ_DIR$\..\src\uartcontrol.c}.119.17" 0 0 0 0 "" 0 ""</Bp15>
+        <Bp16>_ "STD_CODE" "{$PROJ_DIR$\..\src\ledcontrol.c}.84.1" 0 0 0 0 "" 0 ""</Bp16>
+        <Bp17>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.233.1" 0 0 0 0 "" 0 ""</Bp17>
+        <Bp18>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.233.1" 0 0 0 0 "" 0 ""</Bp18>
+        <Bp19>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.233.1" 0 0 0 0 "" 0 ""</Bp19>
+        <Bp20>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.233.1" 0 0 0 0 "" 0 ""</Bp20>
+        <Bp21>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.233.1" 0 0 0 0 "" 0 ""</Bp21>
+        <Bp22>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.233.1" 0 0 0 0 "" 0 ""</Bp22>
+        <Bp23>_ "STD_CODE" "{$TOOLKIT_DIR$\inc\Nuvoton}.196.5" 0 0 0 0 "" 0 ""</Bp23>
+        <Bp24>_ "STD_CODE" "{$TOOLKIT_DIR$\inc\Nuvoton}.207.13" 0 0 0 0 "" 0 ""</Bp24>
+        <Bp25>_ "STD_CODE" "{$TOOLKIT_DIR$\inc\Nuvoton}.205.13" 0 0 0 0 "" 0 ""</Bp25>
+        <Bp26>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.233.6" 0 0 0 0 "" 0 ""</Bp26>
+        <Bp27>_ "STD_CODE" "{$PROJ_DIR$\..\src\uartcontrol.c}.105.9" 0 0 0 0 "" 0 ""</Bp27>
+        <Bp28>_ "STD_CODE" "{$PROJ_DIR$\..\src\uartcontrol.c}.99.9" 0 0 0 0 "" 0 ""</Bp28>
+        <Bp29>_ "STD_CODE" "{$PROJ_DIR$\..\src\uartcontrol.c}.94.5" 1 0 0 0 "" 0 ""</Bp29>
+        <Bp30>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.89.3" 1 0 0 0 "" 0 ""</Bp30>
+        <Bp31>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.71.2" 1 0 0 0 "" 0 ""</Bp31>
+        <Bp32>_ "STD_CODE" "{$PROJ_DIR$\..\src\ledcontrol.c}.82.1" 1 0 0 0 "" 0 ""</Bp32>
+        <Count>33</Count>
     </Breakpoints>
     <Aliases>
         <Count>0</Count>

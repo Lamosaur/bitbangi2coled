@@ -88,17 +88,17 @@ void oled_init()
 }
 
 
-void draw_char_5x8(uint16_t column, uint16_t page, char c) {
+void draw_char_5x8(uint16_t column, uint16_t page, uint8_t c) {
     
     // Get the starting index of the character's bitmap in the array
-    uint16_t font_idx = FONT_INDEX((uint8_t)c);
-    column *= 5;
+    const uint8_t *font_idx = font_5x8[FONT_CHAR_INDEX(c)];
+    column *= 6;
     // Load the 5 columns of the character data into buffer for vertical addressing 
     for (uint8_t i = 0; i < FONT_WIDTH; i++) {
-        g_display_buffer[column + page*SSD1306_WIDTH] = font_5x8[font_idx + i];
+        g_display_buffer[column + page*SSD1306_WIDTH] = font_idx[i];
         column++;
     }
     
     //  Add a 1-pixel gap (space) after the character for readability
-    g_display_buffer[column] = 0x00;
+    g_display_buffer[column+page*SSD1306_WIDTH] = 0x00;
 }

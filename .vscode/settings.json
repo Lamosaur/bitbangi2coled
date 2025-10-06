@@ -1,6 +1,9 @@
 {
     "files.associations": {
         "includes.h": "c",
-        "uartcontrol.h": "c"
+        "uartcontrol.h": "c",
+        "types.h": "c",
+        "ledcontrol.h": "c",
+        "uart_p.h": "c"
     }
 }

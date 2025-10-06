@@ -20,8 +20,9 @@ rule browsedata
 
 
 #Build steps
-build bitbang_i2c.pbi : index bitbang_i2c.xcl
 build ledcontrol.pbi : index ledcontrol.xcl
+build oled_control.pbi : index oled_control.xcl
+build oled_font.pbi : index oled_font.xcl
 build uartcontrol.pbi : index uartcontrol.xcl
 build loop.pbi : index loop.xcl
 build main.pbi : index main.xcl
@@ -29,18 +30,19 @@ build setup.pbi : index setup.xcl
 build gpio_p.pbi : index gpio_p.xcl
 build soft_I2C.pbi : index soft_I2C.xcl
 build uart_p.pbi : index uart_p.xcl
+build system_M480.pbi : index system_M480.xcl
 build clk.pbi : index clk.xcl
 build gpio.pbi : index gpio.xcl
 build sys.pbi : index sys.xcl
-build system_M480.pbi : index system_M480.xcl
 build timer.pbi : index timer.xcl
 build uart.pbi : index uart.xcl
 build ecodes.pbi : index ecodes.xcl
-build Template_part0.pbi : link bitbang_i2c.pbi ledcontrol.pbi uartcontrol.pbi loop.pbi
-build Template_part1.pbi : link main.pbi setup.pbi gpio_p.pbi soft_I2C.pbi
-build Template_part2.pbi : link uart_p.pbi clk.pbi gpio.pbi sys.pbi
-build Template_part3.pbi : link system_M480.pbi timer.pbi uart.pbi ecodes.pbi
-build Template.pbd : link Template_part0.pbi Template_part1.pbi Template_part2.pbi Template_part3.pbi
+build Template_part0.pbi : link ledcontrol.pbi oled_control.pbi oled_font.pbi uartcontrol.pbi
+build Template_part1.pbi : link loop.pbi main.pbi setup.pbi gpio_p.pbi
+build Template_part2.pbi : link soft_I2C.pbi uart_p.pbi system_M480.pbi clk.pbi
+build Template_part3.pbi : link gpio.pbi sys.pbi timer.pbi uart.pbi
+build Template_part4.pbi : link ecodes.pbi
+build Template.pbd : link Template_part0.pbi Template_part1.pbi Template_part2.pbi Template_part3.pbi Template_part4.pbi
 build Template.pbw : browsedata Template.pbd
 
 

@@ -66,4 +66,4 @@ void oled_start();
 
 
 
-void draw_char_5x8(uint16_t column, uint16_t page, char c);
+void draw_char_5x8(uint16_t column, uint16_t page, uint8_t c);

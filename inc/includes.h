@@ -9,7 +9,6 @@
 #include "uart_p.h"
 #include "macros.h"
 #include "types.h"
-#include "configs.h"
 
 
 

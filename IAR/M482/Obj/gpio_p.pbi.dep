@@ -1,2 +1,3 @@
-gpio_p.pbi: C:\Users\capli\Documents\mks\iarr\UARTers_Relocated\gpio_p.c \
-  C:\Users\capli\Documents\mks\iarr\UARTers_Relocated/gpio_p.h
+gpio_p.pbi: \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\src\gpio_p.c \
+  C:\Users\capli\Documents\mks\iarr\UARTers_Refactoed\ -\ Copy\bitbangi2coled\IAR\..\inc\gpio_p.h

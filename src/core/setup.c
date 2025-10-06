@@ -8,12 +8,18 @@
 uint32_t PLL_Freq;
 uint32_t HCLK_Freq;
 uint32_t CPU_Freq;
-//#if PLATFORM == PLATFORM_M261
+
+void HardFault_Handler()
+{
+    while(1)
+    {
+        __NOP();
+    }
+}
+
 void ProcessHardFault(uint32_t lr, uint32_t msp, uint32_t psp)
 {
-    while (1) {
-        // Trap here for debugging
-    }
+   
 }
 void SH_Return(){
   return;
@@ -56,25 +62,33 @@ extern ECODE setup()
 
   #elif PLATFORM == PLATFORM_M482ZIDAE
     SYS_UnlockReg();
+    
     /* Set XT1_OUT(PF.2) and XT1_IN(PF.3) to input mode */
     PF->MODE &= ~(GPIO_MODE_MODE2_Msk | GPIO_MODE_MODE3_Msk);
-    
-    CLK_EnableXtalRC(CLK_PWRCTL_HXTEN_Msk); // turn on HXT
+
+    /* Enable HXT clock (external XTAL 12MHz) */
+    CLK_EnableXtalRC(CLK_PWRCTL_HXTEN_Msk);
+
+    /* Wait for HXT clock ready */
     CLK_WaitClockReady(CLK_STATUS_HXTSTB_Msk);
-   
-    CLK_SetCoreClock(PLL_CLOCK);
-    NVIC_EnableIRQ(SysTick_IRQn);
+
+    /* Set core clock as PLL_CLOCK from PLL */
+    CLK_SetCoreClock(192000000);
+    CLK->PCLKDIV = (CLK_PCLKDIV_APB0DIV_DIV2 | CLK_PCLKDIV_APB1DIV_DIV2); // PCLK divider set 2
+
+    SystemCoreClockUpdate();
+    //NVIC_EnableIRQ(SysTick_IRQn);
     
     
   #endif
   SysTick_Init();
-  SystemCoreClockUpdate();
+  NVIC_EnableIRQ(SysTick_IRQn);
   SYS_LockReg();
   PLL_Freq = CLK_GetPLLClockFreq();
   HCLK_Freq = CLK_GetHCLKFreq();
   CPU_Freq = CLK_GetCPUFreq();
+  oled_init();
   LedInit();
   uart_app_init();
-  oled_init();
   return 0;
 }
