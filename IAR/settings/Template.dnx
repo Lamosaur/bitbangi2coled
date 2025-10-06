@@ -12,7 +12,7 @@
         <ByteLimit>50</ByteLimit>
     </Stack>
     <DebugChecksum>
-        <Checksum>2481085364</Checksum>
+        <Checksum>3946611370</Checksum>
     </DebugChecksum>
     <Exceptions>
         <StopOnUncaught>_ 0</StopOnUncaught>
@@ -24,15 +24,6 @@
     <Disassembly>
         <MixedMode>1</MixedMode>
     </Disassembly>
-    <TermIOLog>
-        <LoggingEnabled>_ 0</LoggingEnabled>
-        <LogFile>_ ""</LogFile>
-    </TermIOLog>
-    <LogFile>
-        <LoggingEnabled>_ 0</LoggingEnabled>
-        <LogFile>_ ""</LogFile>
-        <Category>_ 0</Category>
-    </LogFile>
     <DisassembleMode>
         <mode>0</mode>
     </DisassembleMode>
@@ -52,8 +43,8 @@
         <Bp12>_ "STD_CODE" "{$PROJ_DIR$\bitbang_i2c.c}.68.5" 0 0 0 0 "" 0 ""</Bp12>
         <Bp13>_ "STD_CODE" "{$PROJ_DIR$\bitbang_i2c.c}.78.5" 0 0 0 0 "" 0 ""</Bp13>
         <Bp14>_ "STD_CODE" "{$PROJ_DIR$}.40.3" 0 0 0 0 "" 0 ""</Bp14>
-        <Bp15>_ "STD_CODE" "{$PROJ_DIR$\..\src\uartcontrol.c}.119.17" 0 0 0 0 "" 0 ""</Bp15>
-        <Bp16>_ "STD_CODE" "{$PROJ_DIR$\..\src\ledcontrol.c}.84.1" 0 0 0 0 "" 0 ""</Bp16>
+        <Bp15>_ "STD_CODE" "{$PROJ_DIR$\..\src\uartcontrol.c}.118.17" 0 0 0 0 "" 0 ""</Bp15>
+        <Bp16>_ "STD_CODE" "{$PROJ_DIR$\..\src\ledcontrol.c}.0.1" 0 0 0 0 "" 0 ""</Bp16>
         <Bp17>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.233.1" 0 0 0 0 "" 0 ""</Bp17>
         <Bp18>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.233.1" 0 0 0 0 "" 0 ""</Bp18>
         <Bp19>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.233.1" 0 0 0 0 "" 0 ""</Bp19>
@@ -64,14 +55,23 @@
         <Bp24>_ "STD_CODE" "{$TOOLKIT_DIR$\inc\Nuvoton}.207.13" 0 0 0 0 "" 0 ""</Bp24>
         <Bp25>_ "STD_CODE" "{$TOOLKIT_DIR$\inc\Nuvoton}.205.13" 0 0 0 0 "" 0 ""</Bp25>
         <Bp26>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.233.6" 0 0 0 0 "" 0 ""</Bp26>
-        <Bp27>_ "STD_CODE" "{$PROJ_DIR$\..\src\uartcontrol.c}.105.9" 0 0 0 0 "" 0 ""</Bp27>
-        <Bp28>_ "STD_CODE" "{$PROJ_DIR$\..\src\uartcontrol.c}.99.9" 0 0 0 0 "" 0 ""</Bp28>
-        <Bp29>_ "STD_CODE" "{$PROJ_DIR$\..\src\uartcontrol.c}.94.5" 1 0 0 0 "" 0 ""</Bp29>
-        <Bp30>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.89.3" 1 0 0 0 "" 0 ""</Bp30>
-        <Bp31>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.71.2" 1 0 0 0 "" 0 ""</Bp31>
-        <Bp32>_ "STD_CODE" "{$PROJ_DIR$\..\src\ledcontrol.c}.82.1" 1 0 0 0 "" 0 ""</Bp32>
+        <Bp27>_ "STD_CODE" "{$PROJ_DIR$\..\src\uartcontrol.c}.111.13" 0 0 0 0 "" 0 ""</Bp27>
+        <Bp28>_ "STD_CODE" "{$PROJ_DIR$\..\src\uartcontrol.c}.99.11" 0 0 0 0 "" 0 ""</Bp28>
+        <Bp29>_ "STD_CODE" "{$PROJ_DIR$\..\src\uartcontrol.c}.93.5" 1 0 0 0 "" 0 ""</Bp29>
+        <Bp30>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.96.2" 1 0 0 0 "" 0 ""</Bp30>
+        <Bp31>_ "STD_CODE" "{$PROJ_DIR$\..\src\uart_p.c}.96.2" 1 0 0 0 "" 0 ""</Bp31>
+        <Bp32>_ "STD_CODE" "{$PROJ_DIR$\..\src\ledcontrol.c}.0.1" 0 0 0 0 "" 0 ""</Bp32>
         <Count>33</Count>
     </Breakpoints>
+    <TermIOLog>
+        <LoggingEnabled>_ 0</LoggingEnabled>
+        <LogFile>_ ""</LogFile>
+    </TermIOLog>
+    <LogFile>
+        <LoggingEnabled>_ 0</LoggingEnabled>
+        <LogFile>_ ""</LogFile>
+        <Category>_ 0</Category>
+    </LogFile>
     <Aliases>
         <Count>0</Count>
         <SuppressDialog>0</SuppressDialog>

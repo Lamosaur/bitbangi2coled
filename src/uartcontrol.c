@@ -44,7 +44,6 @@ void uart_receive_with_handling(uint8_t uart_num, uint8_t* buffer, uint16_t* len
 void uart_draw_oled() 
 {
     clear_display();
-    clear_rxBuffer();
     for (int i = 1; i < MAX_DATA_SIZE; i++)
     {
         draw_char_5x8(i-1, 0, rxBuffer[i]);
@@ -96,14 +95,14 @@ void uart_loop()
     {
         if (frameReady == 1) 
         {
-        frameReady = 0;
-        mode = rxBuffer[0];
-        UART_Write(UART1, (uint8_t *)"Frame received\r\n", 15);
-        drawn = 0;
-        if (mode == (uint8_t)1)
-        {
+          frameReady = 0;
+          mode = rxBuffer[0];
+          UART_Write(UART1, (uint8_t *)"Frame received\r\n", 15);
+          drawn = 0;
+          if (mode == (uint8_t)1)
+          {
             led_mode = rxBuffer[1];
-        }
+          }
         }
         switch (mode)
         {
